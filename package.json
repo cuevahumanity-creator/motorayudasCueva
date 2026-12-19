@@ -1,0 +1,8 @@
+{
+  "name": "cueva-inteligencia",
+  "private": true,
+  "version": "5.0.0",
+  "type": "module",
+  "description": "EDRO / CUEVA · Inteligencia de ayudas, mercado y alianzas (herramientas de construcción; no hacen falta para usar la app)",
+  "devDependencies": { "esbuild": "0.25.0", "three": "0.170.0" }
+}

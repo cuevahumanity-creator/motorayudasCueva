@@ -1,0 +1,3419 @@
+[
+  {
+    "id": "reg-cat-rd-projectes",
+    "nombre": "Ajuts per a projectes d'R+D (línea sucesora de Nuclis d'R+D) — convocatoria 2026: cadena de valor del sector químico",
+    "organismo": "ACCIÓ – Agència per la Competitivitat de l'Empresa (Generalitat de Catalunya)",
+    "ambito": "Regional",
+    "territorio": "Cataluña",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Centro tecnológico",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Individual o consorcio de mínimo 2 empresas; pueden participar agentes con acreditación TECNIO; ninguna entidad >70 % del presupuesto y TECNIO ≤50 %",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": 25,
+      "max": 70,
+      "texto": "Investigación aplicada: 70 % pequeña / 60 % mediana / 50 % grande; desarrollo tecnológico: 45 % / 35 % / 25 %; agentes TECNIO 100 %"
+    },
+    "importe": {
+      "min": null,
+      "max": 250000,
+      "texto": "Hasta 250.000 € por proyecto (TECNIO máx. 100.000 €); presupuesto mínimo subvencionable 120.000 €"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "economia-circular",
+      "materiales-plasticos",
+      "transversal"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "digitalizacion-pyme",
+      "economia-circular",
+      "descarbonizacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": "2026-09-22",
+      "texto": "Convocatoria 2026 cerrada (fin de plazo 22/09/2026 a las 14:00). Línea de convocatoria anual con foco sectorial que puede variar cada año; ejecución máx. 30 meses"
+    },
+    "url": "https://www.accio.gencat.cat/ca/serveis/innovacio/ajuts-innovacio-empresarial-rdi/ajuts-rd/",
+    "fuentes": [
+      {
+        "url": "https://www.accio.gencat.cat/ca/serveis/innovacio/recerca-i-desenvolupament/ajuts-rd/",
+        "titulo": "ACCIÓ – Ajuts per a projectes d'R+D",
+        "consultado": "2026-12-19",
+        "dato": "Convocatoria 2026 cerrada; hasta 250.000 €; hasta 70 %; presupuesto mínimo 120.000 €; individual o en cooperación con empresas o agentes TECNIO"
+      },
+      {
+        "url": "https://www.accio.gencat.cat/web/.content/01_Serveis/innovacio/6-ajuts-innovacio-empresarial-rdi/ajuts-rd/docs/ACCIO-fitxa-informativa-projectes-rd-2026-ca.pdf",
+        "titulo": "Fitxa informativa Projectes d'R+D de la cadena de valor del sector Químic (act. 05/08/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Intensidades por tamaño y tipo de actividad, plazo hasta 22/09/2026, antigüedad mínima 2 años, consorcio mínimo 2 empresas"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvención a fondo perdido de ACCIÓ para proyectos de investigación aplicada y desarrollo tecnológico de alto riesgo, hasta la fase previa a industrialización. La convocatoria 2026 se orientó a la cadena de valor del sector químico, pero admitía empresas de otros sectores que aporten soluciones de competitividad, descarbonización, circularidad o digitalización a esa cadena. Se puede presentar en solitario o en consorcio de al menos dos empresas, con posibilidad de incorporar agentes TECNIO. Cubre personal técnico propio, colaboraciones externas (máx. 50 %), otros gastos directos y un 7 % de indirectos. Régimen de concurrencia competitiva con puntuación mínima por bloques.",
+    "requisitos": [
+      "Empresa con ánimo de lucro y sede en Cataluña",
+      "Antigüedad mínima de 2 años",
+      "Presupuesto subvencionable ≥120.000 €",
+      "Proyecto con impacto en la cadena de valor objetivo de la convocatoria del año"
+    ],
+    "cautelas": "El foco sectorial (químico en 2026) cambia por convocatoria; no se ha publicado aún la de 2027. La antigua denominación 'Nuclis d'R+D' ya no aparece como línea vigente en la web de ACCIÓ. TRL orientativo inferido de la tipología.",
+    "encajeCueva": "CUEVA podría entrar como socio tecnológico (trazabilidad, pasaporte digital, circularidad) en un consorcio con un fabricante catalán; MOOLDE (plástico circular) encaja si la cadena de valor del año lo permite."
+  },
+  {
+    "id": "reg-cat-exploracio-tecnologica",
+    "nombre": "Ajuts d'exploració tecnològica",
+    "organismo": "ACCIÓ – Agència per la Competitivitat de l'Empresa",
+    "ambito": "Regional",
+    "territorio": "Cataluña",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": "Proyecto de una empresa; se recomienda colaborar con startups, proveedores tecnológicos o centros especializados (gasto subvencionable)",
+    "trl": [
+      4,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 75,
+      "texto": "Hasta el 75 % del gasto subvencionable; auditoría al 100 % hasta 1.500 €"
+    },
+    "importe": {
+      "min": null,
+      "max": 30000,
+      "texto": "Hasta 30.000 € por proyecto; anticipo del 60 % sin garantías"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "validacion-producto",
+      "innovacion",
+      "iot-rfid",
+      "ia-datos",
+      "industria-4.0"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria 2026 cerrada; ACCIÓ invita a solicitar información sobre la nueva convocatoria. Ejecución en 10 meses desde el cierre"
+    },
+    "url": "https://www.accio.gencat.cat/ca/serveis/innovacio/ajuts-innovacio-empresarial-rdi/ajuts-exploracio-tecnologica/",
+    "fuentes": [
+      {
+        "url": "https://www.accio.gencat.cat/ca/serveis/innovacio/ajuts-innovacio-empresarial-rdi/ajuts-exploracio-tecnologica/",
+        "titulo": "ACCIÓ – Ajuts d'exploració tecnològica",
+        "consultado": "2026-12-19",
+        "dato": "Hasta 30.000 €, hasta 75 %, convocatoria 2026 cerrada, anticipo 60 %, gastos de colaboración con startups/proveedores elegibles"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayuda para que una empresa valide el potencial de una nueva tecnología antes de una inversión significativa, reduciendo incertidumbre técnica, funcional o de mercado mediante acciones de innovación abierta. Financia personal propio, colaboraciones con centros tecnológicos, startups y proveedores tecnológicos, y materiales y consumibles para prototipos y pruebas. Está especialmente indicada para empresas que necesitan probar una solución de un tercero en su propio entorno productivo. Anticipo del 60 % sin garantía y ejecución en un plazo corto (10 meses).",
+    "requisitos": [
+      "Establecimiento operativo en Cataluña",
+      "Proyecto de exploración/validación previo a inversión",
+      "Gasto de colaboraciones con terceros especializado justificable"
+    ],
+    "cautelas": "No se publican fechas de la próxima convocatoria ni presupuesto global. Gasto mínimo no indicado en la página.",
+    "encajeCueva": "Vehículo ideal para que un prefabricador o promotor catalán pague un piloto de CUEVA (RFID/QR, prueba de instalación, gemelo) como proveedor tecnológico subcontratado."
+  },
+  {
+    "id": "reg-cat-innovacio-tecnologica",
+    "nombre": "Ajuts a projectes d'innovació tecnològica (convocatoria 2026 orientada a automoción y movilidad)",
+    "organismo": "ACCIÓ – Agència per la Competitivitat de l'Empresa",
+    "ambito": "Regional",
+    "territorio": "Cataluña",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      6,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 45,
+      "texto": "Hasta el 45 % del gasto subvencionable aceptado"
+    },
+    "importe": {
+      "min": null,
+      "max": 90000,
+      "texto": "Hasta 90.000 € por proyecto; presupuesto mínimo 40.000 €"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "transversal"
+    ],
+    "temas": [
+      "innovacion",
+      "industria-4.0",
+      "digitalizacion-pyme",
+      "sostenibilidad"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria 2026 cerrada; el sector prioritario cambia por convocatoria"
+    },
+    "url": "https://www.accio.gencat.cat/ca/serveis/innovacio/ajuts-innovacio-empresarial-rdi/ajuts-innovacio-tecnologica/",
+    "fuentes": [
+      {
+        "url": "https://www.accio.gencat.cat/ca/serveis/innovacio/ajuts-innovacio-empresarial-rdi/ajuts-innovacio-tecnologica/",
+        "titulo": "ACCIÓ – Ajuts a la innovació tecnològica",
+        "consultado": "2026-12-19",
+        "dato": "Convocatoria 2026 cerrada, sector automoción y movilidad, hasta 90.000 €, hasta 45 %, mínimo 40.000 €"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvención a proyectos de innovación tecnológica aplicada, cercanos a mercado y de riesgo tecnológico medio-bajo, que incorporen tecnologías avanzadas para la transformación tecnológica, digital y verde de la empresa. La convocatoria 2026 se dirigió a empresas del sector de automoción y movilidad con establecimiento operativo en Cataluña. Se valora la alineación con prioridades sectoriales, el carácter innovador, el impacto ambiental o social y el impacto en la empresa. Concurrencia competitiva. Intensidad: Hasta el 45 % del gasto subvencionable aceptado. Cuantías: Hasta 90.000 € por proyecto; presupuesto mínimo 40.000 €.",
+    "requisitos": [
+      "Establecimiento operativo en Cataluña",
+      "Pertenecer al sector priorizado en la convocatoria del año",
+      "Presupuesto mínimo 40.000 €"
+    ],
+    "cautelas": "El sector destinatario de 2026 (automoción) no coincide con el core de CUEVA; relevante solo si una próxima convocatoria abre a construcción, materiales o economía circular.",
+    "encajeCueva": "Interesante si ACCIÓ rota el foco hacia construcción o materiales; un cliente industrial podría financiar la integración de la plataforma CUEVA en su proceso."
+  },
+  {
+    "id": "reg-cat-startup-capital",
+    "nombre": "Ajuts Startup Capital (subvención directa y línea de coinversión deep tech)",
+    "organismo": "ACCIÓ – Agència per la Competitivitat de l'Empresa",
+    "ambito": "Regional",
+    "territorio": "Cataluña",
+    "instrumento": "Mixto",
+    "beneficiarios": [
+      "Startup",
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      5,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 75,
+      "texto": "Subvención directa: 75 % del coste subvencionable (tope 99.000 € + 1.000 € de mentoría). Coinversión: préstamo a 10 años + 20 % a fondo perdido"
+    },
+    "importe": {
+      "min": 75000,
+      "max": 250000,
+      "texto": "Directa: hasta 100.000 € (coste mínimo 135.000 €). Coinversión deep tech: 75.000–250.000 € vinculados a inversión de business angels o VC en los 6 meses previos"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "tic-software",
+      "transversal"
+    ],
+    "temas": [
+      "emprendimiento",
+      "capital-crecimiento",
+      "innovacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Ambas líneas figuran como cerradas en la web de ACCIÓ; convocatoria aproximadamente anual. Ejecución en 24 meses desde el cierre"
+    },
+    "url": "https://www.accio.gencat.cat/ca/serveis/innovacio/startups-i-innovacio-disruptiva/startup-capital/",
+    "fuentes": [
+      {
+        "url": "https://www.accio.gencat.cat/ca/serveis/innovacio/startups-i-innovacio-disruptiva/startup-capital/",
+        "titulo": "ACCIÓ – Startup Capital",
+        "consultado": "2026-12-19",
+        "dato": "Hasta 100.000 €, 75 %, coste mínimo 135.000 €, antigüedad ≤18 meses, financiación previa <250.000 €, anticipo 80 %; coinversión 75.000–250.000 €"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayuda para startups tecnológicas o innovadoras en fases iniciales. La línea directa concede hasta 100.000 € (99.000 € para el proyecto y 1.000 € para mentoría acreditada) cubriendo el 75 % de un plan de gasto mínimo de 135.000 € en personal, materiales, equipos, alquiler o comunicación, con anticipo automático del 80 % sin garantías. La línea de coinversión deep tech combina préstamo a 10 años y un 20 % a fondo perdido, condicionada a rondas recientes con business angels o fondos de capital riesgo.",
+    "requisitos": [
+      "Constituida en Cataluña antes de la publicación en el DOGC",
+      "Antigüedad ≤18 meses (directa) o ≤3 años (coinversión)",
+      "Componente tecnológico o innovador",
+      "Financiación previa total <250.000 € (directa)"
+    ],
+    "cautelas": "La página no muestra las fechas de la convocatoria 2026 y enlaza documentos de 2024; un agregador privado indica plazo 01/06–30/07/2026, no confirmado oficialmente.",
+    "encajeCueva": "Aplicable si se constituye en Cataluña una spin-off/marca CUEVA de reciente creación (p. ej., el producto de pasaporte digital) que cumpla el límite de antigüedad."
+  },
+  {
+    "id": "reg-cat-promocio-internacional",
+    "nombre": "Línia de subvencions per a projectes de promoció internacional",
+    "organismo": "ACCIÓ – Agència per la Competitivitat de l'Empresa",
+    "ambito": "Regional",
+    "territorio": "Cataluña",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": 50,
+      "texto": "50 % del presupuesto del proyecto"
+    },
+    "importe": {
+      "min": null,
+      "max": 30000,
+      "texto": "Hasta 30.000 €; gasto aceptado mínimo 15.000 €; auditoría hasta 1.500 €"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "internacionalizacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": "2026-07-31",
+      "texto": "Convocatoria 2026: desde el día siguiente a la publicación en el DOGC hasta el 31/07/2026 a las 14:00; ejecución 01/01/2026–31/12/2027"
+    },
+    "url": "https://www.accio.gencat.cat/web/.content/01_Serveis/internacionalitzacio/Expansio-i-vendes-internacionals/ajuts-promocio-internacional/docs/ACCIO-fitxa-informativa-promocio-internacional-cat.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.accio.gencat.cat/web/.content/01_Serveis/internacionalitzacio/Expansio-i-vendes-internacionals/ajuts-promocio-internacional/docs/ACCIO-fitxa-informativa-promocio-internacional-cat.pdf",
+        "titulo": "Fitxa informativa – Línia de subvencions per a projectes de promoció internacional (act. 29/06/2026)",
+        "consultado": "2026-12-19",
+        "dato": "50 % hasta 30.000 €, mínimo 15.000 €, plazo hasta 31/07/2026, facturación mínima 500.000 €, web en idioma extranjero, plan de promoción internacional"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvención para actividades de promoción internacional, priorizando la promoción digital (web y e-commerce para nuevos mercados, marketing digital, marketplaces) y también la física (ferias, congresos, demostraciones, certificación, homologación y registro de marca para comercialización exterior). La valoración premia el peso del gasto digital, la coherencia con un plan de promoción internacional y una experiencia exportadora moderada (5–30 % de facturación). Concurrencia competitiva. Intensidad: 50 % del presupuesto del proyecto. Cuantías: Hasta 30.000 €; gasto aceptado mínimo 15.000 €; auditoría hasta 1.500 €.",
+    "requisitos": [
+      "SA, SL o cooperativa con sede operativa en Cataluña",
+      "Facturación ≥500.000 € en el último ejercicio",
+      "Web en idioma distinto del catalán y castellano",
+      "Plan de promoción internacional vigente"
+    ],
+    "cautelas": "Excluye empresas de intermediación o distribución. Los beneficiarios de 2025 quedaron excluidos en 2026; puede repetirse esa regla.",
+    "encajeCueva": "Útil para que CUEVA o un socio catalán con facturación suficiente financie ferias de construcción industrializada y homologaciones en mercados exteriores."
+  },
+  {
+    "id": "reg-cat-inversions-productives",
+    "nombre": "Subvencions per a projectes d'inversions productives a Catalunya",
+    "organismo": "Generalitat de Catalunya – Departament d'Empresa i Treball (Direcció General d'Indústria)",
+    "ambito": "Regional",
+    "territorio": "Cataluña",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      8,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No confirmada en fuente oficial consultada"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Según resumen de consultora (2026): proyecto mínimo 100.000 € (pyme) / 1.000.000 € (gran empresa); maquinaria ≥60 % del proyecto"
+    },
+    "presupuesto": "37.628.660,23 € en la convocatoria 2026 según resumen de consultora (no verificado en DOGC)",
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "materiales-plasticos"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme",
+      "sostenibilidad"
+    ],
+    "estado": "Abierta",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "La sede electrónica (act. 28/10/2026) muestra 'Sol·licitar l'ajut – 2027 (convocatòria anticipada)' en plazo, sin fechas. La convocatoria 2026 se tramitó entre 10/03 y 22/04/2026 según consultora"
+    },
+    "url": "https://web.gencat.cat/ca/seu-electronica/tramitacio/23716-subvencions-per-a-projectes-d-inversions-productives-a-catalunya",
+    "fuentes": [
+      {
+        "url": "https://web.gencat.cat/ca/seu-electronica/tramitacio/23716-subvencions-per-a-projectes-d-inversions-productives-a-catalunya",
+        "titulo": "Seu electrònica – Subvencions per a projectes d'inversions productives a Catalunya",
+        "consultado": "2026-12-19",
+        "dato": "Existencia del trámite y convocatoria anticipada 2027 marcada 'en termini'"
+      },
+      {
+        "url": "https://leyton.com/wp-content/blogs.dir/11/files/2026/01/LeytonIberia_WP_Inversios-Productives-Catalunya_2026_Catala-1.pdf",
+        "titulo": "Leyton – Inversions Productives Catalunya 2026 (fuente secundaria)",
+        "consultado": "2026-12-19",
+        "dato": "Presupuesto, mínimos, CNAE 10, 11 y 13–32, plazo 2026"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Línea del Departament d'Empresa i Treball que subvenciona inversiones industriales productivas en Cataluña: modernización de maquinaria y procesos, aumento de capacidad, digitalización y sostenibilidad de la producción, con mantenimiento o creación de empleo. Dirigida a empresas industriales con actividad manufacturera (CNAE 10, 11 y 13–32). Es la vía natural para financiar líneas de prefabricado, moldes o automatización en plantas catalanas. Existe una convocatoria anticipada 2027 cuyas condiciones no se han podido leer. Cuantías: Según resumen de consultora (2026): proyecto mínimo 100.000 € (pyme) / 1.000.000 € (gran empresa); maquinaria ≥60 % del proyecto.",
+    "requisitos": [
+      "Empresa industrial con actividad productiva en Cataluña (CNAE 10, 11, 13–32)",
+      "Efecto incentivador (solicitud antes de iniciar, salvo régimen de minimis)",
+      "Ejecutar al menos el 50 % del presupuesto aprobado"
+    ],
+    "cautelas": "Intensidad, importes y plazos 2027 no confirmados en fuente oficial; datos de 2026 procedentes de consultora. Verificar en DOGC y en la ficha de trámite antes de usar.",
+    "encajeCueva": "Un fabricante catalán de prefabricados o moldes (cliente/socio de CUEVA) podría incluir la capa de digitalización CUEVA dentro de una inversión productiva mayor."
+  },
+  {
+    "id": "reg-cat-icf-industria40",
+    "nombre": "ICF Indústria 4.0 (préstamo con bonificación de tipo de interés)",
+    "organismo": "Institut Català de Finances (ICF), con bonificación del Departament d'Empresa i Treball",
+    "ambito": "Regional",
+    "territorio": "Cataluña",
+    "instrumento": "Préstamo",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 80,
+      "texto": "Financia hasta el 80 % de la inversión; bonificación de tipo de hasta 2 puntos"
+    },
+    "importe": {
+      "min": 200000,
+      "max": null,
+      "texto": "Desde 200.000 € (pymes) y 800.000 € (grandes empresas); plazo hasta 10 años con hasta 2 de carencia; Euribor 12m + 2 %–2,95 %"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "energia"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme",
+      "i+d",
+      "eficiencia-energetica"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Producto financiero de ventanilla abierta; la bonificación de intereses se tramita mediante convocatoria en el DOGC"
+    },
+    "url": "https://integracio.icf.gencat.cat/en/prestecs/industria/icf-industria",
+    "fuentes": [
+      {
+        "url": "https://integracio.icf.gencat.cat/en/prestecs/industria/icf-industria",
+        "titulo": "ICF – ICF Indústria 4.0",
+        "consultado": "2026-12-19",
+        "dato": "Objeto, beneficiarios, importes mínimos, plazo, tipo, bonificación hasta 2 %, hasta 80 % de la inversión"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Préstamo del ICF para inversiones industriales que aumenten capacidad productiva, creen empleo u optimicen la cadena de valor, digitalización de procesos e incorporación de TIC, transformación de sectores clave, proyectos de I+D+i (personal, equipos, subcontratación) y eficiencia energética en procesos. Financia hasta el 80 % de la inversión a hasta 10 años y las operaciones aprobadas pueden recibir una bonificación de tipo de interés de hasta 2 puntos del Departament d'Empresa i Treball. Garantías a determinar según proyecto. Intensidad: Financia hasta el 80 % de la inversión; bonificación de tipo de hasta 2 puntos. Cuantías: Desde 200.000 € (pymes) y 800.000 € (grandes empresas); plazo hasta 10 años con hasta 2 de carencia; Euribor 12m + 2 %–2,95 %.",
+    "requisitos": [
+      "Empresa industrial o de servicios conexos con sede operativa en Cataluña",
+      "Proyecto de inversión con impacto en capacidad productiva o sector industrial"
+    ],
+    "cautelas": "La bonificación de intereses depende de convocatoria y disponibilidad presupuestaria; condiciones de garantía no publicadas.",
+    "encajeCueva": "Financiación complementaria para un socio fabricante que despliegue a gran escala la infraestructura CUEVA (identificación de activos, edge, gemelo de planta)."
+  },
+  {
+    "id": "reg-cat-cupons-ia",
+    "nombre": "Cupons d'innovació ACCIÓ: cupó d'incorporació d'intel·ligència artificial",
+    "organismo": "ACCIÓ – Agència per la Competitivitat de l'Empresa",
+    "ambito": "Regional",
+    "territorio": "Cataluña",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": 100,
+      "texto": "100 % del coste subvencionable aceptado con tope (según ficha informativa)"
+    },
+    "importe": {
+      "min": null,
+      "max": 8000,
+      "texto": "Hasta 8.000 € por cupón"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "transversal"
+    ],
+    "temas": [
+      "ia-datos",
+      "digitalizacion-pyme",
+      "industria-4.0"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria 2026 cerrada; concesión por orden de entrada; proyectos ejecutables 01/01/2026–30/07/2027"
+    },
+    "url": "https://www.accio.gencat.cat/en/serveis/innovacio/cupons-a-la-innovacio/index.html",
+    "fuentes": [
+      {
+        "url": "https://www.accio.gencat.cat/en/serveis/innovacio/cupons-a-la-innovacio/index.html",
+        "titulo": "ACCIÓ – Innovation Coupons",
+        "consultado": "2026-12-19",
+        "dato": "Cupón IA hasta 8.000 €, 2026 cerrado, >10 empleados, ≥2 años, proveedor acreditado; también cupones de programas europeos (12.000/5.000 €) e innovación verde (8.000 €)"
+      },
+      {
+        "url": "https://www.accio.gencat.cat/web/.content/01_Serveis/innovacio/cupons-innovacio/docs/ACCIO-fitxa-informativa-cupons-incorporacio-ia.pdf",
+        "titulo": "Fitxa informativa cupons incorporació IA (act. 14/05/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Ayuda del 100 % del coste aceptado con máximo 8.000 €; proveedores acreditados en Tecnologia/Indústria 4.0"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Cupón de ACCIÓ para que una empresa contrate a un proveedor acreditado (con experiencia en al menos tres proyectos de IA) que le ayude a incorporar inteligencia artificial en su actividad. Forma parte de la familia de cupones de innovación, que en 2026 incluyó además cupones para preparar propuestas a programas europeos de I+D+i (12.000 € como coordinador), innovación verde (8.000 €) y protección de la innovación. Concesión por orden de entrada; suelen agotarse rápido. No existe ya un 'cupón Indústria 4.0' independiente en la web de ACCIÓ.",
+    "requisitos": [
+      "Sede operativa en Cataluña",
+      "Más de 10 empleados y al menos 2 años de actividad",
+      "Sector prioritario de la estrategia industrial europea",
+      "Proveedor acreditado por ACCIÓ"
+    ],
+    "cautelas": "Excluye autónomos. Las cuantías y el listado de cupones cambian cada convocatoria.",
+    "encajeCueva": "Si CUEVA obtiene la acreditación de ACCIÓ como proveedor, los clientes catalanes podrían financiar al 100 % diagnósticos o primeros módulos de IA/reglas de la plataforma."
+  },
+  {
+    "id": "reg-bal-ind2027-iii",
+    "nombre": "Ayudas IND 2027 – Programa III: Digitalización (modernización de la estructura productiva y digital de la actividad industrial)",
+    "organismo": "Govern de les Illes Balears – Conselleria d'Empresa, Autònoms i Energia (DG d'Indústria i Polígons Industrials)",
+    "ambito": "Regional",
+    "territorio": "Illes Balears",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Autónomo",
+      "Pyme",
+      "Asociación/clúster",
+      "Centro tecnológico"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": 50,
+      "max": 50,
+      "texto": "50 % del importe facturado sin IVA"
+    },
+    "importe": {
+      "min": null,
+      "max": 200000,
+      "texto": "Gasto mínimo 5.000 € (cada concepto ≥500 €); formación máx. 600 €; tope global por beneficiario (todos los programas): 150.000 € Mallorca, 175.000 € Menorca/Eivissa, 200.000 € Formentera"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "agroalimentario-ganaderia",
+      "materiales-plasticos"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme",
+      "iot-rfid",
+      "trazabilidad",
+      "gemelo-digital"
+    ],
+    "estado": "Prevista",
+    "fechas": {
+      "apertura": "2027-01-18",
+      "cierre": "2027-02-18",
+      "texto": "Solicitudes del 18/01/2027 (10:00) al 18/02/2027 (23:59); inversiones instaladas, facturadas y pagadas entre 25/09/2026 y 30/09/2027; justificación hasta 05/10/2027"
+    },
+    "url": "https://www.caib.es/sites/tramitacioudit/es/beneficiaris/",
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/tramitacioudit/es/beneficiaris/",
+        "titulo": "CAIB – Ayuda IND 2027 (Programas I, II y III)",
+        "consultado": "2026-12-19",
+        "dato": "Programa III 50 % sin IVA, gasto mínimo 5.000 €, fechas de solicitud, periodo elegible, topes por isla"
+      },
+      {
+        "url": "https://www.caib.es/seucaib/es/201/empresas/tramites/tramite/6568201/",
+        "titulo": "Sede CAIB – Ficha del procedimiento IND 2027 (SIA 3316495)",
+        "consultado": "2026-12-19",
+        "dato": "Organismo, beneficiarios (autónomos, pymes industriales, centros de desarrollo industrial, laboratorios), plazo 18/01–18/02/2027"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa de digitalización de la convocatoria industrial anual del Govern balear. Financia automatización del almacenamiento, activos para digitalizar el proceso productivo (SAI, servidores, NAS, equipos de diagnosis, medida y control, TIC), tecnologías Industria 4.0 y software productivo, más formación asociada. Excluye software de contabilidad, RR. HH. o gestión comercial. Puede combinarse en la misma solicitud con los programas I (diseño e innovación) y II (producción) siempre que una misma inversión no se repita. Tramitación exclusivamente telemática por el trámite específico.",
+    "requisitos": [
+      "Autónomo o pyme con actividad industrial (epígrafes IAE indicados) inscrita en el Registro Integrado Industrial o Minero",
+      "Centros de trabajo y domicilio social en Baleares",
+      "Al corriente con Hacienda y Seguridad Social",
+      "Inversiones fabricadas a partir de 2015"
+    ],
+    "cautelas": "La referencia 'Resolución 12536, BOIB 159' facilitada no aparece en las páginas consultadas (enlazan a la resolución en PDF sin número). Presupuesto total de la convocatoria no indicado.",
+    "encajeCueva": "Encaje directo: un prefabricador o taller industrial balear (p. ej., en Menorca) puede financiar al 50 % sensores, RFID/QR, edge y software productivo de CUEVA; CUEVA actuaría como proveedor."
+  },
+  {
+    "id": "reg-bal-ind2027-ii",
+    "nombre": "Ayudas IND 2027 – Programa II: Producción",
+    "organismo": "Govern de les Illes Balears – Conselleria d'Empresa, Autònoms i Energia (DG d'Indústria i Polígons Industrials)",
+    "ambito": "Regional",
+    "territorio": "Illes Balears",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Autónomo",
+      "Pyme",
+      "Asociación/clúster",
+      "Centro tecnológico"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      8,
+      9
+    ],
+    "intensidad": {
+      "min": 30,
+      "max": 40,
+      "texto": "40 % si la inversión total ≤67.000 € (ayuda máx. 20.000 €); 30 % si la inversión supera 67.000 €; sin IVA"
+    },
+    "importe": {
+      "min": null,
+      "max": 20000,
+      "texto": "Máx. 20.000 € por beneficiario en el tramo ≤67.000 €; gasto mínimo 5.000 € (conceptos ≥500 €); formación máx. 600 €; tope global por beneficiario 150.000–200.000 € según isla"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "materiales-plasticos",
+      "agroalimentario-ganaderia"
+    ],
+    "temas": [
+      "industria-4.0",
+      "economia-circular",
+      "sostenibilidad"
+    ],
+    "estado": "Prevista",
+    "fechas": {
+      "apertura": "2027-01-18",
+      "cierre": "2027-02-18",
+      "texto": "Solicitudes del 18/01/2027 (10:00) al 18/02/2027 (23:59); periodo elegible 25/09/2026–30/09/2027"
+    },
+    "url": "https://www.caib.es/sites/tramitacioudit/es/beneficiaris/",
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/tramitacioudit/es/beneficiaris/",
+        "titulo": "CAIB – Ayuda IND 2027 (Programas I, II y III)",
+        "consultado": "2026-12-19",
+        "dato": "Programa II: maquinaria, moldes, elevación; 40 % ≤67.000 € con tope 20.000 €; 30 % >67.000 €"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa de producción de la convocatoria industrial balear 2027. Subvenciona maquinaria, accesorios e instalaciones, equipos de soldadura, moldes, reactores, equipos de filtrado para vino, cerveza y licores, andamios motorizados y equipos de elevación, además de la formación vinculada. No cubre consumibles ni EPI. La intensidad baja del 40 % al 30 % cuando la inversión total supera 67.000 €. Compatible en la misma solicitud con los programas I y III para inversiones distintas. Intensidad: 40 % si la inversión total ≤67.000 € (ayuda máx. 20.000 €); 30 % si la inversión supera 67.000 €; sin IVA. Cuantías: Máx. 20.000 € por beneficiario en el tramo ≤67.000 €; gasto mínimo 5.000 € (conceptos ≥500 €); formación máx. 600 €; tope global por beneficiario 150.000–200.000 € según isla.",
+    "requisitos": [
+      "Actividad industrial en Baleares con inscripción en el Registro Integrado Industrial",
+      "Gasto mínimo 5.000 € sin IVA",
+      "Bienes fabricados a partir de 2015"
+    ],
+    "cautelas": "Presupuesto global no publicado en la página. El tope global por beneficiario depende de la isla de la sede social.",
+    "encajeCueva": "Útil para que un fabricante balear invierta en moldes (p. ej., encofrado plástico circular MOOLDE) o maquinaria; CUEVA puede vincular la digitalización al programa III en la misma solicitud."
+  },
+  {
+    "id": "reg-bal-ind2027-i",
+    "nombre": "Ayudas IND 2027 – Programa I: Diseño e innovación",
+    "organismo": "Govern de les Illes Balears – Conselleria d'Empresa, Autònoms i Energia (DG d'Indústria i Polígons Industrials)",
+    "ambito": "Regional",
+    "territorio": "Illes Balears",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Autónomo",
+      "Pyme",
+      "Asociación/clúster",
+      "Centro tecnológico"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      5,
+      8
+    ],
+    "intensidad": {
+      "min": 60,
+      "max": 60,
+      "texto": "60 % sin IVA"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Gasto mínimo 2.000 € (conceptos ≥500 €); sin tope específico de programa; tope global por beneficiario 150.000–200.000 € según isla"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "materiales-plasticos"
+    ],
+    "temas": [
+      "innovacion",
+      "validacion-producto"
+    ],
+    "estado": "Prevista",
+    "fechas": {
+      "apertura": "2027-01-18",
+      "cierre": "2027-02-18",
+      "texto": "Solicitudes del 18/01/2027 (10:00) al 18/02/2027 (23:59)"
+    },
+    "url": "https://www.caib.es/sites/tramitacioudit/es/beneficiaris/",
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/tramitacioudit/es/beneficiaris/",
+        "titulo": "CAIB – Ayuda IND 2027 (Programas I, II y III)",
+        "consultado": "2026-12-19",
+        "dato": "Programa I: proyectos de diseño e innovación externos y prototipos, 60 %, mínimo 2.000 €"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa de diseño e innovación de la convocatoria industrial balear 2027. Subvenciona proyectos de diseño e innovación contratados a entidades externas y prototipos externos utilizados en centros de trabajo de Baleares, al 60 % sin IVA. Es el programa con mayor intensidad de la convocatoria y el umbral de entrada más bajo (2.000 €). Combinable con producción y digitalización en la misma solicitud. Intensidad: 60 % sin IVA. Cuantías: Gasto mínimo 2.000 € (conceptos ≥500 €); sin tope específico de programa; tope global por beneficiario 150.000–200.000 € según isla.",
+    "requisitos": [
+      "Actividad industrial en Baleares",
+      "Diseño/innovación contratado a entidad externa",
+      "Gasto mínimo 2.000 € sin IVA"
+    ],
+    "cautelas": "Las bases exactas de qué se considera 'innovación' contratable deben revisarse en el anexo de la convocatoria.",
+    "encajeCueva": "Un socio industrial balear podría contratar a CUEVA (o a su ingeniería) el diseño y prototipo de un sistema de identificación/prueba de instalación con un 60 % de ayuda."
+  },
+  {
+    "id": "reg-bal-gi-grans-inversions",
+    "nombre": "Ajut públic per promoure grans actuacions d'inversió per a la modernització de l'estructura productiva i digital de l'activitat industrial (GI)",
+    "organismo": "Govern de les Illes Balears – Conselleria d'Empresa, Autònoms i Energia (DG d'Indústria i Polígons Industrials)",
+    "ambito": "Regional",
+    "territorio": "Illes Balears",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Autónomo",
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      8,
+      9
+    ],
+    "intensidad": {
+      "min": 50,
+      "max": 50,
+      "texto": "50 % del importe facturado sin IVA"
+    },
+    "importe": {
+      "min": null,
+      "max": 200000,
+      "texto": "Inversión mínima 100.000 € sin IVA; ayuda máx. 200.000 € por solicitud; proyecto técnico externo máx. 20.000 €; formación máx. 1.200 €"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "materiales-plasticos"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme",
+      "formacion-talento"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-03-31",
+      "cierre": "2026-04-30",
+      "texto": "Convocatoria 2026: 31/03/2026 10:00 – 30/04/2026 09:59; inversiones entre 11/11/2025 y 10/11/2026. Se espera nueva convocatoria en 2027 (no publicada)"
+    },
+    "url": "https://www.caib.es/sites/tramitacioudit/ca/ajut_pablic_destinat_a_promoure_grans_actuacions_dinversia_per_a_la_modernitzacia_de_lestructura_productiva_i_digital_de_lactivitat_industrial_2026_-_gi/",
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/tramitacioudit/ca/ajut_pablic_destinat_a_promoure_grans_actuacions_dinversia_per_a_la_modernitzacia_de_lestructura_productiva_i_digital_de_lactivitat_industrial_2026_-_gi/",
+        "titulo": "CAIB – GI 2026 grans actuacions d'inversió",
+        "consultado": "2026-12-19",
+        "dato": "Inversión mínima 100.000 €, 50 %, máx. 200.000 €, plazo 31/03–30/04/2026, contratación de 1 trabajador"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Línea para grandes inversiones industriales en Baleares: activos materiales e inmateriales nuevos ligados al proceso industrial, como maquinaria, instalación y transporte, digitalización industrial (servidores, software), tecnologías Industria 4.0, proyecto técnico externo, diseño web y formación. Exige inversión mínima de 100.000 € y la contratación de al menos un trabajador a jornada completa mantenido dos años. Tramitación telemática específica. Intensidad: 50 % del importe facturado sin IVA. Cuantías: Inversión mínima 100.000 € sin IVA; ayuda máx. 200.000 € por solicitud; proyecto técnico externo máx. 20.000 €; formación máx. 1.200 €.",
+    "requisitos": [
+      "Autónomo o pyme industrial inscrito en el Registro Integrado Industrial",
+      "Inversión ≥100.000 € sin IVA",
+      "Crear y mantener 1 empleo a tiempo completo durante 2 años"
+    ],
+    "cautelas": "Convocatoria 2027 de GI no localizada; fechas de 2026 orientativas del patrón anual.",
+    "encajeCueva": "Para un socio que monte o amplíe en Baleares una planta de construcción industrializada con sistema operativo CUEVA integrado desde el inicio."
+  },
+  {
+    "id": "reg-bal-const-construccion",
+    "nombre": "Ayuda para promover la modernización de la estructura productiva y digital del sector de la construcción en las Illes Balears (CONST)",
+    "organismo": "Govern de les Illes Balears – Conselleria d'Empresa, Autònoms i Energia (DG d'Indústria i Polígons Industrials)",
+    "ambito": "Regional",
+    "territorio": "Illes Balears",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Autónomo",
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": 50,
+      "max": 50,
+      "texto": "50 % del importe facturado sin IVA"
+    },
+    "importe": {
+      "min": null,
+      "max": 20000,
+      "texto": "Programa I diseño e innovación máx. 10.000 € (mínimo 2.000 €); II producción máx. 20.000 € y III digitalización máx. 20.000 € (mínimo 5.000 € cada uno)"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "construccion-industrializada",
+      "edificacion-rehabilitacion",
+      "vivienda"
+    ],
+    "temas": [
+      "digitalizacion-pyme",
+      "industria-4.0",
+      "trazabilidad",
+      "innovacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-06-28",
+      "cierre": "2026-07-28",
+      "texto": "Convocatoria 2026: 28/06/2026 10:00 – 28/07/2026 09:59, por orden de entrada; inversiones entre 16/10/2025 y 24/09/2026"
+    },
+    "url": "https://www.caib.es/sites/tramitacioudit/es/ayuda_destinada_a_promover_la_modernizacian_de_la_estructura_productiva_y_digital_del_sector_de_la_construccian_dentro_del_ambito_territorial_de_las_illes_balears_2026_-_const/",
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/tramitacioudit/es/ayuda_destinada_a_promover_la_modernizacian_de_la_estructura_productiva_y_digital_del_sector_de_la_construccian_dentro_del_ambito_territorial_de_las_illes_balears_2026_-_const/",
+        "titulo": "CAIB – CONST 2026",
+        "consultado": "2026-12-19",
+        "dato": "Tres programas, 50 %, máximos 10.000/20.000/20.000 €, IAE 501–507, inscripción REA, plazo 28/06–28/07/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Línea específica para empresas constructoras de Baleares que modernicen su estructura productiva y digital. Programa I: proyectos externos de diseño e innovación y prototipos. Programa II: maquinaria, soldadura, moldes, elevación y formación. Programa III: automatización de almacenaje, sistemas digitales y software, tecnologías Industria 4.0 y diseño web. Subvención del 50 % sin IVA, adjudicada por orden de entrada; cada concepto debe superar 500 €. Intensidad: 50 % del importe facturado sin IVA. Cuantías: Programa I diseño e innovación máx. 10.000 € (mínimo 2.000 €); II producción máx. 20.000 € y III digitalización máx. 20.000 € (mínimo 5.000 € cada uno).",
+    "requisitos": [
+      "Autónomo o pyme en IAE 501 a 507 (construcción)",
+      "Inscripción en el Registro de Empresas Acreditadas (REA)",
+      "Sede en Baleares",
+      "Solicitud solo por el trámite telemático específico"
+    ],
+    "cautelas": "No se ha confirmado convocatoria 2027 de CONST; importe total no publicado. Excluye agrupaciones empresariales innovadoras y UTE.",
+    "encajeCueva": "Encaje muy alto: constructoras de Menorca/Mallorca pueden financiar al 50 % la digitalización de obra (trazabilidad de elementos, prueba de instalación, software CUEVA) dentro del programa III."
+  },
+  {
+    "id": "reg-bal-innovacio-2025-2027",
+    "nombre": "Convocatòria d'ajuts per a la innovació, AEI, digitalització de pimes, acceleració i innovació oberta i inversions en innovació 2025–2027 (convocatoria 2027)",
+    "organismo": "Govern de les Illes Balears – Conselleria d'Economia, Hisenda i Innovació (DG de Recerca, Innovació i Transformació Digital)",
+    "ambito": "Regional",
+    "territorio": "Illes Balears",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Asociación/clúster"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Algunas líneas dirigidas a agrupaciones empresariales innovadoras y asociaciones; innovación abierta",
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Por línea según texto consolidado y anexos (no leídos)"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Por línea; no publicado en la página consultada"
+    },
+    "presupuesto": "8,3 M€ para el periodo 2025–2027 tras ampliación (BOIB núm. 157 de 27/11/2025)",
+    "sectores": [
+      "transversal",
+      "turismo",
+      "tic-software"
+    ],
+    "temas": [
+      "innovacion",
+      "digitalizacion-pyme",
+      "emprendimiento"
+    ],
+    "estado": "Prevista",
+    "fechas": {
+      "apertura": "2027-01-22",
+      "cierre": "2027-02-15",
+      "texto": "Convocatoria 2027: del 22/01/2027 (12:00) al 15/02/2027 (12:00); modificación 2027 en BOIB núm. 153 de 28/11/2026"
+    },
+    "url": "https://www.caib.es/sites/innovacio/ca/n/subvencions_per_a_la_innovacia/",
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/innovacio/ca/n/subvencions_per_a_la_innovacia/",
+        "titulo": "CAIB Innovació – Subvencions per a la innovació",
+        "consultado": "2026-12-19",
+        "dato": "Líneas, beneficiarios, plazo 2027 y referencias BOIB"
+      },
+      {
+        "url": "https://www.caib.es/sites/innovacio/ca/n/el_govern_amplia_fins_a_83_milions_els_ajuts_a_la_innovacia_per_donar_resposta_a_laalta_demanda_empresarial/",
+        "titulo": "El Govern amplia fins a 8,3 milions els ajuts a la innovació",
+        "consultado": "2026-12-19",
+        "dato": "Presupuesto ampliado de 3,7 a 8,3 M€, cofinanciado FEDER"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria plurianual del Govern balear, cofinanciada por FEDER 2021–2027, con varias líneas: mejora de la capacidad de innovación de pymes, creación de agrupaciones empresariales innovadoras, digitalización de pymes, aceleración e innovación abierta, organización de eventos de innovación e inversiones en innovación. La anualidad 2027 abre en enero. Es la principal puerta de entrada balear para proyectos de innovación no estrictamente industriales. Intensidad: Por línea según texto consolidado y anexos (no leídos). Calendario: Convocatoria 2027: del 22/01/2027 (12:00) al 15/02/2027 (12:00); modificación 2027 en BOIB núm. 153 de 28/11/2026.",
+    "requisitos": [
+      "Pyme o asociación/entidad sin ánimo de lucro con actividad en Baleares",
+      "Cumplir requisitos de la línea concreta (anexos)"
+    ],
+    "cautelas": "Intensidades e importes por línea no extraídos (texto consolidado y anexo 10 no consultados).",
+    "encajeCueva": "CUEVA o su marca balear podría optar a innovación/digitalización pyme o a innovación abierta con un ayuntamiento o puerto de Menorca como demandante."
+  },
+  {
+    "id": "reg-bal-aei-funcionament",
+    "nombre": "Ajuts per al funcionament d'agrupacions empresarials innovadores (AEI) de les Illes Balears",
+    "organismo": "Govern de les Illes Balears – DG d'Innovació i Transformació Digital",
+    "ambito": "Regional",
+    "territorio": "Illes Balears",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Asociación/clúster"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No publicada en la página consultada"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No publicado en la página consultada"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "innovacion"
+    ],
+    "estado": "Desconocido",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria para 2026 y 2027 con dos líneas para 2026; plazos no indicados en la noticia"
+    },
+    "url": "https://www.caib.es/sites/innovacio/ca/n/convocats_els_ajuts_per_al_funcionament_dagrupacions_empresarials_innovadores_de_les_illes_balears/",
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/innovacio/ca/n/convocats_els_ajuts_per_al_funcionament_dagrupacions_empresarials_innovadores_de_les_illes_balears/",
+        "titulo": "Convocats els ajuts per al funcionament d'AEI de les Illes Balears",
+        "consultado": "2026-12-19",
+        "dato": "Existencia de la convocatoria 2026–2027 para AEI inscritas"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Ayudas para financiar el funcionamiento y la dinamización de las agrupaciones empresariales innovadoras (clústeres) inscritas en el registro balear de AEI. Permite a los clústeres sostener estructura técnica, actividades de dinamización y proyectos colectivos. Relevante como vía indirecta: un clúster balear de construcción, náutica o agroalimentación puede canalizar proyectos tractores en los que participe CUEVA. Calendario: Convocatoria para 2026 y 2027 con dos líneas para 2026; plazos no indicados en la noticia. Requisitos clave: Estar inscrita en el registro de AEI de Baleares.",
+    "requisitos": [
+      "Estar inscrita en el registro de AEI de Baleares"
+    ],
+    "cautelas": "Importes, intensidades y plazos no confirmados; la página no cita BOIB. Requiere revisar la convocatoria completa.",
+    "encajeCueva": "Indirecto: CUEVA podría adherirse a una AEI balear y proponer proyectos colectivos de trazabilidad o pasaporte digital financiados por esta línea."
+  },
+  {
+    "id": "reg-can-epiris",
+    "nombre": "EPIRIS – Subvenciones a empresas para proyectos de innovación en áreas prioritarias de la RIS3 ampliada de Canarias",
+    "organismo": "Agencia Canaria de Investigación, Innovación y Sociedad de la Información (ACIISI)",
+    "ambito": "Regional",
+    "territorio": "Canarias",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      5,
+      8
+    ],
+    "intensidad": {
+      "min": 100,
+      "max": 100,
+      "texto": "100 % del gasto subvencionable (de minimis; costes simplificados tipo A/B)"
+    },
+    "importe": {
+      "min": 100000,
+      "max": 300000,
+      "texto": "Entre 100.000 € y 300.000 € por proyecto; tope de minimis 300.000 € en 3 años"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "puertos-logistica",
+      "energia",
+      "turismo"
+    ],
+    "temas": [
+      "innovacion",
+      "i+d",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-02-03",
+      "cierre": "2026-07-15",
+      "texto": "Abierta desde 03/02/2026 (concurrencia no competitiva); crédito 2026 declarado agotado por Orden de 15/07/2026. Convocatoria 2027 no localizada"
+    },
+    "url": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/10648",
+    "fuentes": [
+      {
+        "url": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/10648",
+        "titulo": "Sede Gobierno de Canarias – EPIRIS 2026 (SICAC 10648)",
+        "consultado": "2026-12-19",
+        "dato": "100 %, 100.000–300.000 €, apertura 03/02/2026, agotamiento por Orden de 15/07/2026, bases Orden 12/12/2024"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Línea de la ACIISI, cofinanciada por FEDER Canarias 2021–2027, que subvenciona al 100 % proyectos de innovación empresarial en las áreas prioritarias de la estrategia de especialización inteligente canaria. Se concede en concurrencia no competitiva hasta agotar crédito, con pago anticipado. Usa costes simplificados: tipo A (personal real + 40 % resto) o tipo B (otros costes reales + 20 % personal). Ayuda de minimis. Intensidad: 100 % del gasto subvencionable (de minimis; costes simplificados tipo A/B). Cuantías: Entre 100.000 € y 300.000 € por proyecto; tope de minimis 300.000 € en 3 años.",
+    "requisitos": [
+      "Domicilio social y fiscal en Canarias",
+      "Al menos un trabajador por cuenta ajena",
+      "Compromiso escrito de igualdad",
+      "No ser empresa en crisis ni de sector excluido"
+    ],
+    "cautelas": "La convocatoria 2026 se agotó en julio; no se ha confirmado la de 2027.",
+    "encajeCueva": "Si CUEVA o un socio constituye presencia en Canarias (puertos, smart city), podría financiar al 100 % un proyecto de innovación de trazabilidad portuaria o municipal."
+  },
+  {
+    "id": "reg-can-cluster",
+    "nombre": "Subvenciones a Agrupaciones Empresariales Innovadoras (AEI) o clústeres para acciones de innovación (Clúster 2026–2027)",
+    "organismo": "Agencia Canaria de Investigación, Innovación y Sociedad de la Información (ACIISI)",
+    "ambito": "Regional",
+    "territorio": "Canarias",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Asociación/clúster"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Tipo B: en cooperación con entre 1 y 5 miembros de la AEI, que coordina, con acuerdo firmado",
+    "trl": null,
+    "intensidad": {
+      "min": 100,
+      "max": 100,
+      "texto": "100 % del gasto subvencionable (de minimis)"
+    },
+    "importe": {
+      "min": 10000,
+      "max": 75000,
+      "texto": "Tipo A (solo la AEI): 10.000–30.000 €; tipo B (cooperación): 25.000–75.000 €"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "innovacion",
+      "i+d"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-10-01",
+      "cierre": "2026-10-31",
+      "texto": "Clúster 2027: 01/10/2026 09:00 – 31/10/2026 14:00 o hasta agotar crédito (extracto BOC 23/07/2026)"
+    },
+    "url": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/10617",
+    "fuentes": [
+      {
+        "url": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/10617",
+        "titulo": "Sede Gobierno de Canarias – Clúster 2026–2027 (SICAC 10617)",
+        "consultado": "2026-12-19",
+        "dato": "Tipos A/B, importes, 100 %, plazos 2026 y 2027"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Financia proyectos o anteproyectos de innovación ejecutados por AEI o clústeres canarios, incluida la preparación de propuestas a convocatorias nacionales o europeas. El tipo A lo ejecuta solo la AEI; el tipo B se realiza en cooperación con hasta cinco miembros. Intensidad del 100 % en régimen de minimis. Útil para articular consorcios canarios hacia programas mayores. Intensidad: 100 % del gasto subvencionable (de minimis). Cuantías: Tipo A (solo la AEI): 10.000–30.000 €; tipo B (cooperación): 25.000–75.000 €. Calendario: Clúster 2027: 01/10/2026 09:00 – 31/10/2026 14:00 o hasta agotar crédito (extracto BOC 23/07/2026).",
+    "requisitos": [
+      "AEI o clúster con personalidad jurídica y domicilio en Canarias",
+      "Al menos un trabajador",
+      "Compromiso de igualdad"
+    ],
+    "cautelas": "Plazo 2027 ya cerrado; la página aún muestra 'En plazo' (etiqueta desactualizada).",
+    "encajeCueva": "CUEVA podría participar como miembro de un clúster canario (puertos, construcción, agroalimentario) en un proyecto tipo B de trazabilidad."
+  },
+  {
+    "id": "reg-can-industria40",
+    "nombre": "Subvenciones para el impulso de la industria 4.0 en el sector industrial canario (FEDER)",
+    "organismo": "Gobierno de Canarias – Consejería de Economía, Industria, Comercio y Autónomos (DG de Industria)",
+    "ambito": "Regional",
+    "territorio": "Canarias",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": 50,
+      "max": 70,
+      "texto": "Pequeña 70 %, mediana 60 %, grande 50 % de la inversión aprobada"
+    },
+    "importe": {
+      "min": null,
+      "max": 75000,
+      "texto": "Línea I tipo 1.4: inversión 10.000 €–1.000.000 €; tipo 1.5: subvención máx. 75.000 €; resto de líneas máx. 50.000 € por actuación"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "agroalimentario-ganaderia"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme",
+      "iot-rfid",
+      "gemelo-digital"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-11-11",
+      "cierre": "2026-12-10",
+      "texto": "Convocatoria 2026: preinscripción 19–29/10/2026; solicitud 11/11/2026–10/12/2026 (23:59). Marco FEDER 2023–2027"
+    },
+    "url": "https://sede.gobiernodecanarias.org/sede/movil/tramites/10819",
+    "fuentes": [
+      {
+        "url": "https://sede.gobiernodecanarias.org/sede/movil/tramites/10819",
+        "titulo": "Sede Gobierno de Canarias – Industria 4.0 sector industrial canario (2026)",
+        "consultado": "2026-12-19",
+        "dato": "Intensidades 70/60/50 %, topes por línea, fechas de preinscripción y solicitud, estado fuera de plazo"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvención del Gobierno de Canarias para la transformación digital de la industria canaria en el marco FEDER 2021–2027. Financia inversiones en tecnologías Industria 4.0 en empresas industriales con establecimiento inscrito en el Registro Integrado Industrial. Requiere una preinscripción previa a la solicitud. Intensidades altas para pequeñas empresas (70 %). Convocatoria anual en el periodo 2023–2027. Intensidad: Pequeña 70 %, mediana 60 %, grande 50 % de la inversión aprobada. Cuantías: Línea I tipo 1.4: inversión 10.000 €–1.000.000 €; tipo 1.5: subvención máx. 75.000 €; resto de líneas máx. 50.000 € por actuación.",
+    "requisitos": [
+      "Actividad principal industrial y proyecto en Canarias",
+      "Establecimiento inscrito en el Registro Integrado Industrial",
+      "Preinscripción en plazo"
+    ],
+    "cautelas": "Convocatoria 2026 cerrada el 10/12/2026; detalle de líneas y tipos en las bases (no leídas).",
+    "encajeCueva": "Prefabricadores o industrias agroalimentarias canarias podrían financiar al 60–70 % la implantación de la plataforma CUEVA (IoT, trazabilidad, gemelo)."
+  },
+  {
+    "id": "reg-cnt-industria40",
+    "nombre": "Línea de subvenciones INDUSTRIA 4.0 (Cantabria) – convocatoria 2026",
+    "organismo": "Gobierno de Cantabria – Consejería de Industria, Empleo, Innovación y Comercio",
+    "ambito": "Regional",
+    "territorio": "Cantabria",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 75,
+      "texto": "Hasta el 75 % según resumen de consultora (no verificado)"
+    },
+    "importe": {
+      "min": null,
+      "max": 200000,
+      "texto": "Según consultora: inversión 30.000–400.000 €, ayuda máx. 200.000 € por empresa (de minimis)"
+    },
+    "presupuesto": "1,5 M€ según consultora (no verificado)",
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocada por Orden IND/12/2026, de 23 de marzo (FEDER Cantabria 2021–2027); plazo de un mes desde el extracto en el BOC según consultora"
+    },
+    "url": "https://www.sodercan.es/ayudas-id-en-cantabria/",
+    "fuentes": [
+      {
+        "url": "https://leyton.com/wp-content/blogs.dir/11/files/2024/05/LeytonIberia_WP_Subvenciones-INDUSTRIA-4.0-–-Cantabria_2026.pdf",
+        "titulo": "Leyton – Subvenciones Industria 4.0 Cantabria 2026 (fuente secundaria)",
+        "consultado": "2026-12-19",
+        "dato": "Intensidad, importes, presupuesto y plazos orientativos"
+      },
+      {
+        "url": "https://www.sodercan.es/",
+        "titulo": "SODERCAN – portal de ayudas",
+        "consultado": "2026-12-19",
+        "dato": "Remite al buscador de ayudas (contenido no accesible)"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Línea anual del Gobierno de Cantabria, cofinanciada por FEDER, para proyectos de digitalización industrial alineados con tecnologías Industria 4.0: mejora de procesos productivos, nuevos productos o servicios y optimización de modelos de negocio en centros de trabajo de Cantabria. Concurrencia competitiva bajo régimen de minimis. Intensidad: Hasta el 75 % según resumen de consultora (no verificado). Cuantías: Según consultora: inversión 30.000–400.000 €, ayuda máx. 200.000 € por empresa (de minimis). Calendario: Convocada por Orden IND/12/2026, de 23 de marzo (FEDER Cantabria 2021–2027); plazo de un mes desde el extracto en el BOC según consultora.",
+    "requisitos": [
+      "Centro de trabajo en Cantabria donde se ejecute el proyecto",
+      "No ser empresa en crisis"
+    ],
+    "cautelas": "Datos clave procedentes de consultora; la Orden IND/12/2026 y su extracto en el BOC no se pudieron leer. La URL oficial exacta del trámite no se ha confirmado.",
+    "encajeCueva": "Prefabricadores cántabros podrían financiar la implantación de CUEVA como proyecto de digitalización industrial."
+  },
+  {
+    "id": "reg-cnt-id-economia-circular",
+    "nombre": "Subvenciones SODERCAN para proyectos industriales de I+D en economía circular",
+    "organismo": "SODERCAN – Sociedad para el Desarrollo Regional de Cantabria",
+    "ambito": "Regional",
+    "territorio": "Cantabria",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": "Proyectos individuales; una solicitud por empresa",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No especificada en la fuente consultada"
+    },
+    "importe": {
+      "min": null,
+      "max": 50000,
+      "texto": "Hasta 50.000 € por proyecto; presupuesto mínimo 30.000 €"
+    },
+    "presupuesto": "300.000 €",
+    "sectores": [
+      "economia-circular",
+      "industria-manufactura",
+      "materiales-plasticos"
+    ],
+    "temas": [
+      "economia-circular",
+      "i+d",
+      "sostenibilidad"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": "2026-08-10",
+      "texto": "Convocatoria publicada en BOC (mayo 2026) con plazo hasta el 10 de agosto (año inferido 2026)"
+    },
+    "url": "https://www.sodercan.es/ayudas-id-en-cantabria/",
+    "fuentes": [
+      {
+        "url": "https://www.ecoticias.com/residuos-reciclaje/cantabria-destina-300-000-euros-en-ayudas-para-proyectos-de-id-de-economia-circular",
+        "titulo": "Ecoticias – Cantabria destina 300.000 € a I+D de economía circular (11/05/2026, prensa)",
+        "consultado": "2026-12-19",
+        "dato": "Presupuesto, máximo 50.000 €, mínimo 30.000 €, plazo hasta 10 de agosto"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Línea de SODERCAN para proyectos individuales de I+D industrial orientados a la economía circular y a la reducción de residuos industriales en empresas de Cantabria. Cada empresa puede presentar un único proyecto, con presupuesto mínimo de 30.000 € y ayuda máxima de 50.000 €. Solicitud a través del gestor de ayudas de SODERCAN. Cuantías: Hasta 50.000 € por proyecto; presupuesto mínimo 30.000 €. Calendario: Convocatoria publicada en BOC (mayo 2026) con plazo hasta el 10 de agosto (año inferido 2026).",
+    "requisitos": [
+      "Empresa industrial con actividad en Cantabria",
+      "Un único proyecto individual por empresa",
+      "Presupuesto ≥30.000 €"
+    ],
+    "cautelas": "Fuente de prensa; no se ha consultado el BOC ni la ficha oficial. Intensidad desconocida y plazo de ejecución contradictorio en la noticia.",
+    "encajeCueva": "Encaja con MOOLDE (encofrado de plástico reciclado) o con valorización de residuos de obra si un socio industrial cántabro lidera el proyecto."
+  },
+  {
+    "id": "reg-cyl-industria40",
+    "nombre": "Subvenciones dirigidas al fomento de la industria 4.0 o digitalización industrial (2026)",
+    "organismo": "Junta de Castilla y León – Consejería de Industria, Comercio y Empleo (DG de Industria)",
+    "ambito": "Regional",
+    "territorio": "Castilla y León",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": 65,
+      "max": 75,
+      "texto": "65 % del coste subvencionable; 75 % en zonas de Programas Territoriales de Fomento"
+    },
+    "importe": {
+      "min": 30000,
+      "max": 150000,
+      "texto": "Subvención mínima 30.000 € y máxima 150.000 € por solicitud; colaboraciones externas ≤25 % de la ayuda"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "agroalimentario-ganaderia"
+    ],
+    "temas": [
+      "industria-4.0",
+      "ia-datos",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-04-25",
+      "cierre": "2026-05-25",
+      "texto": "Convocatoria 2026 (Orden 17/04/2026, BOCyL 24/04/2026): 25/04–25/05/2026; gasto elegible hasta 01/07/2027"
+    },
+    "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632775757/Propuesta",
+    "fuentes": [
+      {
+        "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632775757/Propuesta",
+        "titulo": "Sede JCyL – Industria 4.0 o digitalización industrial 2026 (IAPA 3103, BDNS 899889)",
+        "consultado": "2026-12-19",
+        "dato": "65/75 %, 30.000–150.000 €, plazo 25/04–25/05/2026, énfasis en IA, bases IEM/170/2023"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvención a fondo perdido para proyectos de Industria 4.0 o digitalización industrial ligados al producto-proceso de la empresa solicitante, con especial valoración de la incorporación de inteligencia artificial. Cubre servicios de asesoramiento y asistencia técnica e inversión en maquinaria, equipos, hardware y software avanzados. Un solo proyecto por entidad; no se admiten proyectos basados solo en colaboraciones externas. Concurrencia competitiva. Intensidad: 65 % del coste subvencionable; 75 % en zonas de Programas Territoriales de Fomento. Cuantías: Subvención mínima 30.000 € y máxima 150.000 € por solicitud; colaboraciones externas ≤25 % de la ayuda.",
+    "requisitos": [
+      "Empresa industrial privada con centro de trabajo en Castilla y León",
+      "Un proyecto por entidad",
+      "Incompatible con otras ayudas para el mismo proyecto"
+    ],
+    "cautelas": "Convocatoria 2026 cerrada; se espera continuidad anual (bases vigentes), pero la de 2027 no está publicada.",
+    "encajeCueva": "Un fabricante de casas industrializadas en Castilla y León podría financiar al 65–75 % la digitalización de planta con CUEVA (IA de reglas, trazabilidad)."
+  },
+  {
+    "id": "reg-cyl-id-ftj-leon-palencia",
+    "nombre": "Ayudas para proyectos de I+D en tecnologías fundamentales en León y Palencia (Fondo de Transición Justa – STEP)",
+    "organismo": "Instituto para la Competitividad Empresarial de Castilla y León (ICECYL)",
+    "ambito": "Regional",
+    "territorio": "Castilla y León",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Proyectos en colaboración entre varias empresas independientes con al menos una pyme, compartiendo riesgos y resultados",
+    "trl": [
+      3,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 80,
+      "texto": "Variable según tamaño y tipo de actividad; hasta el 80 % para pymes"
+    },
+    "importe": {
+      "min": 20000,
+      "max": 2500000,
+      "texto": "Individual: 20.000–1.000.000 € (micro y pymes) o 200.000–2.000.000 € (grandes); colaboración: 250.000–2.500.000 € de coste elegible"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "energia",
+      "transversal"
+    ],
+    "temas": [
+      "i+d",
+      "descarbonizacion",
+      "ia-datos",
+      "innovacion"
+    ],
+    "estado": "Abierta",
+    "fechas": {
+      "apertura": "2026-06-16",
+      "cierre": "2028-06-30",
+      "texto": "Desde 16/06/2026 hasta 30/06/2028 o cierre anticipado publicado (Resolución 10/06/2026, BOCyL 15/06/2026)"
+    },
+    "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/31/1285649037264/Propuesta",
+    "fuentes": [
+      {
+        "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/31/1285649037264/Propuesta",
+        "titulo": "Sede JCyL – I+D tecnologías fundamentales León y Palencia (IAPA 3876, BDNS 912134)",
+        "consultado": "2026-12-19",
+        "dato": "Tipos individual/colaboración, presupuestos, hasta 80 % pymes, plazo hasta 30/06/2028"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa del ICECYL financiado por el Fondo de Transición Justa para proyectos de investigación industrial y desarrollo experimental en tecnologías fundamentales (limpias, digitales, biotecnología y defensa), desde viabilidad hasta producción comercial, ejecutados en León o Palencia. Admite proyectos individuales y en colaboración entre empresas independientes. Ventanilla abierta de larga duración, lo que permite planificar proyectos con socios con centro en estas provincias. Intensidad: Variable según tamaño y tipo de actividad; hasta el 80 % para pymes. Cuantías: Individual: 20.000–1.000.000 € (micro y pymes) o 200.000–2.000.000 € (grandes); colaboración: 250.000–2.500.000 € de coste elegible.",
+    "requisitos": [
+      "Establecimiento o centro de trabajo en León o Palencia donde se ejecute el proyecto",
+      "Excluidos centros tecnológicos, fundaciones y entidades sin ánimo de lucro",
+      "Contabilidad separada y sometimiento a auditoría"
+    ],
+    "cautelas": "Las intensidades exactas por tipo están en las bases (Orden EYH/467/2025 mod. EYH/109/2026). Puede cerrarse antes por agotamiento.",
+    "encajeCueva": "Oportunidad abierta: un socio industrial con planta en León/Palencia (p. ej., prefabricado o materiales) puede liderar un I+D en colaboración con CUEVA en tecnologías digitales o limpias."
+  },
+  {
+    "id": "reg-clm-innova-adelante",
+    "nombre": "Programa de Apoyo a la Innovación: Innova-Adelante (convocatoria 2026)",
+    "organismo": "Junta de Comunidades de Castilla-La Mancha – Consejería de Economía, Empresas y Empleo (DG de Empresas)",
+    "ambito": "Regional",
+    "territorio": "Castilla-La Mancha",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      6,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Según Orden 58/2024; un agregador privado indica 30–50 % (no verificado)"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No confirmado en la fuente oficial consultada"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "turismo",
+      "salud",
+      "puertos-logistica"
+    ],
+    "temas": [
+      "innovacion",
+      "digitalizacion-pyme",
+      "industria-4.0"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-07-15",
+      "cierre": "2026-09-30",
+      "texto": "Convocatoria publicada el 14/07/2026; solicitudes del 15/07 al 30/09/2026; las solicitudes del periodo transitorio (desde 01/10/2025) debían ratificarse"
+    },
+    "url": "https://www.jccm.es/tramites/1019197",
+    "fuentes": [
+      {
+        "url": "https://adelante-empresas.castillalamancha.es/sites/default/files/2026-07/PREGUNTAS%20FRECUENTES%20INNOVA-ADELANTE%202026.pdf",
+        "titulo": "JCCM – Preguntas frecuentes Innova-Adelante 2026",
+        "consultado": "2026-12-19",
+        "dato": "Plazo 15/07–30/09/2026, bases Orden 58/2024 (DOCM 87 de 06/05/2024), sectores S3 elegibles, efecto incentivador"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvención de la JCCM, cofinanciada por FEDER 2021–2027, para proyectos de innovación de empresas de la región cuyo resultado sea un producto o proceso nuevo o significativamente mejorado. Los proyectos deben alinearse con la S3 de Castilla-La Mancha (industria en transición y servicios auxiliares; turismo y patrimonio; aeronáutica; salud; logística y movilidad inteligente) y presentarse antes de su inicio. Existe un periodo transitorio de solicitud entre convocatorias. Intensidad: Según Orden 58/2024; un agregador privado indica 30–50 % (no verificado). Calendario: Convocatoria publicada el 14/07/2026; solicitudes del 15/07 al 30/09/2026; las solicitudes del periodo transitorio (desde 01/10/2025) debían ratificarse.",
+    "requisitos": [
+      "Centro de trabajo en Castilla-La Mancha con impacto del proyecto",
+      "Solicitud previa al inicio del proyecto",
+      "Encaje en sectores de la S3 CLM",
+      "Tramitación telemática con alta en notificaciones"
+    ],
+    "cautelas": "Intensidades e importes máximos no leídos en la fuente oficial. Para 2027 es previsible un nuevo periodo transitorio desde octubre de 2026, no confirmado.",
+    "encajeCueva": "Un fabricante castellanomanchego de componentes de construcción podría innovar en proceso con la plataforma CUEVA como solución de trazabilidad."
+  },
+  {
+    "id": "reg-clm-adelante-inversion",
+    "nombre": "Programa Adelante Inversión – fomento de la inversión y la mejora de la productividad empresarial",
+    "organismo": "Junta de Comunidades de Castilla-La Mancha – Consejería de Economía, Empresas y Empleo",
+    "ambito": "Regional",
+    "territorio": "Castilla-La Mancha",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Autónomo"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      8,
+      9
+    ],
+    "intensidad": {
+      "min": 18,
+      "max": 30,
+      "texto": "Hasta 28 % micro y pequeñas, hasta 18 % medianas, +2 % si el sector está en la S3 CLM (sección C de CNAE incluida)"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Inversión subvencionable entre 5.000 € y 1.200.000 € (límite elevado desde 900.000 € por Orden 24/2026)"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "turismo",
+      "transversal"
+    ],
+    "temas": [
+      "capital-crecimiento",
+      "industria-4.0",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Plazo mínimo de 6 meses por convocatoria (art. 17). Un agregador privado indica 15/04/2026–15/03/2027 para la convocatoria 2026 (no verificado)"
+    },
+    "url": "https://adelante-empresas.castillalamancha.es/",
+    "fuentes": [
+      {
+        "url": "https://adelante-empresas.castillalamancha.es/sites/default/files/2026-03/Orden%2024_26%20Bases%20reguladoras%20FIE.pdf",
+        "titulo": "Orden 24/2026 (DOCM 32, 17/02/2026) de modificación de las bases de Adelante Inversión",
+        "consultado": "2026-12-19",
+        "dato": "Intensidades 28/18 % + 2 % S3, inversión 5.000–1.200.000 €, plazo mínimo 6 meses"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa de la JCCM que subvenciona inversiones productivas de pymes en Castilla-La Mancha (creación, ampliación, modernización), con intensidades del 28 % para micro y pequeñas y del 18 % para medianas, más un 2 % adicional si la actividad pertenece a sectores prioritarios de la S3 (incluida la industria manufacturera, sección C, y servicios TIC/ingeniería 61, 62, 71 y 72). Convocatorias de larga duración (mínimo seis meses). Intensidad: Hasta 28 % micro y pequeñas, hasta 18 % medianas, +2 % si el sector está en la S3 CLM (sección C de CNAE incluida). Cuantías: Inversión subvencionable entre 5.000 € y 1.200.000 € (límite elevado desde 900.000 € por Orden 24/2026).",
+    "requisitos": [
+      "Pyme con establecimiento en Castilla-La Mancha",
+      "Inversión entre 5.000 € y 1.200.000 €",
+      "Requisitos de beneficiario del art. 4 de la Orden 125/2024 modificada"
+    ],
+    "cautelas": "No se ha leído el extracto de la convocatoria 2026; estado actual (posible apertura hasta marzo 2027) no confirmado oficialmente.",
+    "encajeCueva": "Para socios fabricantes en CLM que inviertan en maquinaria y digitalización; CUEVA como proveedor de la capa digital."
+  },
+  {
+    "id": "reg-val-digitaliza-cv",
+    "nombre": "DIGITALIZA-CV – Subvenciones a proyectos de digitalización de pyme",
+    "organismo": "Instituto Valenciano de Competitividad Empresarial (IVACE+i)",
+    "ambito": "Regional",
+    "territorio": "Comunitat Valenciana",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": 35,
+      "max": 45,
+      "texto": "Pequeña empresa hasta 45 %, mediana hasta 35 %"
+    },
+    "importe": {
+      "min": null,
+      "max": 175000,
+      "texto": "Máximo 175.000 € por beneficiario"
+    },
+    "presupuesto": "3.400.000 € (convocatoria del ejercicio 2025, plazo en 2026)",
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "materiales-plasticos"
+    ],
+    "temas": [
+      "digitalizacion-pyme",
+      "industria-4.0",
+      "gemelo-digital",
+      "iot-rfid",
+      "ia-datos"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-01-15",
+      "cierre": "2026-03-03",
+      "texto": "Solicitudes 15/01/2026–03/03/2026 (23:59:59); ejecución 01/01/2025–31/12/2026. Patrón: extracto en diciembre y plazo enero–marzo"
+    },
+    "url": "http://www.ivace.es",
+    "fuentes": [
+      {
+        "url": "https://dogv.gva.es/datos/2025/12/26/pdf/2025_52246_es.pdf",
+        "titulo": "DOGV 10269 (26/12/2025) – Extracto DIGITALIZA-CV (BDNS 877211)",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios, 45/35 %, máx. 175.000 €, presupuesto 3,4 M€, plazo 15/01–03/03/2026, ejecución hasta 31/12/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria anual del IVACE+i, cofinanciada por FEDER, para que pymes industriales y de servicios a la industria implanten soluciones innovadoras de digitalización de su actividad (por ejemplo, captura de datos, control de procesos, gemelos digitales, mantenimiento predictivo, automatización). Concurrencia competitiva; no compatible con otras ayudas para los mismos costes. Intensidad: Pequeña empresa hasta 45 %, mediana hasta 35 %. Cuantías: Máximo 175.000 € por beneficiario. Calendario: Solicitudes 15/01/2026–03/03/2026 (23:59:59); ejecución 01/01/2025–31/12/2026. Patrón: extracto en diciembre y plazo enero–marzo. Requisitos clave: Pyme con sede social y establecimiento productivo en la Comunitat Valenciana; Al menos dos personas trabajadoras por cuenta ajena o cooperativistas; Cumplir arts. 4 y 55 de la Orden 27/2016.",
+    "requisitos": [
+      "Pyme con sede social y establecimiento productivo en la Comunitat Valenciana",
+      "Al menos dos personas trabajadoras por cuenta ajena o cooperativistas",
+      "Cumplir arts. 4 y 55 de la Orden 27/2016"
+    ],
+    "cautelas": "La siguiente convocatoria (previsiblemente con plazo a inicios de 2027) no se ha localizado.",
+    "encajeCueva": "Encaje alto: prefabricadores o transformadores de plástico valencianos podrían financiar al 35–45 % la implantación de CUEVA (sensórica, gemelo, trazabilidad)."
+  },
+  {
+    "id": "reg-val-avi-cadena-valor",
+    "nombre": "AVI – Programa Consolidación de la cadena de valor empresarial (INNCAD)",
+    "organismo": "Agència Valenciana de la Innovació (AVI / IVACE+i Innovación)",
+    "ambito": "Regional",
+    "territorio": "Comunitat Valenciana",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Individual (>175.000 €) o en consorcio (>500.000 €) con al menos una pyme",
+    "trl": [
+      4,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Costes simplificados; intensidad según convocatoria (no extraída)"
+    },
+    "importe": {
+      "min": 175000,
+      "max": null,
+      "texto": "Presupuesto de proyecto >175.000 € (individual) o >500.000 € (consorcio); tres anualidades"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "transversal"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "trazabilidad"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria 2026 publicada en DOGV (31/03/2026 según UPV) con 15 días hábiles de plazo; proyectos plurianuales 2026–2028"
+    },
+    "url": "https://innoavi.es/",
+    "fuentes": [
+      {
+        "url": "https://innoavi.es/wp-content/uploads/2026/04/FAQs_convocatoria2026_ivace_i_es.pdf",
+        "titulo": "AVI – Preguntas frecuentes convocatoria 2026",
+        "consultado": "2026-12-19",
+        "dato": "Siete programas, umbrales de presupuesto, consorcio con pyme, plazo de 15 días hábiles, bases Resolución 28/05/2025"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa de la AVI que apoya soluciones de I+D+i desarrolladas por empresas con incidencia en su cadena de valor (novedad en productos, procesos o sistemas de organización). Admite proyectos individuales de más de 175.000 € o en consorcio de más de 500.000 € con al menos una pyme, ejecutados en tres anualidades con costes simplificados. Es la línea valenciana de referencia para proyectos tractores empresa–proveedores. Intensidad: Costes simplificados; intensidad según convocatoria (no extraída). Cuantías: Presupuesto de proyecto >175.000 € (individual) o >500.000 € (consorcio); tres anualidades.",
+    "requisitos": [
+      "Sede o establecimiento en la Comunitat Valenciana",
+      "Presupuesto por encima de los umbrales",
+      "Acuerdo de consorcio si procede",
+      "Plan de igualdad y cumplimiento DNSH según caso"
+    ],
+    "cautelas": "Intensidades y fecha exacta de cierre 2026 no extraídas; ventana de solicitud muy corta (15 días hábiles).",
+    "encajeCueva": "Un fabricante valenciano tractor podría liderar un consorcio con CUEVA para trazabilidad y pasaporte digital a lo largo de su cadena de proveedores."
+  },
+  {
+    "id": "reg-val-avi-step",
+    "nombre": "AVI – Proyectos Estratégicos en Cooperación STEP (INNSTP)",
+    "organismo": "Agència Valenciana de la Innovació (AVI / IVACE+i Innovación)",
+    "ambito": "Regional",
+    "territorio": "Comunitat Valenciana",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Centro tecnológico",
+      "Universidad",
+      "Consorcio"
+    ],
+    "consorcio": "Obligatorio",
+    "consorcioDetalle": "Varios agentes del Sistema Valenciano de Innovación; ≥60 % del presupuesto ejecutado por empresas y al menos una pyme",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Costes simplificados; intensidad según convocatoria (no extraída)"
+    },
+    "importe": {
+      "min": 500000,
+      "max": null,
+      "texto": "Presupuesto conjunto >500.000 €"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "industria-manufactura",
+      "energia"
+    ],
+    "temas": [
+      "i+d",
+      "ia-datos",
+      "descarbonizacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria anual AVI (2026 publicada en marzo, 15 días hábiles); proyectos de tres anualidades"
+    },
+    "url": "https://innoavi.es/",
+    "fuentes": [
+      {
+        "url": "https://innoavi.es/wp-content/uploads/2026/04/FAQs_convocatoria2026_ivace_i_es.pdf",
+        "titulo": "AVI – Preguntas frecuentes convocatoria 2026",
+        "consultado": "2026-12-19",
+        "dato": "Definición del programa STEP, presupuesto >500.000 €, 60 % empresas, al menos una pyme"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Grandes proyectos en cooperación para el desarrollo de tecnologías estratégicas para la UE (marco STEP: digitales/deep tech, limpias, biotecnología) entre agentes del Sistema Valenciano de Innovación. Exige presupuesto conjunto superior a 500.000 €, con al menos el 60 % ejecutado por empresas y participación de una pyme. Proyectos plurianuales con costes simplificados. Intensidad: Costes simplificados; intensidad según convocatoria (no extraída). Cuantías: Presupuesto conjunto >500.000 €. Calendario: Convocatoria anual AVI (2026 publicada en marzo, 15 días hábiles); proyectos de tres anualidades.",
+    "requisitos": [
+      "Consorcio de agentes del Sistema Valenciano de Innovación",
+      "≥60 % del presupuesto en empresas, al menos una pyme",
+      "Tecnología estratégica STEP"
+    ],
+    "cautelas": "Intensidades no extraídas; calendario 2027 no publicado.",
+    "encajeCueva": "CUEVA podría aportar tecnología digital (IA, gemelo, IoT) en un consorcio STEP valenciano con universidad y fabricante de construcción industrializada."
+  },
+  {
+    "id": "reg-val-avi-asimilacion",
+    "nombre": "AVI – Asimilación de Tecnologías Avanzadas y su difusión al Sistema Valenciano de Innovación (INNATA)",
+    "organismo": "Agència Valenciana de la Innovació (AVI / IVACE+i Innovación)",
+    "ambito": "Regional",
+    "territorio": "Comunitat Valenciana",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Consorcio"
+    ],
+    "consorcio": "Obligatorio",
+    "consorcioDetalle": "Proyecto en cooperación de dos empresas (p. ej., adoptante y proveedor/cliente)",
+    "trl": [
+      6,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Costes simplificados; intensidad según convocatoria (no extraída)"
+    },
+    "importe": {
+      "min": 200000,
+      "max": null,
+      "texto": "Presupuesto conjunto de las dos empresas >200.000 €; dos anualidades"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "transversal"
+    ],
+    "temas": [
+      "innovacion",
+      "industria-4.0",
+      "trazabilidad",
+      "gemelo-digital"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria anual AVI (2026 en marzo–abril, 15 días hábiles); duración de dos anualidades"
+    },
+    "url": "https://innoavi.es/",
+    "fuentes": [
+      {
+        "url": "https://innoavi.es/wp-content/uploads/2026/04/FAQs_convocatoria2026_ivace_i_es.pdf",
+        "titulo": "AVI – Preguntas frecuentes convocatoria 2026",
+        "consultado": "2026-12-19",
+        "dato": "Proyectos en cooperación de innovación de procesos/organización con tecnologías avanzadas de riesgo medio-bajo y demostración; >200.000 €"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Apoya proyectos en cooperación de innovación en procesos u organización, incluida la mejora de relaciones con proveedores y clientes, basados en la asimilación de tecnologías avanzadas de riesgo tecnológico medio o bajo, con obligación de difundirlas mediante demostración a otras empresas y agentes del sistema valenciano. Proyectos de dos empresas con presupuesto conjunto superior a 200.000 €. Intensidad: Costes simplificados; intensidad según convocatoria (no extraída). Cuantías: Presupuesto conjunto de las dos empresas >200.000 €; dos anualidades. Calendario: Convocatoria anual AVI (2026 en marzo–abril, 15 días hábiles); duración de dos anualidades.",
+    "requisitos": [
+      "Dos empresas en cooperación con establecimiento en la Comunitat Valenciana",
+      "Presupuesto conjunto >200.000 €",
+      "Acciones de demostración y difusión"
+    ],
+    "cautelas": "Intensidad no extraída; confirmar si el proveedor tecnológico puede ser una de las dos empresas en las bases.",
+    "encajeCueva": "Formato casi a medida: un prefabricador valenciano y CUEVA (o su filial) como pareja adoptante–proveedor, con planta demostradora abierta al sector."
+  },
+  {
+    "id": "reg-val-avi-cpi",
+    "nombre": "AVI – Impulso a la compra pública innovadora (INNCP1 / INNCP2)",
+    "organismo": "Agència Valenciana de la Innovació (AVI / IVACE+i Innovación)",
+    "ambito": "Regional",
+    "territorio": "Comunitat Valenciana",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Administración pública",
+      "Asociación/clúster"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      5,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Según convocatoria (no extraída)"
+    },
+    "importe": {
+      "min": null,
+      "max": 100000,
+      "texto": "Línea 1 (I+D+i de empresas para licitaciones CPI) y línea 2 (dinamización de la demanda): máx. 100.000 € por anualidad"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "ciudad-administracion",
+      "puertos-logistica",
+      "transversal"
+    ],
+    "temas": [
+      "compra-publica-innovadora",
+      "innovacion",
+      "smart-city"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria anual AVI; línea 1 de dos anualidades"
+    },
+    "url": "https://innoavi.es/",
+    "fuentes": [
+      {
+        "url": "https://innoavi.es/wp-content/uploads/2026/04/FAQs_convocatoria2026_ivace_i_es.pdf",
+        "titulo": "AVI – Preguntas frecuentes convocatoria 2026",
+        "consultado": "2026-12-19",
+        "dato": "Dos líneas de CPI con máximo 100.000 € por anualidad"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa con dos líneas: la línea 1 financia el coste de I+D+i que una empresa necesita para presentarse a una licitación pública de productos o servicios innovadores; la línea 2 dinamiza la demanda de compra pública de innovación mediante asistencia técnica y difusión de la metodología CPI, dirigida a entidades de apoyo y administraciones. Máximo 100.000 € por anualidad en cada línea. Intensidad: Según convocatoria (no extraída). Cuantías: Línea 1 (I+D+i de empresas para licitaciones CPI) y línea 2 (dinamización de la demanda): máx. 100.000 € por anualidad.",
+    "requisitos": [
+      "Sede o actividad en la Comunitat Valenciana",
+      "Vinculación con una licitación CPI (línea 1)"
+    ],
+    "cautelas": "Intensidades y beneficiarios exactos por línea en la convocatoria (no leída completa).",
+    "encajeCueva": "Para preparar ofertas de CUEVA a licitaciones CPI de ayuntamientos o puertos valencianos (trazabilidad urbana o portuaria)."
+  },
+  {
+    "id": "reg-ext-id-pymes",
+    "nombre": "Ayudas para investigación industrial o desarrollo experimental a proyectos realizados por pymes",
+    "organismo": "Junta de Extremadura – Consejería de Industria, Energía, Ciencia y Territorio (Secretaría General de Ciencia, Tecnología e Innovación)",
+    "ambito": "Regional",
+    "territorio": "Extremadura",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": "Proyectos de una sola empresa",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Porcentaje según tamaño de empresa y categoría de la actividad (no publicado en la ficha)"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No publicado en la ficha consultada"
+    },
+    "presupuesto": "10.000.000 € (Modalidad I: 7.000.000 €, ampliable 20 %) según nota de la Junta",
+    "sectores": [
+      "transversal",
+      "agroalimentario-ganaderia",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "emprendimiento"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-01-08",
+      "cierre": "2026-02-09",
+      "texto": "Convocatoria 2026 (DOE 07/01/2026): 08/01–09/02/2026; modalidades I (pymes), II (EBT), III (startups)"
+    },
+    "url": "https://www.juntaex.es/w/0652623",
+    "fuentes": [
+      {
+        "url": "https://www.juntaex.es/w/0652623",
+        "titulo": "Juntaex – Ayudas para investigación industrial o desarrollo experimental a proyectos realizados por pymes",
+        "consultado": "2026-12-19",
+        "dato": "Objeto, beneficiarios, modalidades, plazo 08/01–09/02/2026, fuera de plazo"
+      },
+      {
+        "url": "https://www.juntaex.es/w/ayudas-empresas-tecnologia-startup",
+        "titulo": "Juntaex – Las empresas pueden solicitar desde mañana ayudas para proyectos de investigación industrial (07/01/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Dotación 10 M€ y crédito de la Modalidad I"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria anual de la Junta de Extremadura que subvenciona proyectos de investigación industrial y desarrollo experimental ejecutados por una pyme en un centro de trabajo extremeño, en especial los de alto potencial para convertirse en innovación empresarial. Se organiza en modalidades para pymes, empresas de base tecnológica y startups. La ayuda se calcula aplicando un porcentaje según tamaño y categoría tecnológica del proyecto. Intensidad: Porcentaje según tamaño de empresa y categoría de la actividad (no publicado en la ficha). Calendario: Convocatoria 2026 (DOE 07/01/2026): 08/01–09/02/2026; modalidades I (pymes), II (EBT), III (startups).",
+    "requisitos": [
+      "Pyme con centro de trabajo en Extremadura y código de cotización en la región",
+      "Solvencia económico-financiera",
+      "Proyecto ejecutado por una sola empresa"
+    ],
+    "cautelas": "Intensidades e importes máximos por modalidad no leídos; la convocatoria 2027 suele publicarse a inicios de año (no confirmado).",
+    "encajeCueva": "Útil si CUEVA o un socio tiene centro en Extremadura (ganadería, agroalimentario, piedra natural) para un I+D de trazabilidad."
+  },
+  {
+    "id": "reg-ext-ia-pymes",
+    "nombre": "Subvenciones para la implantación de soluciones de inteligencia artificial en pymes y autónomos",
+    "organismo": "Junta de Extremadura – Dirección General de Digitalización Regional",
+    "ambito": "Regional",
+    "territorio": "Extremadura",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Autónomo",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Admite agrupaciones de empresas y UTE",
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 85,
+      "texto": "Hasta el 85 % de la inversión"
+    },
+    "importe": {
+      "min": null,
+      "max": 100000,
+      "texto": "Hasta 100.000 € por entidad beneficiaria"
+    },
+    "presupuesto": "2.000.000 € (FEDER)",
+    "sectores": [
+      "transversal",
+      "agroalimentario-ganaderia",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "ia-datos",
+      "digitalizacion-pyme",
+      "ciberseguridad"
+    ],
+    "estado": "Abierta",
+    "fechas": {
+      "apertura": "2026-02-11",
+      "cierre": null,
+      "texto": "Desde 11/02/2026 a las 10:00, concurrencia por orden de entrada hasta agotar crédito; sin fecha de cierre indicada"
+    },
+    "url": "https://www.juntaex.es/w/subvenciones-ia-pymes-autonomos",
+    "fuentes": [
+      {
+        "url": "https://www.juntaex.es/w/subvenciones-ia-pymes-autonomos",
+        "titulo": "Juntaex – Nueva línea de ayudas de IA para pymes y autónomos (21/01/2026)",
+        "consultado": "2026-12-19",
+        "dato": "85 %, 100.000 €, 2 M€ FEDER, apertura 11/02/2026, orden de entrada"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Línea de concesión directa por orden de entrada para que pymes y autónomos con centro productivo en Extremadura implanten soluciones de inteligencia artificial: chatbots, analítica predictiva, automatización robótica de procesos, IA generativa o ciberseguridad basada en IA. Cubre desarrollo, adquisición e instalación de software, consultoría especializada y formación necesaria. Intensidad muy alta (hasta 85 %). Intensidad: Hasta el 85 % de la inversión. Cuantías: Hasta 100.000 € por entidad beneficiaria. Calendario: Desde 11/02/2026 a las 10:00, concurrencia por orden de entrada hasta agotar crédito; sin fecha de cierre indicada.",
+    "requisitos": [
+      "Centro productivo en Extremadura",
+      "Solicitud electrónica por sede",
+      "Proyecto de implantación de IA"
+    ],
+    "cautelas": "Estado a diciembre de 2026 incierto: puede haberse agotado el crédito; no se publica fecha de cierre.",
+    "encajeCueva": "Para clientes extremeños (ganadería, vino, piedra natural) que adopten el motor de reglas/IA de CUEVA; verificar disponibilidad de crédito."
+  },
+  {
+    "id": "reg-gal-industria-innova",
+    "nombre": "Industria Innova (IG530B) – ayudas a proyectos de I+D+i de la industria gallega 2026–2028",
+    "organismo": "Instituto Galego de Promoción Económica (IGAPE)",
+    "ambito": "Regional",
+    "territorio": "Galicia",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Centro tecnológico",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Individual o en agrupación; grandes empresas solo en cooperación con pymes (≥5 % de costes); cada miembro ≥200.000 €",
+    "trl": [
+      3,
+      8
+    ],
+    "intensidad": {
+      "min": 15,
+      "max": 60,
+      "texto": "Individual: IN 60/50 %, DE 45/35/25 %, innovación de procesos 50 %; colaboración: IN 60 %, DE 60/50/40 %, innovación 50 % pymes y 15 % grandes"
+    },
+    "importe": {
+      "min": 2000000,
+      "max": 25000000,
+      "texto": "Presupuesto elegible por proyecto 2.000.000–25.000.000 €; sin cuantía máxima absoluta"
+    },
+    "presupuesto": "30.000.000 € (2026: 6,875 M€; 2027: 16,25 M€; 2028: 6,875 M€), 50 % reservado a automoción; crédito ampliado en agosto de 2026",
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "materiales-plasticos"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "industria-4.0",
+      "descarbonizacion"
+    ],
+    "estado": "Cerrada",
+    "fechas": {
+      "apertura": "2026-01-17",
+      "cierre": "2026-03-17",
+      "texto": "Dos meses desde el DOG de 16/01/2026 (≈17/01–17/03/2026); resolución de concesión 05/08/2026 (DOG 10/08/2026)"
+    },
+    "url": "https://www.xunta.gal/dog/Publicados/2026/20260116/AnuncioO92-181225-0003_gl.html",
+    "fuentes": [
+      {
+        "url": "https://www.xunta.gal/dog/Publicados/2026/20260116/AnuncioO92-181225-0003_gl.html",
+        "titulo": "DOG 16/01/2026 – Bases y convocatoria Industria Innova (IG530B)",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios, intensidades, presupuesto por proyecto y total, plazo de 2 meses"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria plurianual del IGAPE, cofinanciada por FEDER Galicia 2021–2027, para grandes proyectos de investigación industrial, desarrollo experimental e innovación de procesos u organización de la industria gallega, alineados con la RIS3 y las prioridades de digitalización y transición verde. Admite proyectos individuales y en agrupación (empresas y centros tecnológicos). Reserva la mitad del crédito para automoción. Intensidad: Individual: IN 60/50 %, DE 45/35/25 %, innovación de procesos 50 %; colaboración: IN 60 %, DE 60/50/40 %, innovación 50 % pymes y 15 % grandes. Cuantías: Presupuesto elegible por proyecto 2.000.000–25.000.000 €; sin cuantía máxima absoluta.",
+    "requisitos": [
+      "Empresa industrial con centro de trabajo permanente en Galicia",
+      "Proyecto ≥2 M€",
+      "Solicitud antes del inicio del proyecto",
+      "Grandes empresas solo en cooperación con pymes"
+    ],
+    "cautelas": "Convocatoria 2026–2028 ya resuelta; una nueva edición no está anunciada.",
+    "encajeCueva": "Un consorcio gallego de construcción industrializada (madera, hormigón) podría integrar a CUEVA como socio tecnológico en una futura edición."
+  },
+  {
+    "id": "reg-gal-gain-ciencia-empresa",
+    "nombre": "Programa ciencia-empresa (IN852F) – proyectos individuales de I+D de pymes (convocatoria 2026)",
+    "organismo": "Axencia Galega de Innovación (GAIN)",
+    "ambito": "Regional",
+    "territorio": "Galicia",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": "Solo proyectos individuales",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No figura en el extracto; ver bases reguladoras"
+    },
+    "importe": {
+      "min": 100000,
+      "max": 500000,
+      "texto": "Presupuesto subvencionable 100.000–500.000 € por proyecto"
+    },
+    "presupuesto": "3.000.000 € (2026–2028); 2.400.000 € reservados a proyectos con sello STEP",
+    "sectores": [
+      "transversal",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-03-26",
+      "cierre": null,
+      "texto": "Un mes desde la publicación en el DOG (25/03/2026), ≈ hasta finales de abril de 2026; ejecución hasta 30/09/2028"
+    },
+    "url": "https://www.xunta.gal/dog/Publicados/2026/20260325/AnuncioG0198-050326-0003_gl.html",
+    "fuentes": [
+      {
+        "url": "https://www.xunta.gal/dog/Publicados/2026/20260325/AnuncioG0198-050326-0003_gl.html",
+        "titulo": "DOG 25/03/2026 – Programa ciencia-empresa IN852F (BDNS 894807)",
+        "consultado": "2026-12-19",
+        "dato": "Pymes, proyectos individuales 100.000–500.000 €, presupuesto 3 M€ con reserva STEP, plazo de un mes"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayudas de la GAIN, cofinanciadas por FEDER, para pymes con centro permanente en Galicia que ejecuten proyectos individuales de investigación industrial y desarrollo experimental alineados con la RIS3 Galicia, orientados a soluciones tecnológicas de alto impacto y empleo cualificado. Reserva la mayor parte del crédito para proyectos que obtengan la cualificación STEP (tecnologías digitales, limpias o biotecnología). Intensidad: No figura en el extracto; ver bases reguladoras. Cuantías: Presupuesto subvencionable 100.000–500.000 € por proyecto. Calendario: Un mes desde la publicación en el DOG (25/03/2026), ≈ hasta finales de abril de 2026; ejecución hasta 30/09/2028.",
+    "requisitos": [
+      "Pyme con centro de trabajo permanente en Galicia",
+      "Proyecto individual alineado con la RIS3",
+      "Presupuesto 100.000–500.000 €"
+    ],
+    "cautelas": "Fecha exacta de cierre e intensidades no confirmadas; convocatoria 2027 no localizada.",
+    "encajeCueva": "Si CUEVA abre filial o socio pyme en Galicia (puertos, piedra natural, vino) podría plantear un I+D STEP de trazabilidad digital."
+  },
+  {
+    "id": "reg-mad-digitalizacion-industrial",
+    "nombre": "Ayudas a Pymes Industriales para Proyectos de Digitalización (A278, FEDER 2021–2027)",
+    "organismo": "Comunidad de Madrid – Consejería de Economía, Hacienda y Empleo (DG de Economía e Industria)",
+    "ambito": "Regional",
+    "territorio": "Comunidad de Madrid",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": 10,
+      "max": 35,
+      "texto": "10–35 % según tamaño y localización (mayor en ciertas zonas del Corredor del Henares y Sur Metropolitano)"
+    },
+    "importe": {
+      "min": null,
+      "max": 350000,
+      "texto": "Máx. 350.000 € (pequeña), 250.000 € (mediana), consultoría 20.000 €; inversión mínima 60.000 €"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "materiales-plasticos"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme",
+      "iot-rfid",
+      "ciberseguridad"
+    ],
+    "estado": "Prevista",
+    "fechas": {
+      "apertura": "2027-01-01",
+      "cierre": null,
+      "texto": "Crédito 2026 agotado; la ficha indica apertura el 01/01/2027; cada año desde 1 de enero hasta agotar fondos y como tarde 15 de septiembre"
+    },
+    "url": "https://www.comunidad.madrid/INVERSION/INDUSTRIA/AYUDAS-PYMES-DIGITALIZACION-INDUSTRIAL",
+    "fuentes": [
+      {
+        "url": "https://www.comunidad.madrid/INVERSION/INDUSTRIA/AYUDAS-PYMES-DIGITALIZACION-INDUSTRIAL",
+        "titulo": "Comunidad de Madrid – Ayudas Pymes Digitalización Industrial (act. 10/12/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Objeto, beneficiarios IAE 2–4, 10–35 %, máximos, mínimo 60.000 €, apertura 01/01/2027"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvención a pymes industriales madrileñas para proyectos globales de digitalización del proceso productivo ligados a una inversión inicial (nuevo establecimiento, ampliación, nuevas líneas o cambio fundamental del proceso). Incluye soluciones de negocio, plataformas colaborativas, digitalización de fabricación (robótica, fabricación aditiva, sensores), TIC en la cadena de valor y ciberseguridad. Tramitación por orden de presentación completa. Intensidad: 10–35 % según tamaño y localización (mayor en ciertas zonas del Corredor del Henares y Sur Metropolitano). Cuantías: Máx. 350.000 € (pequeña), 250.000 € (mediana), consultoría 20.000 €; inversión mínima 60.000 €.",
+    "requisitos": [
+      "Pyme mercantil con centro de trabajo en la Comunidad de Madrid",
+      "Actividad en IAE divisiones 2, 3 o 4",
+      "Inversión ≥60.000 € (no solo consultoría)",
+      "Mantener la inversión 3 años"
+    ],
+    "cautelas": "Excluye obra civil y leasing/renting. Conviene presentar a primeros de enero por el orden de entrada.",
+    "encajeCueva": "Para fabricantes madrileños de componentes o plásticos: CUEVA como solución de sensórica, trazabilidad y plataforma dentro del proyecto global."
+  },
+  {
+    "id": "reg-mad-pymes-innovadoras-ebt",
+    "nombre": "Ayudas para fomentar el crecimiento de pymes innovadoras de base tecnológica (A1001, línea 3 del programa de startups y pymes innovadoras)",
+    "organismo": "Comunidad de Madrid – Consejería de Educación, Ciencia y Universidades (DG de Investigación e Innovación Tecnológica)",
+    "ambito": "Regional",
+    "territorio": "Comunidad de Madrid",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      5,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No publicada en la ficha consultada"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No publicado en la ficha consultada"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "tic-software",
+      "transversal",
+      "salud",
+      "agroalimentario-ganaderia"
+    ],
+    "temas": [
+      "innovacion",
+      "capital-crecimiento",
+      "ia-datos",
+      "sostenibilidad"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-06-29",
+      "cierre": "2026-08-11",
+      "texto": "2026: 29/06–17/07/2026, ampliado a 28/07 y luego a 11/08/2026; en tramitación (propuesta provisional 23/11/2026)"
+    },
+    "url": "https://sede.comunidad.madrid/ayudas-becas-subvenciones/ayudas-desarrollo-pymes-innovadoras",
+    "fuentes": [
+      {
+        "url": "https://sede.comunidad.madrid/ayudas-becas-subvenciones/ayudas-desarrollo-pymes-innovadoras",
+        "titulo": "Sede Comunidad de Madrid – Ayudas para el crecimiento de pymes innovadoras de base tecnológica 2026",
+        "consultado": "2026-12-19",
+        "dato": "Objeto S3, pymes con >5 años, plazos 2026 y estado"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayudas de la Comunidad de Madrid para proyectos empresariales de pymes innovadoras de base tecnológica con más de cinco años de antigüedad, alineados con la estrategia de especialización inteligente (transformación digital, tecnologías habilitadoras avanzadas, transición ecológica, salud, biotecnología y agroalimentación), que impulsen crecimiento, productividad e innovación con cierto riesgo tecnológico o industrial. Forma parte de un programa con líneas complementarias para startups. Calendario: 2026: 29/06–17/07/2026, ampliado a 28/07 y luego a 11/08/2026; en tramitación (propuesta provisional 23/11/2026). Requisitos clave: Pyme innovadora con más de 5 años desde el alta en IAE; Centro de trabajo en la Comunidad de Madrid; Proyecto alineado con la S3 madrileña.",
+    "requisitos": [
+      "Pyme innovadora con más de 5 años desde el alta en IAE",
+      "Centro de trabajo en la Comunidad de Madrid",
+      "Proyecto alineado con la S3 madrileña"
+    ],
+    "cautelas": "Intensidad, importes y presupuesto no publicados en la ficha; existen otras líneas (startups de base científica, cheque innovación) no catalogadas aquí.",
+    "encajeCueva": "Si CUEVA o un socio tecnológico tiene sede en Madrid y antigüedad suficiente, podría financiar el escalado de la plataforma."
+  },
+  {
+    "id": "reg-mur-id-ris4",
+    "nombre": "Ayudas del INFO para fomentar la I+D empresarial en el marco de la RIS4 Región de Murcia (tecnologías duales; tramitación anticipada)",
+    "organismo": "Instituto de Fomento de la Región de Murcia (INFO)",
+    "ambito": "Regional",
+    "territorio": "Región de Murcia",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Autónomo",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Modalidad 2: cooperación efectiva entre varias empresas independientes con al menos una pyme",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": 35,
+      "max": 60,
+      "texto": "Individual: mediana 35 %, pequeña 45 %; cooperación: grande 40 %, mediana 50 %, pequeña 60 %"
+    },
+    "importe": {
+      "min": null,
+      "max": 350000,
+      "texto": "Máx. 120.000 € (individual) y 350.000 € (cooperación) por proyecto; gasto mínimo 70.000 € por proyecto y solicitante"
+    },
+    "presupuesto": "3.000.000 € (anualidades 2027–2029, FEDER)",
+    "sectores": [
+      "transversal",
+      "industria-manufactura",
+      "infraestructuras"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-07-07",
+      "cierre": "2026-09-18",
+      "texto": "Desde el día siguiente al extracto (BORM 06/07/2026) hasta el 18/09/2026 a las 14:00"
+    },
+    "url": "https://www.borm.es/services/anuncio/ano/2026/numero/3261/pdf?id=843943",
+    "fuentes": [
+      {
+        "url": "https://www.borm.es/services/anuncio/ano/2026/numero/3261/pdf?id=843943",
+        "titulo": "BORM 153 (06/07/2026) – Extracto convocatoria I+D empresarial RIS4 (BDNS 916163)",
+        "consultado": "2026-12-19",
+        "dato": "Objeto (tecnologías duales, defensa, seguridad, reconstrucción), modalidades, cuantías, intensidades, presupuesto, plazo 18/09/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria del INFO, cofinanciada por FEDER, para proyectos de I+D empresarial que den solución novedosa a problemas actuales y futuros mediante tecnologías duales o de doble uso (civil y seguridad/protección civil) dentro de las áreas de la RIS4 murciana y las temáticas de defensa, seguridad y reconstrucción. Modalidad individual para pymes y modalidad en cooperación entre empresas independientes. Las bases (Orden 16/01/2024, mod. 2026) contemplan también transferencia tecnológica. Intensidad: Individual: mediana 35 %, pequeña 45 %; cooperación: grande 40 %, mediana 50 %, pequeña 60 %. Cuantías: Máx. 120.000 € (individual) y 350.000 € (cooperación) por proyecto; gasto mínimo 70.000 € por proyecto y solicitante.",
+    "requisitos": [
+      "Empresa con actividad en la Región de Murcia",
+      "Proyecto en áreas RIS4 con enfoque dual",
+      "Gasto mínimo 70.000 €"
+    ],
+    "cautelas": "El foco temático de 2026 (dual/defensa/reconstrucción) puede variar en próximas convocatorias.",
+    "encajeCueva": "Encaje posible vía 'reconstrucción': vivienda industrializada de emergencia con trazabilidad CUEVA, en cooperación con un fabricante murciano."
+  },
+  {
+    "id": "reg-mur-inversiones-productivas",
+    "nombre": "Ayudas del INFO a inversiones productivas y tecnológicas de pymes",
+    "organismo": "Instituto de Fomento de la Región de Murcia (INFO)",
+    "ambito": "Regional",
+    "territorio": "Región de Murcia",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      8,
+      9
+    ],
+    "intensidad": {
+      "min": 40,
+      "max": 50,
+      "texto": "Pequeña hasta 50 %, mediana hasta 40 % (según prensa)"
+    },
+    "importe": {
+      "min": null,
+      "max": 50000,
+      "texto": "Máx. 50.000 € por beneficiario (según prensa)"
+    },
+    "presupuesto": "4,5 M€ concedidos en la convocatoria 2026 (91 proyectos)",
+    "sectores": [
+      "industria-manufactura",
+      "transversal"
+    ],
+    "temas": [
+      "industria-4.0",
+      "capital-crecimiento",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria 2026 resuelta (agosto de 2026); próxima convocatoria sin fecha"
+    },
+    "url": "https://www.institutofomentomurcia.es/",
+    "fuentes": [
+      {
+        "url": "https://www.merca2.es/2026/08/09/ayudas-pymes-murcia-2026-2433293/",
+        "titulo": "Merca2 – Murcia destina 14 millones a proyectos productivos (09/08/2026, prensa)",
+        "consultado": "2026-12-19",
+        "dato": "4,5 M€ concedidos, intensidades 50/40 %, máx. 50.000 €, tipos de inversión"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Línea del INFO que subvenciona inversiones productivas y tecnológicas de pymes en la Región de Murcia: creación de nuevos establecimientos, ampliación de capacidad, diversificación de la producción y transformación de procesos, incluidas instalaciones y maquinaria. La convocatoria 2026 apoyó 91 proyectos con 4,5 M€ y 13,9 M€ de inversión movilizada. Intensidad: Pequeña hasta 50 %, mediana hasta 40 % (según prensa). Cuantías: Máx. 50.000 € por beneficiario (según prensa). Calendario: Convocatoria 2026 resuelta (agosto de 2026); próxima convocatoria sin fecha.",
+    "requisitos": [
+      "Pyme con proyecto productivo en la Región de Murcia",
+      "Inversión inicial en activos productivos"
+    ],
+    "cautelas": "Datos procedentes de prensa; no se ha leído la convocatoria oficial ni su extracto BORM.",
+    "encajeCueva": "Para socios fabricantes murcianos que incorporen digitalización CUEVA en una ampliación de capacidad."
+  },
+  {
+    "id": "reg-nav-proyectos-id",
+    "nombre": "Ayudas para realizar proyectos de I+D (Gobierno de Navarra)",
+    "organismo": "Gobierno de Navarra – DG de Transición Energética y Digital, I+D+i Empresarial y Emprendimiento",
+    "ambito": "Regional",
+    "territorio": "Navarra",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Centro tecnológico",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Modalidades individual, colaboración (≥2 empresas independientes, al menos una pyme) y transferencia (empresas + agentes SINAI)",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No confirmada en fuente oficial (agregador privado: 10–70 %)"
+    },
+    "importe": {
+      "min": null,
+      "max": 500000,
+      "texto": "Referencia convocatoria anterior: máx. 200.000 € por empresa y modalidad; 500.000 € entre todos los socios en colaboración/transferencia"
+    },
+    "presupuesto": "11 M€ en la convocatoria aprobada en noviembre de 2024 (referencia)",
+    "sectores": [
+      "industria-manufactura",
+      "transversal",
+      "energia"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria anual; la de 2026 figura en resolución en el buscador de trámites. Un agregador indica plazo 13/08–08/09/2026 (no verificado)"
+    },
+    "url": "https://www.navarra.es/es/tramites/on/-/line/ayudas-para-realizar-proyectos-de-i-d-convocatoria-2025",
+    "fuentes": [
+      {
+        "url": "https://www.navarra.es/es/-/nota-prensa/el-gobierno-foral-dedica-11-millones-a-dinamizar-proyectos-de-i-d-en-empresas-y-aumentar-la-competitividad-tecnologica-de-navarra",
+        "titulo": "Gobierno de Navarra – El Gobierno foral dedica 11 millones a proyectos de I+D en empresas (27/11/2024)",
+        "consultado": "2026-12-19",
+        "dato": "Modalidades, máximos 200.000/500.000 €, 40 % FEDER, duración máx. 2 años"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Convocatoria anual del Gobierno de Navarra para proyectos de investigación industrial y desarrollo experimental de empresas con centro de trabajo en Navarra, cofinanciada por FEDER. Contempla proyectos individuales, de colaboración entre empresas (con al menos una pyme) y de transferencia de conocimiento con agentes del Sistema Navarro de I+D+i (SINAI). Proyectos de hasta dos años. Cuantías: Referencia convocatoria anterior: máx. 200.000 € por empresa y modalidad; 500.000 € entre todos los socios en colaboración/transferencia. Calendario: Convocatoria anual; la de 2026 figura en resolución en el buscador de trámites. Un agregador indica plazo 13/08–08/09/2026 (no verificado).",
+    "requisitos": [
+      "Centro de trabajo en Navarra donde se realice la I+D",
+      "En colaboración, al menos una pyme"
+    ],
+    "cautelas": "No se ha podido leer la ficha ni la resolución de la convocatoria 2026; cifras de la convocatoria anterior.",
+    "encajeCueva": "CUEVA podría colaborar con un fabricante navarro de construcción industrializada o con un agente SINAI en la modalidad de transferencia."
+  },
+  {
+    "id": "reg-nav-bonos-sic",
+    "nombre": "Ayudas para la elaboración y presentación de proyectos a programas suprarregionales de I+D+i (Bonos SIC) – convocatoria 2026",
+    "organismo": "Gobierno de Navarra – Servicio de Planificación, Digitalización e I+D+i Empresarial",
+    "ambito": "Regional",
+    "territorio": "Navarra",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Centro tecnológico"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No publicada en la ficha consultada"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No publicado en la ficha consultada"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "i+d",
+      "internacionalizacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria 2026 aprobada por Resolución 48E/2026 (BON 2026/90); en resolución"
+    },
+    "url": "https://www.navarra.es/es/tramites/on/-/line/ayudas-para-la-elaboracion-y-presentacion-de-proyectos-a-los-programas-comunitarios-de-i-d-i-bonos-sic",
+    "fuentes": [
+      {
+        "url": "https://www.navarra.es/es/tramites/on/-/line/ayudas-para-la-elaboracion-y-presentacion-de-proyectos-a-los-programas-comunitarios-de-i-d-i-bonos-sic",
+        "titulo": "Navarra.es – Bonos SIC convocatoria 2026",
+        "consultado": "2026-12-19",
+        "dato": "Objeto, beneficiarios, Resolución 48E/2026, estado en resolución"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Ayuda que reembolsa la contratación de consultoras que hayan elaborado propuestas de I+D+i presentadas a programas suprarregionales (Horizonte Europa u otros europeos, y programas nacionales del CDTI) que no obtuvieron financiación. Dirigida a empresas y agentes del SINAI. Reduce el riesgo de preparar propuestas competitivas. Calendario: Convocatoria 2026 aprobada por Resolución 48E/2026 (BON 2026/90); en resolución. Requisitos clave: Empresa o agente SINAI con actividad en Navarra; Propuesta presentada y no financiada en un programa suprarregional.",
+    "requisitos": [
+      "Empresa o agente SINAI con actividad en Navarra",
+      "Propuesta presentada y no financiada en un programa suprarregional"
+    ],
+    "cautelas": "Importe por bono, intensidad y plazos no publicados en la ficha; consultar Resolución 48E/2026.",
+    "encajeCueva": "Para socios navarros que coordinen con CUEVA propuestas a Horizonte Europa o CDTI, cubriendo el coste de preparación si no prosperan."
+  },
+  {
+    "id": "reg-pv-hazitek",
+    "nombre": "HAZITEK – Programa de apoyo a la I+D empresarial (2026)",
+    "organismo": "Gobierno Vasco – Departamento de Industria, Transición Energética y Sostenibilidad (gestión SPRI)",
+    "ambito": "Regional",
+    "territorio": "País Vasco",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Proyectos en cooperación con solicitud integrada liderada por una empresa y acuerdo de cooperación; estratégicos con colaboración público-privada",
+    "trl": [
+      3,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No indicada en la ficha; FEDER cofinancia el 40 % de lo subvencionado"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Transformadores: presupuesto anual mínimo por empresa 250.000 € e infraestructura >20 M€"
+    },
+    "presupuesto": "169.000.000 € (1.ª convocatoria: 47 M€ competitivos, 70 M€ estratégicos, 26 M€ transformadores; 2.ª: 26 M€ transformadores) más ampliación de 50 M€",
+    "sectores": [
+      "industria-manufactura",
+      "energia",
+      "transversal"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "industria-4.0"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": "2026-09-16",
+      "texto": "1.ª convocatoria cerrada en febrero de 2026 y resuelta el 08/06/2026; 2.ª (solo transformadores) 17/07–16/09/2026, resuelta 22/10/2026. Convocatoria anual"
+    },
+    "url": "http://www.euskadi.eus/ayuda_subvencion/2025/hazitek-2026/web01-tramite/es/",
+    "fuentes": [
+      {
+        "url": "http://www.euskadi.eus/ayuda_subvencion/2025/hazitek-2026/web01-tramite/es/",
+        "titulo": "Euskadi.eus – Hazitek 2026",
+        "consultado": "2026-12-19",
+        "dato": "Líneas competitivo/estratégico/transformador, beneficiarios, reglas de cooperación, presupuesto 169 M€, fechas 2.ª convocatoria"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Principal programa vasco de ayudas a la I+D industrial. Financia proyectos competitivos (investigación industrial o desarrollo experimental de productos, procesos o servicios nuevos o mejorados), estratégicos (sectores prioritarios del Plan de Industria Euskadi 2030 con colaboración público-privada) y transformadores (infraestructuras de I+D y ensayo de más de 20 M€ con agentes de la RVCTI). Admite cooperación entre empresas, incluso transnacional. Cuantías: Transformadores: presupuesto anual mínimo por empresa 250.000 € e infraestructura >20 M€. Calendario: 1.ª convocatoria cerrada en febrero de 2026 y resuelta el 08/06/2026; 2.ª (solo transformadores) 17/07–16/09/2026, resuelta 22/10/2026. Convocatoria anual.",
+    "requisitos": [
+      "Instalación productiva y plantilla propia en el País Vasco",
+      "Actividades subvencionables ejecutadas en Euskadi",
+      "Acuerdo de cooperación en proyectos en consorcio"
+    ],
+    "cautelas": "Intensidades por tipología no extraídas de la ficha; la convocatoria 2027 no está publicada.",
+    "encajeCueva": "Un fabricante vasco de construcción industrializada o maquinaria podría liderar un Hazitek competitivo con CUEVA como subcontratista o socio tecnológico."
+  },
+  {
+    "id": "reg-pv-renove-smart-industry",
+    "nombre": "Renove Smart Industry 2026 (máquina avanzada e Industria 4.0)",
+    "organismo": "SPRI – Agencia Vasca de Desarrollo Empresarial (Departamento de Industria del Gobierno Vasco)",
+    "ambito": "Regional",
+    "territorio": "País Vasco",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      8,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Subvención a fondo perdido; porcentaje no indicado en la nota oficial"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Inversión mínima 50.000 € por proyecto"
+    },
+    "presupuesto": "13.000.000 € en 2026 tras ampliación de 4 M€",
+    "sectores": [
+      "industria-manufactura"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria 2026 cerrada (plazo hasta abril de 2026 según BOPV citado en búsqueda, no leído); programa anual"
+    },
+    "url": "https://www.euskadi.eus/gobierno-vasco/-/noticia/2026/el-gobierno-vasco-amplia-13-millones-euros-presupuesto-del-programa-renove-smart-industry-acelerar-modernizacion-tecnologica-pymes-maquina-avanzada/",
+    "fuentes": [
+      {
+        "url": "https://www.euskadi.eus/gobierno-vasco/-/noticia/2026/el-gobierno-vasco-amplia-13-millones-euros-presupuesto-del-programa-renove-smart-industry-acelerar-modernizacion-tecnologica-pymes-maquina-avanzada/",
+        "titulo": "Gobierno Vasco – Amplía a 13 millones Renove Smart Industry (01/04/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Objeto (máquina avanzada hardware/software Industria 4.0), pymes, inversión mínima 50.000 €, presupuesto 13 M€"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa anual de la SPRI para que pymes industriales adquieran máquinas y equipos avanzados nuevos, hardware y software, dentro de proyectos de Industria 4.0 y fabricación avanzada. Inversión mínima de 50.000 € por proyecto. Presupuesto 2026 ampliado hasta 13 M€ por la alta demanda. Intensidad: Subvención a fondo perdido; porcentaje no indicado en la nota oficial. Cuantías: Inversión mínima 50.000 € por proyecto. Calendario: Convocatoria 2026 cerrada (plazo hasta abril de 2026 según BOPV citado en búsqueda, no leído); programa anual.",
+    "requisitos": [
+      "Pyme industrial (o de servicios conexos) con establecimiento en el País Vasco",
+      "Inversión ≥50.000 € en máquina avanzada nueva"
+    ],
+    "cautelas": "Intensidad y plazo exactos no leídos en la orden; la nota habla de pymes del sector de máquina-herramienta avanzada, mientras otras fuentes lo describen para pymes industriales en general.",
+    "encajeCueva": "Un prefabricador vasco puede adquirir maquinaria avanzada conectada que incorpore la capa de identidad/eventos de CUEVA."
+  },
+  {
+    "id": "reg-pv-economia-circular",
+    "nombre": "Subvenciones para innovación en economía circular 2026 (Ecodiseño y Demostración; Ecoinnovación Estratégica; Pyme Circular)",
+    "organismo": "Gobierno Vasco – Dirección de Economía Circular, con Ihobe como entidad colaboradora",
+    "ambito": "Regional",
+    "territorio": "País Vasco",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Asociación/clúster",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Líneas 1 y 2: empresas promotoras o socias y agrupaciones; línea 3: agrupación coordinada por un agente intermedio con pymes participantes",
+    "trl": [
+      4,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No indicada en la ficha"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Línea 1: 300.000 €; línea 2: 700.000 €; línea 3: 500.000 € (dotación por línea)"
+    },
+    "presupuesto": "1.500.000 €",
+    "sectores": [
+      "economia-circular",
+      "industria-manufactura",
+      "materiales-plasticos",
+      "construccion-industrializada"
+    ],
+    "temas": [
+      "economia-circular",
+      "sostenibilidad",
+      "pasaporte-digital-producto",
+      "innovacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": "2026-03-26",
+      "texto": "Orden publicada en BOPV de 22/12/2025; solicitudes hasta 26/03/2026 (23:59); resuelta el 11/09/2026"
+    },
+    "url": "https://www.euskadi.eus/ayuda_subvencion/2025/subvenciones-para-innovacion-en-economia-circular-2026/web01-tramite/es/",
+    "fuentes": [
+      {
+        "url": "https://www.euskadi.eus/ayuda_subvencion/2025/subvenciones-para-innovacion-en-economia-circular-2026/web01-tramite/es/",
+        "titulo": "Euskadi.eus – Subvenciones para innovación en economía circular 2026",
+        "consultado": "2026-12-19",
+        "dato": "Líneas y dotaciones, beneficiarios, plazo hasta 26/03/2026, resolución 11/09/2026, contacto Ihobe"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria anual del Gobierno Vasco, gestionada con Ihobe, para innovación ambiental en empresas industriales: ecodiseño y demostración de soluciones circulares, ecoinnovación estratégica y proyectos colectivos de pymes circulares coordinados por un agente intermedio (clúster, asociación o agencia). Concurrencia competitiva. Habitualmente se convoca a final de año con plazo en el primer trimestre. Cuantías: Línea 1: 300.000 €; línea 2: 700.000 €; línea 3: 500.000 € (dotación por línea). Calendario: Orden publicada en BOPV de 22/12/2025; solicitudes hasta 26/03/2026 (23:59); resuelta el 11/09/2026.",
+    "requisitos": [
+      "Empresa o agrupación con actividad en el País Vasco",
+      "Proyecto de economía circular con impacto ambiental medible",
+      "Línea 3: coordinación por agente intermedio"
+    ],
+    "cautelas": "Intensidades y máximos por proyecto no publicados en la ficha; la convocatoria 2027 podría publicarse en el BOPV a finales de 2026 o inicios de 2027 (no confirmado).",
+    "encajeCueva": "MOOLDE (encofrado de plástico reciclado) y el pasaporte digital de producto encajan en ecodiseño/demostración con un fabricante vasco o en Pyme Circular vía clúster."
+  },
+  {
+    "id": "reg-rio-cheque-digitalizacion",
+    "nombre": "Cheque Digitalización 2026 (programa Cheque Innovación) – ADER",
+    "organismo": "Agencia de Desarrollo Económico de La Rioja (ADER)",
+    "ambito": "Regional",
+    "territorio": "La Rioja",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Autónomo"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": 50,
+      "max": 70,
+      "texto": "50–70 % según agregador privado (no verificado)"
+    },
+    "importe": {
+      "min": null,
+      "max": 14000,
+      "texto": "Máx. 14.000 €; inversión mínima 3.000 € (agregador, no verificado)"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "agroalimentario-ganaderia",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "digitalizacion-pyme",
+      "industria-4.0",
+      "ia-datos"
+    ],
+    "estado": "Abierta",
+    "fechas": {
+      "apertura": "2026-04-17",
+      "cierre": "2027-02-12",
+      "texto": "Resolución ADER de 14/04/2026; plazo hasta 12/02/2027 por orden de entrada según agregadores (no verificado en BOR)"
+    },
+    "url": "https://www.ader.es/",
+    "fuentes": [
+      {
+        "url": "https://www.iberley.es/subvenciones/subvenciones-promocion-innovacion-empresarial-programa-cheque-innovacion-convocatoria-cheque-digitalizacion-2026-27214523",
+        "titulo": "Iberley – Cheque Digitalización 2026 (fuente secundaria)",
+        "consultado": "2026-12-19",
+        "dato": "Resolución de 14/04/2026 y plazo hasta 12/02/2027"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Cheque de la ADER para que empresas riojanas contraten servicios o implanten soluciones de digitalización (TIC transversal, aplicación de inteligencia artificial y tecnologías Industria 4.0, según el antecedente de 2024). Concesión por orden de entrada mientras haya crédito. Bases en la Orden EIE/69/2024. Intensidad: 50–70 % según agregador privado (no verificado). Cuantías: Máx. 14.000 €; inversión mínima 3.000 € (agregador, no verificado). Calendario: Resolución ADER de 14/04/2026; plazo hasta 12/02/2027 por orden de entrada según agregadores (no verificado en BOR).",
+    "requisitos": [
+      "Empresa con centro de trabajo en La Rioja",
+      "Proyecto de digitalización con proveedor externo"
+    ],
+    "cautelas": "Las webs del Gobierno de La Rioja bloquearon la consulta automatizada; cuantías y plazos proceden de agregadores. Verificar en ader.es y BOR.",
+    "encajeCueva": "Bodegas y agroindustria riojanas podrían usar el cheque para un primer despliegue de trazabilidad CUEVA (vino, pasaporte de producto)."
+  },
+  {
+    "id": "reg-rio-idi-mercado",
+    "nombre": "Subvenciones ADER a proyectos de I+D+i orientados al mercado (individuales y colectivos)",
+    "organismo": "Agencia de Desarrollo Económico de La Rioja (ADER)",
+    "ambito": "Regional",
+    "territorio": "La Rioja",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Autónomo",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Proyectos individuales o colectivos",
+    "trl": [
+      3,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No confirmada"
+    },
+    "importe": {
+      "min": null,
+      "max": 600000,
+      "texto": "Referencia 2025: hasta 400.000 € (individual) y 600.000 € (colectivo), según noticia citada en búsqueda"
+    },
+    "presupuesto": "Referencia 2025: ≈5,5 M€; ADER destina 45,15 M€ al conjunto de sus convocatorias de 2026",
+    "sectores": [
+      "agroalimentario-ganaderia",
+      "industria-manufactura",
+      "transversal"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria anual (abril en 2025); fechas de 2026 no confirmadas"
+    },
+    "url": "https://www.ader.es/",
+    "fuentes": [
+      {
+        "url": "https://leyton.com/wp-content/blogs.dir/11/files/2025/10/LeytonIberia_WP_Ayuda-Proyectos-IDi-orientados-al-mercado-2025_La-Rioja.pdf",
+        "titulo": "Leyton – Proyectos I+D+i orientados al mercado 2025 La Rioja (fuente secundaria)",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios: empresas con centro de trabajo en La Rioja"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Línea principal de la ADER para proyectos de investigación industrial, desarrollo experimental e innovación en procesos y organización de empresas riojanas, en modalidad individual o colectiva. Es la referencia para I+D empresarial en La Rioja, con importes relevantes para proyectos colectivos. Cuantías: Referencia 2025: hasta 400.000 € (individual) y 600.000 € (colectivo), según noticia citada en búsqueda. Calendario: Convocatoria anual (abril en 2025); fechas de 2026 no confirmadas. Requisitos clave: Empresa con centro de trabajo en La Rioja y alta censal; Proyecto de I+D o innovación orientado a mercado.",
+    "requisitos": [
+      "Empresa con centro de trabajo en La Rioja y alta censal",
+      "Proyecto de I+D o innovación orientado a mercado"
+    ],
+    "cautelas": "No se ha podido consultar ninguna página oficial (bloqueo de larioja.org); cifras de 2025 de fuentes secundarias.",
+    "encajeCueva": "Proyecto colectivo con bodegas o industria riojana para trazabilidad y gemelo digital del proceso, con CUEVA como socio tecnológico."
+  },
+  {
+    "id": "reg-ast-inversion-empresarial",
+    "nombre": "Subvenciones para Proyectos de Inversión Empresarial 2026 (SEKUENS)",
+    "organismo": "Agencia de Ciencia, Competitividad Empresarial e Innovación Asturiana (SEKUENS)",
+    "ambito": "Regional",
+    "territorio": "Principado de Asturias",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      8,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Según bases (Resolución 12/05/2017 mod. 2020); no en extracto"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Inversión subvencionable entre 30.000 € y 1.000.000 €"
+    },
+    "presupuesto": "1.500.000 € (FEDER y presupuesto propio)",
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "transversal"
+    ],
+    "temas": [
+      "capital-crecimiento",
+      "industria-4.0"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-06-24",
+      "cierre": "2026-07-31",
+      "texto": "Desde el día siguiente al extracto (BOPA 23/06/2026) hasta el 31/07/2026 a las 14:00"
+    },
+    "url": "https://www.sekuens.es/",
+    "fuentes": [
+      {
+        "url": "https://www.asturias.es/bopa/2026/06/23/2026-05130.pdf",
+        "titulo": "BOPA 119 (23/06/2026) – Extracto convocatoria Proyectos de Inversión Empresarial 2026 (BDNS 913480)",
+        "consultado": "2026-12-19",
+        "dato": "Pymes, inversión 30.000–1.000.000 €, 1,5 M€, plazo hasta 31/07/2026, concurrencia competitiva"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria anual de la agencia SEKUENS que subvenciona proyectos de inversión empresarial de pymes en el Principado de Asturias en régimen de concurrencia competitiva, con un único programa de subvención a la inversión. Financiada con presupuesto de la agencia y FEDER. Intensidad: Según bases (Resolución 12/05/2017 mod. 2020); no en extracto. Cuantías: Inversión subvencionable entre 30.000 € y 1.000.000 €. Calendario: Desde el día siguiente al extracto (BOPA 23/06/2026) hasta el 31/07/2026 a las 14:00. Requisitos clave: Pyme con proyecto en Asturias; Inversión subvencionable 30.000–1.000.000 €.",
+    "requisitos": [
+      "Pyme con proyecto en Asturias",
+      "Inversión subvencionable 30.000–1.000.000 €"
+    ],
+    "cautelas": "Intensidad no indicada en el extracto. Convocatoria 2026 cerrada.",
+    "encajeCueva": "Para socios asturianos (metal, prefabricado) que inviertan en capacidad con integración digital CUEVA."
+  },
+  {
+    "id": "reg-ast-transferencia-internacionalizacion-idi",
+    "nombre": "Subvenciones de transferencia de conocimiento y tecnología e internacionalización de la I+D+i (2026)",
+    "organismo": "Agencia de Ciencia, Competitividad Empresarial e Innovación Asturiana (SEKUENS)",
+    "ambito": "Regional",
+    "territorio": "Principado de Asturias",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Universidad",
+      "Centro tecnológico",
+      "Asociación/clúster",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Modalidad B (misiones internacionales) solo para consorcios, agrupaciones o asociaciones empresariales con actividad de I+D+i",
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Según bases (Resolución 02/07/2024)"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No incluido en la parte leída del extracto"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "internacionalizacion",
+      "i+d",
+      "emprendimiento"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-08-18",
+      "cierre": "2026-09-30",
+      "texto": "Desde el día siguiente al extracto (BOPA 17/08/2026) hasta 30/09/2026 a las 14:00; actuaciones 2026–2027"
+    },
+    "url": "https://www.sekuens.es/",
+    "fuentes": [
+      {
+        "url": "https://www.asturias.es/bopa/2026/08/17/2026-06817.pdf",
+        "titulo": "BOPA 158 (17/08/2026) – Extracto transferencia e internacionalización I+D+i 2026 (BDNS 924384)",
+        "consultado": "2026-12-19",
+        "dato": "Modalidades A–E, beneficiarios, objeto (preparación de propuestas internacionales), plazo hasta 30/09/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayudas en concurrencia competitiva para empresas y centros de investigación asturianos destinadas a la transferencia de tecnología transnacional (A), misiones internacionales (B), participación en propuestas internacionales de I+D+i, es decir, actividades preparatorias (C), consultoría (D) y creación de spin-offs y empresas de base tecnológica (E). Las empresas deben tener al menos una persona trabajadora a tiempo completo. Intensidad: Según bases (Resolución 02/07/2024). Calendario: Desde el día siguiente al extracto (BOPA 17/08/2026) hasta 30/09/2026 a las 14:00; actuaciones 2026–2027. Requisitos clave: Establecimiento productivo en Asturias; Actividad de I+D+i; Al menos 1 trabajador a tiempo completo (empresas).",
+    "requisitos": [
+      "Establecimiento productivo en Asturias",
+      "Actividad de I+D+i",
+      "Al menos 1 trabajador a tiempo completo (empresas)"
+    ],
+    "cautelas": "Cuantías por modalidad no extraídas (segunda página del extracto no leída en detalle).",
+    "encajeCueva": "Un socio asturiano podría financiar la preparación de una propuesta Horizonte Europa con CUEVA (modalidad C) o misiones comerciales tecnológicas (B vía clúster)."
+  },
+  {
+    "id": "reg-ast-atd-transformacion-digital",
+    "nombre": "Programa de ayuda a la Transformación Digital (ATD) – SEKUENS",
+    "organismo": "Agencia de Ciencia, Competitividad Empresarial e Innovación Asturiana (SEKUENS)",
+    "ambito": "Regional",
+    "territorio": "Principado de Asturias",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 50,
+      "texto": "50 % según agregador privado (no verificado)"
+    },
+    "importe": {
+      "min": 10000,
+      "max": 175000,
+      "texto": "Presupuesto de proyecto 10.000–175.000 € según agregador (no verificado); colaboraciones externas ≤30 %"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "transversal"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria 2026 cerrada (fuentes secundarias sitúan el plazo entre marzo y mayo de 2026)"
+    },
+    "url": "https://www.sekuens.es/",
+    "fuentes": [
+      {
+        "url": "https://leyton.com/es/wp-content/uploads/sites/12/2026/03/LeytonIberia_WP_SEKUENS-Programa-de-ayuda-a-la-Transformacion-Digital-ATD-Asturias_2026.pdf",
+        "titulo": "Leyton – SEKUENS ATD Asturias 2026 (fuente secundaria)",
+        "consultado": "2026-12-19",
+        "dato": "Objeto Industria 4.0, exclusiones, ejecución en Asturias, colaboraciones ≤30 %"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Programa de SEKUENS para inversiones que implanten soluciones de Industria 4.0 y mejoren la competitividad mediante transformación digital: tecnologías habilitadoras, sistemas avanzados de gestión y digitalización de operaciones industriales. Excluye sustituir equipos sin salto tecnológico o compras no integradas en un proyecto 4.0. Ejecución íntegra en Asturias. Intensidad: 50 % según agregador privado (no verificado). Cuantías: Presupuesto de proyecto 10.000–175.000 € según agregador (no verificado); colaboraciones externas ≤30 %. Calendario: Convocatoria 2026 cerrada (fuentes secundarias sitúan el plazo entre marzo y mayo de 2026).",
+    "requisitos": [
+      "Pyme con proyecto en Asturias",
+      "Proyecto integrado de Industria 4.0",
+      "Solicitud previa a la inversión"
+    ],
+    "cautelas": "Sin fuente oficial consultada; fechas e intensidades discrepantes entre agregadores.",
+    "encajeCueva": "Para industria asturiana que implante la plataforma CUEVA como proyecto 4.0 (sensórica, eventos, reglas)."
+  },
+  {
+    "id": "reg-and-id-empresarial",
+    "nombre": "Incentivos a la I+D empresarial de Andalucía TRADE (convocatorias no competitiva y competitiva 2026, Fondo FAST)",
+    "organismo": "Andalucía TRADE – Agencia Andaluza de Promoción Exterior y Desarrollo Empresarial (Junta de Andalucía)",
+    "ambito": "Regional",
+    "territorio": "Andalucía",
+    "instrumento": "Mixto",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": null,
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 50,
+      "texto": "Hasta el 50 % de la inversión elegible (convocatoria de I+D)"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No indicado por proyecto"
+    },
+    "presupuesto": "88 M€ en 2026: 18 M€ no competitiva, 70 M€ competitiva; Fondo FAST 30 M€ de fondos propios",
+    "sectores": [
+      "transversal",
+      "industria-manufactura",
+      "energia",
+      "agroalimentario-ganaderia"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "capital-crecimiento"
+    ],
+    "estado": "Prevista",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria no competitiva anterior cerrada el 30/06/2026; nueva no competitiva anunciada para septiembre de 2026 y competitiva antes de fin de 2026 (fechas no confirmadas)"
+    },
+    "url": "https://www.andaluciatrade.es/noticias/andalucia-trade-lanzara-88-millones-ayudas-investigacion-desarrollo-2026/",
+    "fuentes": [
+      {
+        "url": "https://www.andaluciatrade.es/noticias/andalucia-trade-lanzara-88-millones-ayudas-investigacion-desarrollo-2026/",
+        "titulo": "Andalucía TRADE lanzará 88 millones en ayudas a la I+D en 2026 (23/07/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Presupuestos por línea, hasta 50 %, alineación S4 Andalucía, calendario previsto"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Paquete de incentivos de Andalucía TRADE para proyectos de investigación industrial y desarrollo experimental que desarrollen o mejoren productos, procesos o servicios en el marco de la estrategia S4 Andalucía. Incluye una convocatoria no competitiva (muy usada por micropymes), una competitiva para proyectos de mayor tamaño y el Fondo FAST para tecnologías digitales, deep tech, biotecnología y tecnologías limpias, abierto también a no pymes. Subvención de hasta el 50 %. Intensidad: Hasta el 50 % de la inversión elegible (convocatoria de I+D).",
+    "requisitos": [
+      "Empresa con establecimiento en Andalucía",
+      "Proyecto alineado con S4 Andalucía",
+      "Efecto incentivador"
+    ],
+    "cautelas": "No se han localizado los extractos BOJA de las convocatorias de septiembre y fin de 2026; instrumento del Fondo FAST (subvención o financiación) no detallado.",
+    "encajeCueva": "Un socio andaluz (fabricante de vivienda industrializada o puerto) podría presentar un I+D con CUEVA; el Fondo FAST encaja con su componente deep tech."
+  },
+  {
+    "id": "reg-and-internacionalizacion",
+    "nombre": "Subvenciones para el desarrollo del comercio exterior y la internacionalización de las pymes en Andalucía",
+    "organismo": "Andalucía TRADE (concede la Consejería de Economía, Hacienda y Fondos Europeos)",
+    "ambito": "Regional",
+    "territorio": "Andalucía",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Autónomo",
+      "Asociación/clúster"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": 65,
+      "max": 100,
+      "texto": "65 % general; 75 % ferias en EE. UU., México, Brasil, Canadá, Marruecos, Australia, China, India y Japón; viajes y estancias al 100 % con costes simplificados"
+    },
+    "importe": {
+      "min": null,
+      "max": 50000,
+      "texto": "Hasta 50.000 € por beneficiario y actuación"
+    },
+    "presupuesto": "11,5 M€ iniciales (FEDER Andalucía 2021–2027)",
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "internacionalizacion"
+    ],
+    "estado": "Abierta",
+    "fechas": {
+      "apertura": "2025-08-25",
+      "cierre": null,
+      "texto": "Abierta desde 25/08/2025 hasta diciembre de 2026; solicitud en los 4 meses siguientes a la actuación"
+    },
+    "url": "https://www.andaluciatrade.es/noticias/junta-impulsa-exportaciones-empresas-andaluzas-sufragara-100-gastos/",
+    "fuentes": [
+      {
+        "url": "https://www.andaluciatrade.es/noticias/junta-impulsa-exportaciones-empresas-andaluzas-sufragara-100-gastos/",
+        "titulo": "Andalucía TRADE – La Junta sufragará hasta el 100 % de gastos de exportación",
+        "consultado": "2026-12-19",
+        "dato": "Intensidades 65–100 %, 50.000 €, 11,5 M€, BOJA 162 de 25/08/2025, vigencia hasta diciembre de 2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvenciones para actividades de comercio exterior de pymes, autónomos y asociaciones empresariales andaluzas: ferias, misiones y eventos internacionales, con intensidad reforzada en mercados del plan de diversificación de exportaciones. Solicitud telemática a posteriori, dentro de los cuatro meses siguientes a la actuación. Intensidad: 65 % general; 75 % ferias en EE. UU., México, Brasil, Canadá, Marruecos, Australia, China, India y Japón; viajes y estancias al 100 % con costes simplificados. Cuantías: Hasta 50.000 € por beneficiario y actuación. Calendario: Abierta desde 25/08/2025 hasta diciembre de 2026; solicitud en los 4 meses siguientes a la actuación.",
+    "requisitos": [
+      "Establecimiento operativo en Andalucía",
+      "Solicitud en los 4 meses posteriores a la actuación"
+    ],
+    "cautelas": "Fecha exacta de fin (diciembre de 2026) no especificada; posible nueva convocatoria en 2027.",
+    "encajeCueva": "Socios andaluces de construcción industrializada podrían financiar presencia en ferias internacionales mostrando la plataforma CUEVA."
+  },
+  {
+    "id": "reg-ara-digitalizacion-pymes",
+    "nombre": "Ayudas a pequeñas y medianas empresas para actuaciones de digitalización (convocatoria 2026)",
+    "organismo": "Instituto Aragonés de Fomento (IAF) – Gobierno de Aragón",
+    "ambito": "Regional",
+    "territorio": "Aragón",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No indicada en la ficha consultada"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No indicado en la ficha consultada"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "salud"
+    ],
+    "temas": [
+      "digitalizacion-pyme",
+      "industria-4.0"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-03-18",
+      "cierre": "2026-04-09",
+      "texto": "Orden PEJ/443/2026: 18/03/2026–09/04/2026 (15 días hábiles); cerrada"
+    },
+    "url": "https://www.aragon.es/tramitador/-/tramite/ayudas-pequenas-medianas-empresas-actuaciones-digitalizacion/convocatoria-2026",
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/tramitador/-/tramite/ayudas-pequenas-medianas-empresas-actuaciones-digitalizacion/convocatoria-2026",
+        "titulo": "Aragón – Trámite 11468, digitalización pymes 2026",
+        "consultado": "2026-12-19",
+        "dato": "IAF, objeto, beneficiarios por CNAE, plazo 18/03–09/04/2026, Orden PEJ/443/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayudas del IAF para pymes de Zaragoza y Huesca que inviertan en software y hardware, desarrollo e implantación de soluciones de digitalización y consultoría externa vinculada. Dirigidas a la industria manufacturera (CNAE sección C, divisiones 10–33) y a ciertas actividades sociosanitarias. Teruel cuenta con una línea propia del Fondo de Transición Justa. Calendario: Orden PEJ/443/2026: 18/03/2026–09/04/2026 (15 días hábiles); cerrada. Requisitos clave: Pyme constituida con actividad en Zaragoza o Huesca; CNAE 2025 sección C (10–33), P (84.22, 84.24) o R (86–88); Excluidas entidades sin ánimo de lucro y comunidades de bienes.",
+    "requisitos": [
+      "Pyme constituida con actividad en Zaragoza o Huesca",
+      "CNAE 2025 sección C (10–33), P (84.22, 84.24) o R (86–88)",
+      "Excluidas entidades sin ánimo de lucro y comunidades de bienes"
+    ],
+    "cautelas": "Intensidad e importes en la Orden PEJ/443/2026 (no leída).",
+    "encajeCueva": "Fabricantes aragoneses de componentes o módulos podrían financiar la implantación de CUEVA como proyecto de digitalización."
+  },
+  {
+    "id": "reg-ara-paip-tdi",
+    "nombre": "Programa de Ayudas a la Industria y la PYME (PAIP) – Línea Transformación y Desarrollo Industrial (TDI-FEDER)",
+    "organismo": "Gobierno de Aragón – Departamento de Economía (Dirección General de Industria)",
+    "ambito": "Regional",
+    "territorio": "Aragón",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Asociación/clúster"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Fijada en cada convocatoria (no publicada en la página del programa)"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Consultora cita máx. 500.000 € por solicitud con datos de 2026 (no verificado)"
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme",
+      "sostenibilidad"
+    ],
+    "estado": "Abierta",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria 2027 aprobada por ORDEN ECE/1624/2026, de 26/10/2026 (plazos no indicados en la página); 2026 resuelta en mayo y ampliaciones en julio/septiembre. Régimen de presolicitudes (Orden PEJ/156/2026)"
+    },
+    "url": "https://www.aragon.es/-/programa-ayudas-industria-pyme",
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/-/programa-ayudas-industria-pyme",
+        "titulo": "Gobierno de Aragón – Programa de Ayudas a la Industria y la PYME (act. 15/12/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Líneas PAIP, convocatoria TDI 2027 (ORDEN ECE/1624/2026), beneficiarios generales, presolicitudes"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Línea del PAIP cofinanciada por FEDER para proyectos empresariales de transformación y desarrollo industrial en Aragón, con prioridad para transformación digital e Industria 4.0 según consultoras. El PAIP incluye además líneas de diseño industrial, textil-calzado y áreas industriales. La actividad industrial se define de forma amplia y existe un régimen de presolicitud para acreditar efecto incentivador. Cuantías: Consultora cita máx. 500.000 € por solicitud con datos de 2026 (no verificado). Calendario: Convocatoria 2027 aprobada por ORDEN ECE/1624/2026, de 26/10/2026 (plazos no indicados en la página); 2026 resuelta en mayo y ampliaciones en julio/septiembre. Régimen de presolicitudes (Orden PEJ/156/2026).",
+    "requisitos": [
+      "Empresa con proyecto industrial en Aragón",
+      "Presolicitud previa para efecto incentivador",
+      "Concurrencia competitiva"
+    ],
+    "cautelas": "Plazos y cuantías de la convocatoria 2027 no leídos en el BOA; el estado 'Abierta' se infiere de la existencia de la orden de octubre de 2026, verificar plazo.",
+    "encajeCueva": "Un fabricante aragonés de construcción industrializada podría incluir el despliegue CUEVA en un proyecto TDI 2027."
+  },
+  {
+    "id": "reg-ceu-startups-ebt",
+    "nombre": "Ayudas para fomentar las actividades de empresas innovadoras de base tecnológica (Start-Up), FEDER 2021–2027 – 2.ª convocatoria",
+    "organismo": "Ciudad Autónoma de Ceuta – Consejería de Hacienda, Transición Económica y Transformación Digital (gestión PROCESA)",
+    "ambito": "Regional",
+    "territorio": "Ceuta",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Startup",
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      5,
+      8
+    ],
+    "intensidad": {
+      "min": 50,
+      "max": 80,
+      "texto": "50 % fijo si ha pasado por una aceleradora + 30 % en sectores estratégicos; máximo 80 %"
+    },
+    "importe": {
+      "min": null,
+      "max": 200000,
+      "texto": "Máx. 30.000 € por proyecto, ampliable a 200.000 € para empresas emergentes reconocidas por ENISA con facturación ≥100.000 €"
+    },
+    "presupuesto": "300.000 € asignados a la convocatoria",
+    "sectores": [
+      "tic-software",
+      "transversal"
+    ],
+    "temas": [
+      "emprendimiento",
+      "innovacion",
+      "capital-crecimiento"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-04-15",
+      "cierre": "2026-09-30",
+      "texto": "Desde el día hábil siguiente a la publicación en BOCCE 6608 (14/04/2026) hasta el 30/09/2026 a las 13:00"
+    },
+    "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1973-abril/23112-bocce-6608-14-04-2026?Itemid=0",
+    "fuentes": [
+      {
+        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1973-abril/23112-bocce-6608-14-04-2026?Itemid=0",
+        "titulo": "BOCCE 6608 (14/04/2026) – Extracto 2.ª convocatoria Start-Up (BDNS 897610)",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios, intensidades 50/30/80 %, límites 30.000/200.000 €, 300.000 €, plazo hasta 30/09/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayudas de Ceuta, en el marco del FEDER 2021–2027 (OP1, OE 1.3), para el crecimiento, expansión e internacionalización de empresas innovadoras de base tecnológica. Premia a startups que hayan pasado por un programa de aceleración y a las de sectores estratégicos, con un máximo del 80 % del coste subvencionable. Intensidad: 50 % fijo si ha pasado por una aceleradora + 30 % en sectores estratégicos; máximo 80 %. Cuantías: Máx. 30.000 € por proyecto, ampliable a 200.000 € para empresas emergentes reconocidas por ENISA con facturación ≥100.000 €.",
+    "requisitos": [
+      "Pyme/startup innovadora de base tecnológica con actividad en Ceuta",
+      "Inversión inicial conforme a las bases"
+    ],
+    "cautelas": "Convocatoria cerrada; nuevas convocatorias de la serie probables pero no confirmadas.",
+    "encajeCueva": "Bajo encaje salvo implantación en Ceuta (puerto, ciudad inteligente)."
+  },
+  {
+    "id": "reg-ceu-proyectos-innovadores",
+    "nombre": "Ayudas para la creación y/o modernización de proyectos empresariales innovadores (FEDER Ceuta 2021–2027)",
+    "organismo": "Ciudad Autónoma de Ceuta – Consejería de Hacienda, Transición Económica y Transformación Digital (gestión PROCESA)",
+    "ambito": "Regional",
+    "territorio": "Ceuta",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": 25,
+      "max": 50,
+      "texto": "25 % fijo + hasta 30 % sectorial (TIC, energías renovables, economía circular, economía azul, etc.); máximo 50 % micro y pequeñas, 40 % medianas"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Por proyecto según bases"
+    },
+    "presupuesto": "600.000 € (5.ª convocatoria 2026)",
+    "sectores": [
+      "transversal",
+      "economia-circular",
+      "puertos-logistica"
+    ],
+    "temas": [
+      "innovacion",
+      "digitalizacion-pyme",
+      "economia-circular"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": "2026-05-29",
+      "texto": "5.ª convocatoria hasta 29/05/2026 (BOCCE 6608); 6.ª y 7.ª publicadas en el mismo boletín; la prensa cita una 8.ª aprobada en diciembre de 2026"
+    },
+    "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1973-abril/23112-bocce-6608-14-04-2026?Itemid=0",
+    "fuentes": [
+      {
+        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1973-abril/23112-bocce-6608-14-04-2026?Itemid=0",
+        "titulo": "BOCCE 6608 (14/04/2026) – Extractos 5.ª, 6.ª y 7.ª convocatorias (BDNS 897618 y otros)",
+        "consultado": "2026-12-19",
+        "dato": "Intensidades 25 % + sectorial, máximos 50/40 %, 600.000 €, plazo 29/05/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Serie de convocatorias de Ceuta para inversiones de pymes en proyectos empresariales con componentes tecnológicos o innovadores (nuevos procesos, servicios o productos), con incentivo base del 25 % y adicional sectorial para TIC, renovables, economía circular, economía azul y otros. Se publican varias convocatorias al año. Intensidad: 25 % fijo + hasta 30 % sectorial (TIC, energías renovables, economía circular, economía azul, etc.); máximo 50 % micro y pequeñas, 40 % medianas. Cuantías: Por proyecto según bases. Calendario: 5.ª convocatoria hasta 29/05/2026 (BOCCE 6608); 6.ª y 7.ª publicadas en el mismo boletín; la prensa cita una 8.ª aprobada en diciembre de 2026.",
+    "requisitos": [
+      "Pyme con proyecto en Ceuta",
+      "Componente tecnológico o innovador acreditado"
+    ],
+    "cautelas": "La 8.ª convocatoria (diciembre de 2026) solo se ha visto citada en prensa; verificar en BOCCE.",
+    "encajeCueva": "Útil solo si un socio desarrolla proyecto en Ceuta (logística portuaria o economía circular)."
+  },
+  {
+    "id": "reg-mel-proyectos-inversion",
+    "nombre": "Régimen de ayudas a proyectos de inversión en la Ciudad de Melilla (FEDER 2021–2027) – convocatoria 2026",
+    "organismo": "Ciudad Autónoma de Melilla (gestión Proyecto Melilla, S.A.U.)",
+    "ambito": "Regional",
+    "territorio": "Melilla",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      8,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 60,
+      "texto": "Hasta 50 % (medianas) y 60 % (pequeñas) de la inversión subvencionable según mapa de ayudas regionales"
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Máx. 50.000 € por empleo indefinido creado (subvención de capital) y hasta 10.000 € por empleo neto; ningún proyecto > mitad del presupuesto"
+    },
+    "presupuesto": "800.000 €",
+    "sectores": [
+      "transversal",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "capital-crecimiento",
+      "innovacion"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-03-14",
+      "cierre": null,
+      "texto": "60 días hábiles desde el extracto en BOME 6361 (13/03/2026); previsiblemente cerrada"
+    },
+    "url": "https://bomemelilla.es/bome/descargar/BOME-P-2026-980.pdf",
+    "fuentes": [
+      {
+        "url": "https://bomemelilla.es/bome/descargar/BOME-P-2026-980.pdf",
+        "titulo": "BOME 6361 (13/03/2026), pág. 980 – Extracto convocatoria proyectos de inversión",
+        "consultado": "2026-12-19",
+        "dato": "Objeto, bases (BOME 6167), 800.000 €, intensidades 50/60 %, límites por empleo, plazo 60 días hábiles"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvenciones de capital para proyectos de inversión en Melilla (creación de empresa, ampliación o diversificación) que fomenten la transformación económica innovadora y la competitividad de las pymes, cofinanciadas al 85 % por FEDER. La cuantía se calcula con una fórmula polinómica que combina inversión y empleo creado. Intensidad: Hasta 50 % (medianas) y 60 % (pequeñas) de la inversión subvencionable según mapa de ayudas regionales. Cuantías: Máx. 50.000 € por empleo indefinido creado (subvención de capital) y hasta 10.000 € por empleo neto; ningún proyecto > mitad del presupuesto.",
+    "requisitos": [
+      "Pyme con alta en IAE al menos un año antes de la solicitud (según bases)",
+      "Proyecto de inversión en Melilla",
+      "Solicitud electrónica"
+    ],
+    "cautelas": "Fecha exacta de cierre no calculada; convocatoria 2027 no publicada.",
+    "encajeCueva": "Bajo encaje salvo implantación de un socio en Melilla."
+  }
+]

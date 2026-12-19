@@ -1,0 +1,2960 @@
+[
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cdti-pid-individual",
+    "nombre": "Proyectos de I+D individuales (CDTI Innovación)",
+    "organismo": "CDTI Innovación – Ministerio de Ciencia, Innovación y Universidades",
+    "instrumento": "Préstamo parcialmente reembolsable",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 85,
+      "texto": "Cobertura de hasta el 85 % del presupuesto aprobado (mín. 15 % de recursos propios). Tramo no reembolsable calculado sobre el 75 %: hasta 17 % pyme y 10 % gran empresa con fondos CDTI; hasta 20 % (pyme, FEDER resto de CCAA) o 30 % (pyme, FEDER en Andalucía, Canarias, Castilla-La Mancha, Ceuta, Extremadura y Melilla)."
+    },
+    "importe": {
+      "min": 175000,
+      "max": null,
+      "texto": "Presupuesto mínimo financiable de 175.000 € por empresa; sin máximo general en la ficha."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "construccion-industrializada",
+      "industria-manufactura",
+      "tic-software"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "industria-4.0",
+      "ia-datos",
+      "trazabilidad",
+      "iot-rfid"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria permanentemente abierta; presentación continua en sede.cdti.gob.es. Los proyectos cofinanciados con FEDER 2021-2027 deben terminar como máximo el 31/12/2029."
+    },
+    "url": "https://www.cdti.es/sites/default/files/2026-09/1._proyectos_de_id_2026_07_0.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.cdti.es/sites/default/files/2026-09/1._proyectos_de_id_2026_07_0.pdf",
+        "titulo": "Ficha Proyectos de I+D (texto principal y anexos 23/07/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Tipologías, mínimo 175.000 €, duración 12-36 meses, cobertura 85 %, TNR por tipo de empresa y fondos, Euribor 1 año, amortización 10/15 años, presentación continua"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayuda parcialmente reembolsable del CDTI para proyectos empresariales de investigación industrial y desarrollo experimental que creen o mejoren significativamente un proceso, producto o servicio con un aspecto tecnológico diferencial frente al mercado. La presenta una única empresa, que puede subcontratar parte de las actividades a universidades, centros tecnológicos u otras empresas. Combina un préstamo a tipo Euribor a un año (0 % si es negativo) con un tramo no reembolsable que depende del tamaño de la empresa, de la región y del origen de los fondos. Duración de 12 a 36 meses con hitos de 9 a 18 meses, amortización a 10 o 15 años desde el centro de gravedad del proyecto y primer reembolso al menos dos años después de su final.",
+    "requisitos": [
+      "Empresa con personalidad jurídica propia que ejecute el proyecto en España",
+      "Presupuesto mínimo financiable de 175.000 €",
+      "Duración de 12 a 36 meses",
+      "Financiar al menos el 15 % con recursos propios",
+      "No iniciar actividades antes de presentar la solicitud (efecto incentivador)",
+      "Presentación con firma electrónica del representante legal"
+    ],
+    "cautelas": "TNR sujeto a disponibilidad de fondos y no acumulable entre categorías. Penalización del 1 % por amortización anticipada. El TRL es orientativo: la ficha no fija niveles TRL.",
+    "encajeCueva": "Vía principal para que CUEVA financie el desarrollo del núcleo del sistema operativo (identidad persistente, tejido de eventos, prueba de instalación, DPP) o para que un fabricante socio financie su integración con CUEVA como subcontratista tecnológico."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cdti-pid-cooperacion-nacional",
+    "nombre": "Proyectos de I+D de Cooperación Nacional (CDTI Innovación)",
+    "organismo": "CDTI Innovación – Ministerio de Ciencia, Innovación y Universidades",
+    "instrumento": "Préstamo parcialmente reembolsable",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup",
+      "Consorcio"
+    ],
+    "consorcio": "Obligatorio",
+    "consorcioDetalle": "De 2 a 6 empresas, al menos una pyme y dos autónomas entre sí; ninguna empresa autónoma puede superar el 70 % del presupuesto elegible; acuerdo de consorcio firmado",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 85,
+      "texto": "Cobertura de hasta el 85 %. TNR con FEDER: pyme hasta 33 % (Andalucía, Canarias, Castilla-La Mancha, Ceuta, Extremadura, Melilla) o 25 % (resto); gran empresa 30 % o 20 %. Con fondos CDTI: pyme 20 %, gran empresa 15 %. Prima de arrastre de +5 puntos para grandes empresas si los socios pyme financiables con FEDER ejecutan al menos el 30 %."
+    },
+    "importe": {
+      "min": 175000,
+      "max": null,
+      "texto": "Mínimo financiable de 175.000 € por empresa participante."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "construccion-industrializada",
+      "industria-manufactura",
+      "tic-software",
+      "transversal"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "trazabilidad",
+      "gemelo-digital",
+      "pasaporte-digital-producto",
+      "industria-4.0"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Presentación continua en la sede del CDTI; duración de 12 a 48 meses."
+    },
+    "url": "https://www.cdti.es/sites/default/files/2026-09/1._proyectos_de_id_2026_07_0.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.cdti.es/sites/default/files/2026-09/1._proyectos_de_id_2026_07_0.pdf",
+        "titulo": "Ficha Proyectos de I+D (23/07/2026), tipología b",
+        "consultado": "2026-12-19",
+        "dato": "Composición del consorcio, límite del 70 %, duración 12-48 meses, cuadro de TNR para agrupaciones y prima de arrastre"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Modalidad en consorcio de los proyectos de I+D del CDTI, pensada para que varias empresas desarrollen conjuntamente una solución tecnológica con un reparto equilibrado de actividades y presupuesto. Una empresa coordinadora, pyme o grande, actúa como interlocutora con el CDTI hasta la aprobación, y la agrupación presenta un acuerdo de consorcio con reparto de tareas, confidencialidad, propiedad de resultados y plan de contingencias, que no puede entrar en vigor antes de la solicitud. Cada socio recibe su propia ayuda parcialmente reembolsable con tramo no reembolsable mejorado respecto al proyecto individual. Encaja con cadenas de valor completas en las que un integrador tecnológico y varios fabricantes desarrollan producto y proceso a la vez.",
+    "requisitos": [
+      "Consorcio de 2 a 6 empresas con al menos una pyme",
+      "Al menos dos empresas autónomas entre sí",
+      "Ninguna empresa autónoma por encima del 70 % del presupuesto",
+      "Acuerdo de consorcio con contenido mínimo",
+      "Mínimo de 175.000 € financiables por empresa"
+    ],
+    "cautelas": "TNR sujeto a disponibilidad de fondos; los porcentajes FEDER exigen cumplir las condiciones del anexo FEDER. TRL orientativo.",
+    "encajeCueva": "Consorcio tipo: CUEVA (plataforma, eventos, DPP) con dos o tres prefabricadores o fabricantes modulares (EDRO, NANCA) que validan la trazabilidad y la prueba de instalación en planta y obra."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cdti-pid-cooperacion-internacional",
+    "nombre": "Proyectos de I+D de Cooperación Tecnológica Internacional (CDTI: EUREKA, IBEROEKA, PRIMA, bilaterales y unilaterales)",
+    "organismo": "CDTI Innovación – Ministerio de Ciencia, Innovación y Universidades",
+    "instrumento": "Préstamo parcialmente reembolsable",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup"
+    ],
+    "consorcio": "Obligatorio",
+    "consorcioDetalle": "Proyecto con socio(s) extranjero(s) dentro de un programa multilateral (EUREKA, IBEROEKA, PRIMA), bilateral con agencias de otros países o con certificación y seguimiento unilateral del CDTI",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 85,
+      "texto": "Cobertura de hasta el 85 %; TNR hasta 30 % pyme y 25 % gran empresa; el interés se aplica solo al tramo reembolsable."
+    },
+    "importe": {
+      "min": 175000,
+      "max": null,
+      "texto": "Mínimo financiable de 175.000 € por empresa española."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "construccion-industrializada",
+      "industria-manufactura",
+      "tic-software"
+    ],
+    "temas": [
+      "i+d",
+      "internacionalizacion",
+      "innovacion",
+      "trazabilidad"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "La financiación CDTI se solicita de forma continua, pero la calificación internacional depende de los plazos de cada llamada EUREKA, IBEROEKA, PRIMA o bilateral."
+    },
+    "url": "https://www.cdti.es/sites/default/files/2026-09/1._proyectos_de_id_2026_07_0.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.cdti.es/sites/default/files/2026-09/1._proyectos_de_id_2026_07_0.pdf",
+        "titulo": "Ficha Proyectos de I+D (23/07/2026), tipología c y anexo I",
+        "consultado": "2026-12-19",
+        "dato": "Programas incluidos, TNR 30 %/25 %, interés solo sobre tramo reembolsable"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Financiación del CDTI para la parte española de proyectos de I+D realizados con socios de otros países en programas de cooperación tecnológica gestionados por el CDTI: multilaterales (EUREKA, IBEROEKA, PRIMA), bilaterales con agencias extranjeras o proyectos con certificación unilateral. La empresa española obtiene una ayuda parcialmente reembolsable con tramo no reembolsable superior al de los proyectos nacionales y sin intereses sobre la parte no reembolsable. La documentación para obtener la calificación internacional puede presentarse en inglés. Útil para validar productos en mercados exteriores con un socio local que financia su parte con su propia agencia nacional.",
+    "requisitos": [
+      "Participar en un programa de cooperación internacional gestionado por el CDTI",
+      "Obtener la calificación o certificación internacional del proyecto",
+      "Mínimo de 175.000 € financiables por empresa española",
+      "Ejecutar en España la parte financiada"
+    ],
+    "cautelas": "Para los proyectos de categoría c el tratamiento del TNR sin cuadro de amortización se aplica a solicitudes desde enero de 2027, según nota de la ficha. Los calendarios de cada llamada internacional no se verificaron.",
+    "encajeCueva": "Permite llevar el sistema operativo CUEVA a pilotos con socios europeos o latinoamericanos (fabricantes modulares, puertos, gestores de residuos), cada uno financiado por su agencia."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cdti-lic",
+    "nombre": "Línea Directa de Innovación (LIC) – CDTI",
+    "organismo": "CDTI Innovación – Ministerio de Ciencia, Innovación y Universidades",
+    "instrumento": "Préstamo parcialmente reembolsable",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      6,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 85,
+      "texto": "Cobertura de hasta el 75 % del presupuesto, ampliable al 85 % según fondos. TNR del 7 % con fondos CDTI o del 10 % con fondos europeos, calculado sobre un máximo del 75 %."
+    },
+    "importe": {
+      "min": 175000,
+      "max": 6000000,
+      "texto": "Presupuesto financiable de 175.000 € a 6 M€ por proyecto, sin superar los límites de minimis."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "industria-manufactura",
+      "construccion-industrializada",
+      "tic-software"
+    ],
+    "temas": [
+      "innovacion",
+      "digitalizacion-pyme",
+      "industria-4.0",
+      "trazabilidad"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Abierta todo el año en la sede del CDTI."
+    },
+    "url": "https://www.cdti.es/en/ayudas/direct-innovation-line",
+    "fuentes": [
+      {
+        "url": "https://www.cdti.es/sites/default/files/2026-02/3.lic_2026_02.pdf",
+        "titulo": "Ficha proyectos LIC (texto principal y anexos 29/01/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios, presupuesto 175.000 €-6 M€, cobertura 75 %/85 %, TNR 7 %/10 %, interés Euribor +0,5 % (5 años) o +1 % (7 años), minimis 300.000 €"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayuda parcialmente reembolsable del CDTI para proyectos individuales de innovación tecnológica aplicados y muy cercanos al mercado: incorporación y adaptación activa de tecnologías emergentes, mejoras significativas de procesos o productos con riesgo tecnológico medio o bajo y retorno rápido. Va dirigida a empresas con domicilio fiscal en España. La empresa elige amortizar en 5 años (Euribor a un año + 0,5 %) o en 7 años (Euribor + 1 %), con amortizaciones semestrales. Se concede bajo el régimen de minimis, de modo que la ayuda bruta equivalente computa en el límite de 300.000 € en tres años. Adecuada para implantar o industrializar soluciones ya desarrolladas, por ejemplo líneas digitalizadas de trazabilidad.",
+    "requisitos": [
+      "Empresa con domicilio fiscal en España que desarrolle el proyecto en España",
+      "Proyecto individual de innovación",
+      "Presupuesto de 175.000 € a 6 M€",
+      "Aportar el 25 % (o el 15 % si la cobertura es del 85 %) con recursos propios u otra financiación",
+      "Respetar el límite de minimis de la empresa única"
+    ],
+    "cautelas": "TNR sujeto a disponibilidad de fondos. El CDTI tiene además una LIC específica DANA y una Línea Directa de Expansión (LICA) no analizadas aquí. TRL orientativo.",
+    "encajeCueva": "Adecuada para que un fabricante socio implante en planta la plataforma CUEVA (etiquetado RFID/NFC, captura de eventos, cuadros de mando) como proyecto de innovación de proceso cercano a mercado."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cdti-cervera-transferencia",
+    "nombre": "Proyectos de I+D de Transferencia Cervera (CDTI)",
+    "organismo": "CDTI Innovación – Ministerio de Ciencia, Innovación y Universidades",
+    "instrumento": "Préstamo parcialmente reembolsable",
+    "beneficiarios": [
+      "Pyme",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      3,
+      6
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 90,
+      "texto": "Cobertura de hasta el 90 % del presupuesto aprobado; tramo no reembolsable del 33 % de la cobertura financiera."
+    },
+    "importe": {
+      "min": 175000,
+      "max": null,
+      "texto": "Presupuesto mínimo financiable de 175.000 € por proyecto."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "materiales-plasticos",
+      "economia-circular",
+      "construccion-industrializada",
+      "tic-software"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "economia-circular",
+      "ia-datos",
+      "industria-4.0"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Línea de presentación continua en la sede del CDTI."
+    },
+    "url": "https://www.cdti.es/sites/default/files/2026-09/2._id_transferencia_cervera_2026_07.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.cdti.es/sites/default/files/2026-09/2._id_transferencia_cervera_2026_07.pdf",
+        "titulo": "Ficha de proyectos de I+D de Transferencia Cervera (texto principal 23/07/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios pymes y midcaps, subcontratación mínima del 10 % a centros generadores de conocimiento, mínimo 175.000 €, cobertura 90 %, TNR 33 %, amortización 10/15 años, tecnologías prioritarias"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayuda del CDTI para que pymes y empresas de mediana capitalización realicen proyectos individuales de I+D en las tecnologías prioritarias Cervera (entre ellas materiales avanzados, economía circular, fabricación inteligente e inteligencia artificial), con colaboración obligatoria de centros generadores de conocimiento. Al menos el 10 % del presupuesto aprobado debe subcontratarse a centros tecnológicos u otros centros del anexo II de la ficha. Ofrece la mayor cobertura de la familia de proyectos de I+D, hasta el 90 %, y un tramo no reembolsable del 33 % de la ayuda. Amortización a 10 o 15 años. Encaja con proyectos de plásticos reciclados complejos, fabricación flexible automatizada y colaboración persona-robot.",
+    "requisitos": [
+      "Pyme o empresa de mediana capitalización constituida como sociedad de capital",
+      "Proyecto individual en una tecnología prioritaria Cervera",
+      "Subcontratar al menos el 10 % del presupuesto a centros generadores de conocimiento",
+      "Subcontratación total no superior al 65 % con carácter general",
+      "Mínimo financiable de 175.000 €"
+    ],
+    "cautelas": "TNR sujeto a disponibilidad de fondos. El esquema de beneficiarios no distingue midcaps: aquí se clasifican como pyme. TRL orientativo.",
+    "encajeCueva": "MOOLDE (encofrado de plástico circular) o un fabricante de prefabricado podría desarrollar materiales o fabricación inteligente con un centro tecnológico, y CUEVA aportaría la trazabilidad y el pasaporte digital."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cdti-neotec",
+    "nombre": "NEOTEC – Subvenciones a empresas de base tecnológica (convocatoria 2026)",
+    "organismo": "CDTI Innovación – Ministerio de Ciencia, Innovación y Universidades",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Startup",
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      4,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 85,
+      "texto": "Hasta el 70 % del plan de empresa; hasta el 85 % si se contratan doctores. Anticipo de hasta el 60 % (máx. 150.000 €) sin garantías."
+    },
+    "importe": {
+      "min": null,
+      "max": 325000,
+      "texto": "Presupuesto mínimo del proyecto de 175.000 €; subvención máxima de 250.000 € (325.000 € con contratación de doctores), más hasta 10.000 € si se accede a la formación especializada."
+    },
+    "presupuesto": "20,38 M€ iniciales (5 M€ reservados a NEOTEC Mujeres), ampliados a 40 M€ en septiembre de 2026",
+    "sectores": [
+      "transversal",
+      "tic-software",
+      "construccion-industrializada"
+    ],
+    "temas": [
+      "emprendimiento",
+      "i+d",
+      "innovacion",
+      "ia-datos"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-04-14",
+      "cierre": "2026-05-14",
+      "texto": "Convocatoria anual. La de 2026 estuvo abierta del 14/04 al 14/05/2026 (12:00) y sus proyectos empiezan el 01/01/2027. No consta aún la convocatoria 2027."
+    },
+    "url": "https://www.cdti.es/ayudas/ayudas-neotec-2026",
+    "fuentes": [
+      {
+        "url": "https://www.cdti.es/sites/default/files/2026-04/20260413_ndp_neotec_2026_1.pdf",
+        "titulo": "Nota de prensa CDTI: lanzamiento NEOTEC 2026 (13/04/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Presupuesto 20,38 M€, requisitos (menos de 3 años, capital mínimo 20.000 €), intensidades 70/85 %, topes 250.000/325.000 €, plazo, anticipo"
+      },
+      {
+        "url": "https://www.ciencia.gob.es/Noticias/2026/septiembre/miciu_incrementa_100_millones_neotec_misiones.html",
+        "titulo": "MICIU incrementa en 100 millones NEOTEC y Misiones (14/09/2026)",
+        "consultado": "2026-12-19",
+        "dato": "NEOTEC pasa de 20 a 40 M€"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvención del CDTI para que pequeñas empresas de base tecnológica de menos de tres años ejecuten un plan de empresa basado en tecnología propia y conocimiento científico intensivo. Financia gastos del plan (personal, inversiones, materiales, colaboraciones) con hasta el 70 % del presupuesto, o el 85 % si la empresa incorpora doctores. Los proyectos pueden ser anuales o plurianuales y comienzan el 1 de enero del año siguiente a la convocatoria. Incluye opción de formación en la Universidad de Georgia o el MIT y permite anticipar el 60 % sin garantías. La convocatoria es anual y competitiva, con una línea reservada a proyectos liderados por mujeres. Es la puerta natural para una spin-off tecnológica del ecosistema CUEVA.",
+    "requisitos": [
+      "Pequeña empresa de base tecnológica con menos de 3 años de antigüedad",
+      "Capital social mínimo de 20.000 €",
+      "No haber distribuido beneficios ni cotizar en bolsa (salvo plataformas alternativas)",
+      "Plan de empresa con presupuesto mínimo de 175.000 €",
+      "Estrategia basada en tecnología propia"
+    ],
+    "cautelas": "La convocatoria 2026 está cerrada; fechas y dotación de 2027 por confirmar. TRL orientativo.",
+    "encajeCueva": "Si CUEVA o una de sus marcas (p. ej. una sociedad de producto para el sistema operativo o para wearables de operario) tiene menos de 3 años, puede presentarse en la convocatoria 2027."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cdti-misiones",
+    "nombre": "Misiones Ciencia e Innovación 2026 (CDTI) – incluida la misión de vivienda industrializada y digitalizada",
+    "organismo": "CDTI Innovación – Ministerio de Ciencia, Innovación y Universidades",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Consorcio"
+    ],
+    "consorcio": "Obligatorio",
+    "consorcioDetalle": "Agrupación de 3 a 6 empresas, al menos dos autónomas entre sí y al menos una pyme; participación relevante de organismos de investigación con al menos el 15 % del presupuesto subcontratado a ellos",
+    "trl": [
+      3,
+      6
+    ],
+    "intensidad": {
+      "min": 40,
+      "max": null,
+      "texto": "Subvención no inferior al 40 % del presupuesto elegible de cada beneficiario; el máximo depende del RGEC."
+    },
+    "importe": {
+      "min": 3500000,
+      "max": 10000000,
+      "texto": "Presupuesto por proyecto de 3,5 a 10 M€; mínimo elegible de 175.000 € por beneficiario."
+    },
+    "presupuesto": "60 M€ iniciales, ampliados a 140 M€ (80 M€ adicionales destinados a la misión de seguridad y defensa)",
+    "sectores": [
+      "vivienda",
+      "construccion-industrializada",
+      "energia",
+      "agroalimentario-ganaderia",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "i+d",
+      "vivienda-asequible",
+      "innovacion",
+      "gemelo-digital",
+      "industria-4.0"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-05-12",
+      "cierre": "2026-06-12",
+      "texto": "Convocatoria anual con misiones definidas por codiseño. Plazo 2026: del 12/05 al 12/06/2026. No consta todavía la convocatoria 2027."
+    },
+    "url": "https://www.cdti.es/ayudas/misiones-ciencia-e-innovacion-2026",
+    "fuentes": [
+      {
+        "url": "https://www.cdti.es/sites/default/files/2026-05/20260506_ndp_misiones_2026_1.pdf",
+        "titulo": "Nota de prensa CDTI: Misiones Ciencia e Innovación 2026 (06/05/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Siete misiones (la 7 es vivienda accesible mediante edificación industrializada y digitalizada), consorcio 3-6 empresas, mínimo 40 % de investigación, 15 % subcontratado a organismos, presupuesto 3,5-10 M€, plazo"
+      },
+      {
+        "url": "https://www.ciencia.gob.es/Noticias/2026/septiembre/miciu_incrementa_100_millones_neotec_misiones.html",
+        "titulo": "MICIU incrementa en 100 millones NEOTEC y Misiones (14/09/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Misiones pasa de 60 a 140 M€"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvenciones para grandes proyectos de investigación precompetitiva en cooperación, liderados por agrupaciones empresariales y orientados a retos país. La convocatoria 2026 incluyó siete misiones; la séptima, vivienda accesible, sostenible y de rápida provisión mediante edificación industrializada y digitalizada, está alineada con el núcleo de CUEVA. Al menos el 40 % del presupuesto elegible debe ser investigación industrial y al menos el 15 % debe subcontratarse a organismos de investigación. Financia personal, instrumental, subcontrataciones (hasta el 50 %), gastos generales y viajes. Es la herramienta nacional de mayor tamaño para un consorcio de construcción industrializada que combine fábrica, plataforma digital y centros de investigación.",
+    "requisitos": [
+      "Agrupación de 3 a 6 empresas con al menos una pyme",
+      "Encajar en una de las misiones convocadas",
+      "Al menos el 40 % del presupuesto en actividades de investigación",
+      "Al menos el 15 % subcontratado a organismos de investigación",
+      "Ejecución en territorio español"
+    ],
+    "cautelas": "El contenido y las misiones cambian cada año; no se ha confirmado que la misión de vivienda se repita en 2027. Intensidad máxima no publicada en la nota. TRL orientativo.",
+    "encajeCueva": "CUEVA podría liderar o integrar un consorcio con fabricantes modulares (EDRO, NANCA), promotores y centros tecnológicos para una misión de vivienda industrializada digitalizada con gemelo digital y DPP."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cdti-innvierte",
+    "nombre": "Innvierte – Coinversión de capital riesgo del CDTI",
+    "organismo": "CDTI Innovación (Innvierte Economía Sostenible SICC, S.M.E., S.A.)",
+    "instrumento": "Capital",
+    "beneficiarios": [
+      "Startup",
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Coinversión en capital junto a inversores o vehículos privados; no aplica intensidad de ayuda."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Sin rango publicado; en julio-agosto de 2026 las coinversiones fueron de 129.000 € a 2,7 M€ por empresa."
+    },
+    "presupuesto": "Acumulado: 3.830,2 M€ comprometidos en 67 vehículos y 938,1 M€ en coinversión directa en 197 empresas (a agosto de 2026)",
+    "sectores": [
+      "tic-software",
+      "industria-manufactura",
+      "energia",
+      "agroalimentario-ganaderia",
+      "salud"
+    ],
+    "temas": [
+      "capital-crecimiento",
+      "emprendimiento",
+      "innovacion"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Actividad continua de coinversión; el CDTI publica balances periódicos."
+    },
+    "url": "https://www.ciencia.gob.es/Noticias/2026/septiembre/innvierte-julio-agosto-2026.html",
+    "fuentes": [
+      {
+        "url": "https://www.ciencia.gob.es/Noticias/2026/septiembre/innvierte-julio-agosto-2026.html",
+        "titulo": "Innvierte: balance julio-agosto 2026 (MICIU)",
+        "consultado": "2026-12-19",
+        "dato": "Estructura (SICC supervisada por CNMV, accionista único CDTI), modalidades (vehículos, coinversión directa, empresas estratégicas), cifras 2026, sectores"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa de capital riesgo del CDTI que invierte en empresas de base tecnológica o innovadoras, siempre junto a inversores privados o fondos. Opera de tres formas: compromisos en vehículos de capital riesgo, coinversión directa en empresas junto a inversores privados y operaciones singulares en empresas estratégicas. Sus áreas incluyen bio, salud y agroalimentación; energía y medio ambiente; industria; e industria y TIC. No funciona por convocatoria: la operación la presenta el inversor privado o la empresa en una ronda ya estructurada. Para una plataforma tecnológica en crecimiento es una vía para completar rondas de expansión sin depender solo de capital privado.",
+    "requisitos": [
+      "Empresa de base tecnológica o innovadora",
+      "Ronda con inversor o vehículo privado que coinvierta",
+      "Superar el análisis de inversión del CDTI/Innvierte"
+    ],
+    "cautelas": "No se han confirmado criterios formales (porcentaje máximo por ronda, homologación de inversores ni tickets mínimos o máximos) en una página oficial de condiciones.",
+    "encajeCueva": "Complemento de capital para una ronda de CUEVA o de una sociedad de producto, con un fondo privado como inversor principal."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-enisa-prestamo-participativo",
+    "nombre": "ENISA – Préstamo participativo para startups y pymes",
+    "organismo": "ENISA (Empresa Nacional de Innovación) – Ministerio de Industria y Turismo",
+    "instrumento": "Préstamo",
+    "beneficiarios": [
+      "Startup",
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Préstamo participativo: tramo 1 a Euribor a un año más un diferencial anual; tramo 2 ligado a la rentabilidad financiera, con tope según la calificación. Comisión de apertura del 0,5 %."
+    },
+    "importe": {
+      "min": 25000,
+      "max": 1500000,
+      "texto": "De 25.000 € a 1.500.000 €; los fondos propios deben igualar al menos la cantidad solicitada."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "tic-software",
+      "construccion-industrializada",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "emprendimiento",
+      "capital-crecimiento",
+      "innovacion"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Solicitud continua por el portal del cliente de ENISA; los importes se revisan anualmente."
+    },
+    "url": "https://www.enisa.es/servicios/financiacion/",
+    "fuentes": [
+      {
+        "url": "https://www.enisa.es/servicios/financiacion/",
+        "titulo": "ENISA – Financiación",
+        "consultado": "2026-12-19",
+        "dato": "Importe 25.000-1.500.000 €, fondos propios, estructura de intereses, comisión 0,5 %, amortización hasta 7 años, carencia hasta 2 años, sin garantías, cuentas auditadas por encima de 300.000 €"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Financiación de ENISA mediante préstamos participativos para startups y pymes con domicilio social y actividad principal en España y proyectos viables, innovadores y con ventajas competitivas. Es deuda subordinada sin garantías adicionales al proyecto y al equipo, con un interés en dos tramos: uno fijo referenciado al Euribor y otro variable ligado a la rentabilidad de la empresa. Ofrece hasta 7 años de amortización y hasta 2 de carencia con pagos trimestrales. Exige que los fondos propios igualen al menos el importe solicitado y cuentas auditadas para operaciones superiores a 300.000 €. Se usa a menudo para completar rondas de capital sin diluir a los socios.",
+    "requisitos": [
+      "Pyme o startup con domicilio social y actividad principal en España",
+      "Proyecto viable, innovador y con ventajas competitivas",
+      "Fondos propios al menos iguales al préstamo solicitado",
+      "Cuentas auditadas si la operación supera 300.000 €",
+      "Cuentas depositadas en el Registro Mercantil"
+    ],
+    "cautelas": "La página consultada presenta una línea general única: no muestra como líneas separadas Jóvenes Emprendedores, Emprendedores y Crecimiento, por lo que sus condiciones específicas no se han verificado. El diferencial del tramo 1 se fija cada año. La FAQ de la página contiene una errata en el importe máximo.",
+    "encajeCueva": "Deuda sin dilución para CUEVA o una marca (MOOLDE, NEMUS) que cierre una ronda de capital; puede apalancar fondos propios aportados por socios industriales."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-enisa-programas-sectoriales",
+    "nombre": "ENISA – Programas sectoriales (AgroInnpulso, Innovación x Clima, Emprendedoras Digitales, Audiovisual e ICC)",
+    "organismo": "ENISA (Empresa Nacional de Innovación) – Ministerio de Industria y Turismo",
+    "instrumento": "Préstamo",
+    "beneficiarios": [
+      "Startup",
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Condiciones específicas de cada programa no publicadas en la página consultada."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No confirmado."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "agroalimentario-ganaderia",
+      "energia",
+      "tic-software",
+      "transversal"
+    ],
+    "temas": [
+      "emprendimiento",
+      "innovacion",
+      "sostenibilidad",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Desconocido",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Sin calendario publicado en la página consultada."
+    },
+    "url": "https://www.enisa.es/servicios/financiacion/",
+    "fuentes": [
+      {
+        "url": "https://www.enisa.es/servicios/financiacion/",
+        "titulo": "ENISA – Financiación",
+        "consultado": "2026-12-19",
+        "dato": "Existencia y objeto de AgroInnpulso, Innovación x Clima, Emprendedoras Digitales y Audiovisual/ICC; sin condiciones detalladas"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Además de su línea general, ENISA publica programas sectoriales de financiación para pymes con foco tecnológico. AgroInnpulso se dirige a pymes de toda la cadena de valor agroalimentaria. Innovación x Clima apoya soluciones innovadoras para anticipar riesgos, reforzar la resiliencia climática y acelerar la recuperación de zonas afectadas por catástrofes o emergencias. Emprendedoras Digitales financia pymes tecnológicas con mujeres en posiciones de liderazgo, y otra línea atiende al audiovisual y a las industrias culturales y creativas con enfoque digital. Funcionan previsiblemente como préstamos participativos, pero importes, plazos y requisitos deben consultarse en la ficha de cada programa antes de planificar una operación.",
+    "requisitos": [
+      "Pyme o startup con actividad en el sector del programa",
+      "Componente tecnológico o innovador",
+      "Requisitos específicos por programa (no verificados)"
+    ],
+    "cautelas": "Solo se confirmó la existencia y el objeto de los programas. La forma de préstamo, los importes, los plazos y los requisitos no están verificados.",
+    "encajeCueva": "AgroInnpulso podría financiar una marca o un socio de trazabilidad agroalimentaria, ganadera o vinícola basada en CUEVA, e Innovación x Clima soluciones de vivienda demontable de emergencia (EDRO)."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-redes-kit-digital",
+    "nombre": "Kit Digital – Bono de digitalización para pymes y autónomos",
+    "organismo": "Red.es – Ministerio para la Transformación Digital y de la Función Pública",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Autónomo"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": 100,
+      "texto": "Bono para soluciones de digitalización prestadas por agentes digitalizadores adheridos."
+    },
+    "importe": {
+      "min": null,
+      "max": 3000,
+      "texto": "Segmento III (0 a menos de 3 empleados): bono de 3.000 €. Importes de otros segmentos no verificados."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "digitalizacion-pyme",
+      "ciberseguridad"
+    ],
+    "estado": "Cerrada",
+    "fechas": {
+      "apertura": "2024-06-14",
+      "cierre": "2025-10-31",
+      "texto": "Segmento III: solicitudes del 14/06/2024 al 31/10/2025 (11:00). En el primer trimestre de 2026 aún se registraban concesiones en la BDNS."
+    },
+    "url": "https://www.acelerapyme.gob.es/kit-digital",
+    "fuentes": [
+      {
+        "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2024/120624-bono-digital-empresas-menos-3-trabajadores.aspx",
+        "titulo": "La Moncloa: bono digital de 3.000 € para empresas de menos de 3 trabajadores",
+        "consultado": "2026-12-19",
+        "dato": "Bono de 3.000 € y plazo hasta el 31/10/2025 a las 11:00 para el segmento III"
+      },
+      {
+        "url": "https://www.red.es/sites/redes/files/media/documents/Convocatorias%20Ayudas%20y%20Subvenciones2026-T1.pdf",
+        "titulo": "Red.es: concesiones de ayudas y subvenciones 2026-T1 (BDNS)",
+        "consultado": "2026-12-19",
+        "dato": "Concesiones de bonos Kit Digital del segmento III de 3.000 € fechadas en marzo-abril de 2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa financiado con fondos Next Generation EU que concedía a pymes, microempresas y autónomos un bono digital para contratar soluciones de digitalización (web, comercio electrónico, gestión de clientes, procesos, factura electrónica, ciberseguridad y otras) a agentes digitalizadores adheridos. Las solicitudes se tramitaban en la sede de Red.es o desde Acelerapyme. La ventana del segmento de microempresas de menos de tres empleados cerró el 31 de octubre de 2025, y las últimas resoluciones se registraron en 2026. Se mantiene en el catálogo como referencia histórica y para detectar socios ya digitalizados con el programa, no como vía de financiación activa.",
+    "requisitos": [
+      "Pyme o autónomo según segmento",
+      "Antigüedad e inscripción censal exigidas por la convocatoria",
+      "Contratar con agentes digitalizadores adheridos",
+      "Diagnóstico de madurez digital"
+    ],
+    "cautelas": "Las fechas de cierre de los segmentos IV y V (medianas empresas) y sus importes no se verificaron. No consta una nueva edición tras el fin del PRTR.",
+    "encajeCueva": "Sin encaje actual como financiación. Como dato de mercado sirve para identificar microempresas y autónomos del sector ya digitalizados, posibles usuarios de módulos ligeros de CUEVA."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-redes-kit-consulting",
+    "nombre": "Kit Consulting – Bono de asesoramiento para la transformación digital de pymes",
+    "organismo": "Red.es – Ministerio para la Transformación Digital y de la Función Pública",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Bono para contratar servicios de asesoramiento con asesores digitales adheridos."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No verificado en fuente oficial (fuentes secundarias citan bonos de 12.000, 18.000 y 24.000 € según tamaño)."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "digitalizacion-pyme",
+      "ia-datos",
+      "ciberseguridad"
+    ],
+    "estado": "Cerrada",
+    "fechas": {
+      "apertura": null,
+      "cierre": "2026-05-31",
+      "texto": "La modificación de 14/04/2026 fijó el 31/05/2026 como plazo máximo para formalizar los acuerdos de prestación de servicios de los bonos concedidos desde el 28/02/2026. No hay ventana de solicitudes abierta."
+    },
+    "url": "https://www.acelerapyme.gob.es/kit-consulting",
+    "fuentes": [
+      {
+        "url": "https://boe.es/boe/dias/2026/04/16/pdfs/BOE-B-2026-11759.pdf",
+        "titulo": "BOE-B-2026-11759: modificación de plazos Kit Consulting (BDNS 750851)",
+        "consultado": "2026-12-19",
+        "dato": "Programa Agentes del Cambio-Kit Consulting para segmentos A, B y C; plazo máximo de formalización 31/05/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa de Red.es financiado con el Plan de Recuperación que concedía a pequeñas y medianas empresas un bono para contratar servicios de asesoramiento en transformación digital (inteligencia artificial, análisis de datos, ciberseguridad, procesos de negocio y otros) con asesores digitales adheridos. La pyme elegía asesor y firmaba con él un acuerdo de prestación de servicios. En 2026 solo quedaban plazos de ejecución y formalización de bonos ya concedidos, el último hasta el 31 de mayo de 2026. Se recoge como referencia y para identificar pymes que ya han hecho un diagnóstico digital y pueden estar preparadas para proyectos de mayor alcance.",
+    "requisitos": [
+      "Pyme de los segmentos A, B o C (por número de empleados)",
+      "Bono concedido por resolución",
+      "Acuerdo con un asesor digital adherido dentro de plazo"
+    ],
+    "cautelas": "La fecha de cierre de solicitudes (según fuentes secundarias, 31/03/2025) y los importes del bono no se confirmaron en fuente oficial. No consta nueva convocatoria.",
+    "encajeCueva": "Sin encaje como financiación nueva. Las pymes que pasaron por Kit Consulting son candidatas a socio con madurez digital para pilotos de CUEVA."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-redes-redia",
+    "nombre": "Red IA – Ayudas para la integración de la inteligencia artificial y otras tecnologías en las cadenas de valor",
+    "organismo": "Red.es – Ministerio para la Transformación Digital y de la Función Pública",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": null,
+    "trl": [
+      5,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No confirmada en fuente oficial consultada."
+    },
+    "importe": {
+      "min": 400000,
+      "max": 5000000,
+      "texto": "Ayudas de 400.000 € a 5 M€ por proyecto empresarial."
+    },
+    "presupuesto": "130 M€ (FEDER) para Red IA; 50 M€ adicionales para Red IA Salud",
+    "sectores": [
+      "transversal",
+      "industria-manufactura",
+      "tic-software",
+      "construccion-industrializada"
+    ],
+    "temas": [
+      "ia-datos",
+      "gemelo-digital",
+      "industria-4.0",
+      "ciberseguridad",
+      "innovacion"
+    ],
+    "estado": "Cerrada",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria 2025 resuelta: concesión anunciada el 31/08/2026 (300 proyectos empresariales). No consta una nueva convocatoria."
+    },
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/310826-reparto-fondos-ia-empresas.aspx",
+    "fuentes": [
+      {
+        "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/310826-reparto-fondos-ia-empresas.aspx",
+        "titulo": "La Moncloa: el Gobierno reparte 180 millones para acelerar la IA en las empresas (31/08/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Red IA 130 M€ FEDER, 300 proyectos, ayudas de 400.000 € a 5 M€, cerca del 70 % pymes, tipologías (gemelos digitales, robótica avanzada, visión artificial, ciberseguridad, sistemas predictivos)"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria de Red.es cofinanciada con FEDER para proyectos empresariales de adopción de inteligencia artificial y otras tecnologías en las cadenas de valor de todos los sectores. Entre los proyectos seleccionados hay asistentes inteligentes, gemelos digitales, robótica avanzada, visión artificial, ciberseguridad y sistemas predictivos. En la edición resuelta en 2026 se seleccionaron 300 proyectos de más de 1.000 solicitudes, cerca del 70 % de pymes y repartidos por todas las comunidades autónomas. Las ayudas van de 400.000 € a 5 millones por proyecto. Es la referencia nacional más cercana a la propuesta de CUEVA (IA sobre eventos físicos y gemelos de activos) y conviene vigilar una posible nueva edición.",
+    "requisitos": [
+      "Empresa con proyecto de integración de IA en su cadena de valor",
+      "Proyecto de 400.000 € a 5 M€ de ayuda",
+      "Cumplir los requisitos FEDER de la convocatoria"
+    ],
+    "cautelas": "Intensidades, plazos y bases no se verificaron en la convocatoria original. La edición resuelta es de 2025; no se ha confirmado una convocatoria posterior.",
+    "encajeCueva": "Un fabricante o un puerto socio podría solicitarla para un proyecto de IA sobre datos de producción e instalación capturados por CUEVA (gemelo digital y mantenimiento predictivo), con CUEVA como proveedor."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-redes-invitacion-ia-pymes",
+    "nombre": "Invitación general de Red.es para el desarrollo de modelos y casos de uso de IA para startups y pymes (convenios con entidades colaboradoras)",
+    "organismo": "Red.es – Secretaría de Estado de Digitalización e Inteligencia Artificial",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Asociación/clúster",
+      "Centro tecnológico"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Individual o en agrupaciones de hasta cinco miembros",
+    "trl": [
+      5,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 80,
+      "texto": "Red.es financia hasta el 80 % de cada proyecto; la entidad aporta al menos el 20 %."
+    },
+    "importe": {
+      "min": null,
+      "max": 12000000,
+      "texto": "Máximo de 12 M€ por convenio."
+    },
+    "presupuesto": "Hasta 40 M€",
+    "sectores": [
+      "transversal",
+      "tic-software"
+    ],
+    "temas": [
+      "ia-datos",
+      "digitalizacion-pyme",
+      "innovacion"
+    ],
+    "estado": "Desconocido",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Anunciada en septiembre de 2026; plazo de dos meses desde el día siguiente a su publicación en la sede de Red.es. Fecha exacta de publicación no confirmada."
+    },
+    "url": "https://digital.gob.es/comunicacion/notas-prensa/secretaria-digitalizacion-e-inteligencia-artificial/2026/09/el-gobierno-movilizara-40-millones-de-euros-para-impulsar-el-des",
+    "fuentes": [
+      {
+        "url": "https://digital.gob.es/comunicacion/notas-prensa/secretaria-digitalizacion-e-inteligencia-artificial/2026/09/el-gobierno-movilizara-40-millones-de-euros-para-impulsar-el-des",
+        "titulo": "MTDFP: el Gobierno movilizará 40 millones para impulsar el desarrollo de modelos de IA para startups y pymes (sept. 2026)",
+        "consultado": "2026-12-19",
+        "dato": "Destinatarios (asociaciones, centros tecnológicos), agrupaciones de hasta 5, 80 %/12 M€ por convenio, convenios de 2 años, mínimo 30 casos de uso (15 generalizables), plazo de 2 meses"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Iniciativa de Red.es que selecciona, mediante convenios de dos años, a asociaciones empresariales y profesionales y a centros tecnológicos o de apoyo a la innovación para poner plataformas de inteligencia artificial al servicio de startups y pymes. Cada entidad o agrupación debe desarrollar al menos 30 casos de uso orientados a problemas reales de negocio, de los que al menos 15 deben generalizarse para que otras pymes los reutilicen. La selección valora capacidad técnica y humana, disponibilidad de la plataforma, experiencia en casos de uso, metodología, mecanismos de participación de pymes y socios tecnológicos y plan de difusión. Interesa al motor de alianzas porque las beneficiarias son clústeres y centros tecnológicos.",
+    "requisitos": [
+      "Asociación empresarial o profesional, o centro tecnológico o de apoyo a la innovación",
+      "Disponer de plataforma de IA",
+      "Comprometer al menos 30 casos de uso (15 generalizables)",
+      "Cofinanciar al menos el 20 %"
+    ],
+    "cautelas": "La fecha exacta de publicación y de cierre en la sede de Red.es no se confirmó; con un plazo de dos meses desde septiembre es probable que ya haya cerrado.",
+    "encajeCueva": "CUEVA podría ser socio tecnológico de un clúster de construcción industrializada o de un centro tecnológico seleccionado y aportar casos de uso de IA sobre eventos físicos para pymes del sector."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-mincotur-edih-servicios-pymes",
+    "nombre": "Ayudas a pymes a través de los Digital Innovation Hubs (EDIH) – Orden ITU/1291/2026",
+    "organismo": "Ministerio de Industria y Turismo (gestión prevista con Fundación EOI)",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      4,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 80,
+      "texto": "Hasta el 80 % de los costes subvencionables de los servicios, según fije cada convocatoria."
+    },
+    "importe": {
+      "min": null,
+      "max": 45000,
+      "texto": "Máximo de 45.000 € por beneficiario y convocatoria."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "industria-manufactura",
+      "construccion-industrializada"
+    ],
+    "temas": [
+      "digitalizacion-pyme",
+      "ia-datos",
+      "industria-4.0",
+      "validacion-producto",
+      "formacion-talento"
+    ],
+    "estado": "Prevista",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Bases publicadas en el BOE de 01/12/2026; pendiente de convocatoria."
+    },
+    "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25274.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25274.pdf",
+        "titulo": "Orden ITU/1291/2026, de 27 de noviembre (BOE 01/12/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Bases: beneficiarios pyme, servicios EDIH (ensayo y experimentación, formación, acceso a ecosistemas), intensidad máxima del 80 %, máximo de 45.000 € por beneficiario y convocatoria"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Nuevas bases del Ministerio de Industria, continuación del Programa de Apoyo a los Digital Innovation Hubs (PADIH), para subvencionar a pymes la contratación de servicios de innovación digital prestados por entidades de los 25 European Digital Innovation Hubs reconocidos en España. Cubre tres tipos de servicio: ensayo y experimentación (pruebas de concepto, prototipos, demostración a escala piloto y pruebas con usuarios), formación para implantar la tecnología (unas 35 horas) y apoyo para acceder a ecosistemas de innovación de otras regiones. La pyme contrata y paga a la entidad del EDIH y recibe la ayuda. Encaja como fase previa barata para validar tecnología antes de un proyecto CDTI o PERTE.",
+    "requisitos": [
+      "Pyme con personalidad jurídica propia y establecimiento en España",
+      "Inscripción en el censo de empresarios",
+      "Contratar los servicios con entidades de un EDIH",
+      "Respetar las reglas de acumulación del artículo 11"
+    ],
+    "cautelas": "Son bases: la intensidad efectiva, el presupuesto y los plazos los fijará la convocatoria. Los EDIH participantes y las tecnologías pueden restringirse por convocatoria. TRL orientativo.",
+    "encajeCueva": "Un fabricante socio podría financiar con un EDIH una prueba de concepto de trazabilidad RFID o de gemelo digital de planta, y luego escalarla con CUEVA."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-mincotur-activa-industria-40",
+    "nombre": "Activa Industria 4.0 – Asesoramiento para la transformación digital de pymes industriales",
+    "organismo": "Fundación EOI – Ministerio de Industria y Turismo",
+    "instrumento": "Servicio/asesoramiento",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Ayuda en forma de asesoramiento especializado prestado por consultoras adjudicatarias; la intensidad no se verificó."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No verificado por beneficiario."
+    },
+    "presupuesto": "24,42 M€ iniciales (convocatoria de julio de 2023), reducidos a 14,8 M€ en enero de 2025",
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada"
+    ],
+    "temas": [
+      "industria-4.0",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Cerrada",
+    "fechas": {
+      "apertura": "2023-07-12",
+      "cierre": null,
+      "texto": "Convocatoria del PRTR publicada el 12/07/2023; presupuesto reducido el 29/01/2025 por menor demanda. No consta nueva edición; su continuidad parcial son las ayudas EDIH (Orden ITU/1291/2026)."
+    },
+    "url": "https://boe.es/boe/dias/2025/01/31/pdfs/BOE-B-2025-3153.pdf",
+    "fuentes": [
+      {
+        "url": "https://boe.es/boe/dias/2025/01/31/pdfs/BOE-B-2025-3153.pdf",
+        "titulo": "BOE-B-2025-3153: reducción de la cuantía de Activa Industria 4.0",
+        "consultado": "2026-12-19",
+        "dato": "Bases Orden ICT/819/2022, extracto de 12/07/2023, reducción de 24,42 M€ (3.300 pymes) a 14,8 M€ (2.000 pymes)"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa de la Fundación EOI financiado por el Plan de Recuperación que ofrecía a pymes industriales asesoramiento especializado para elaborar un plan de transformación digital hacia la industria 4.0, prestado por consultoras seleccionadas por licitación. Al acompañar el diagnóstico y la hoja de ruta, preparaba a la empresa para inversiones posteriores en automatización, datos y conectividad. La demanda fue menor de la prevista y en enero de 2025 el presupuesto se redujo para trasladar fondos a Activa Crecimiento. Se mantiene como referencia histórica y como indicador de qué pymes industriales tienen ya un plan digital. La vía actual comparable son los servicios de los EDIH.",
+    "requisitos": [
+      "Pyme industrial",
+      "Requisitos de la Orden ICT/819/2022 y de la convocatoria de 2023"
+    ],
+    "cautelas": "La fecha de cierre de solicitudes no se confirmó en fuente oficial (una fuente autonómica indica 14/05/2025).",
+    "encajeCueva": "Sin financiación activa. Las pymes con plan Activa Industria 4.0 son candidatas prioritarias para pilotos de CUEVA en planta."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-mincotur-faiip",
+    "nombre": "Fondo de Apoyo a la Inversión Industrial Productiva (FAIIP)",
+    "organismo": "Ministerio de Industria y Turismo – SEPIDES",
+    "instrumento": "Mixto",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Financiación reembolsable (préstamos ordinarios o participativos, participación en capital); condiciones publicadas por periodos."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No verificado."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "construccion-industrializada",
+      "materiales-plasticos"
+    ],
+    "temas": [
+      "industria-4.0",
+      "descarbonizacion",
+      "capital-crecimiento"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "El ministerio publica condiciones financieras trimestrales (por ejemplo, julio-septiembre de 2026); funcionamiento continuo según los resultados de búsqueda."
+    },
+    "url": "https://www.mintur.gob.es/PortalAyudas/FAIIP/DescripcionGeneral/Documents/FORMULAS_FINANCIACION_CONDICIONES_JULIO-SEPTIEMBRE2026.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.mintur.gob.es/PortalAyudas/FAIIP/DescripcionGeneral/Documents/FORMULAS_FINANCIACION_CONDICIONES_JULIO-SEPTIEMBRE2026.pdf",
+        "titulo": "FAIIP: fórmulas de financiación y condiciones julio-septiembre 2026",
+        "consultado": "2026-12-19",
+        "dato": "Acceso denegado (HTTP 403) al consultar; solo consta la existencia del documento en resultados de búsqueda"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Fondo del Ministerio de Industria gestionado por SEPIDES que financia en condiciones de mercado inversiones industriales productivas: nuevas plantas, ampliaciones, modernización, transformación digital y descarbonización de establecimientos industriales. Combina préstamos ordinarios, préstamos participativos y entrada en el capital, y publica periódicamente las fórmulas y condiciones aplicables junto con un manual de gestión y análisis. A diferencia de las subvenciones, no hay convocatoria competitiva con plazo cerrado, sino análisis caso a caso. Puede completar la financiación de un fabricante que amplíe capacidad para construcción industrializada cuando las subvenciones del PERTE no cubren toda la inversión.",
+    "requisitos": [
+      "Proyecto de inversión industrial productiva en España",
+      "Análisis de viabilidad económico-financiera por SEPIDES",
+      "Condiciones del manual de gestión vigente"
+    ],
+    "cautelas": "No se pudo abrir ninguna página oficial del FAIIP (error 403). Dotación total (fuentes secundarias citan 1.800 M€), importes mínimos, tipos y plazos sin verificar.",
+    "encajeCueva": "Vía de deuda o capital para que un fabricante socio (prefabricado, modular, MOOLDE) financie una nueva línea industrial equipada de serie con la trazabilidad CUEVA."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-mincotur-perte-descarbonizacion",
+    "nombre": "PERTE de Descarbonización Industrial – Línea 1: actuación integral para la descarbonización de la industria manufacturera",
+    "organismo": "Ministerio de Industria y Turismo – SEPIDES",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Gran empresa",
+      "Pyme",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Sociedades mercantiles o agrupaciones sin personalidad jurídica según el artículo 6 de la Orden ITU/1521/2025",
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No verificada en las fuentes consultadas."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Ejemplos de 2026: de 30,1 M€ a 200 M€ por proyecto adjudicado."
+    },
+    "presupuesto": "329,74 M€ iniciales en 2026, ampliados hasta 518 M€ adjudicados a 17 proyectos",
+    "sectores": [
+      "industria-manufactura",
+      "energia",
+      "materiales-plasticos"
+    ],
+    "temas": [
+      "descarbonizacion",
+      "eficiencia-energetica",
+      "sostenibilidad"
+    ],
+    "estado": "Cerrada",
+    "fechas": {
+      "apertura": "2026-02-02",
+      "cierre": "2026-02-13",
+      "texto": "Plazo inicial del 02/02 al 13/02/2026 (posteriormente modificado). Concesión anunciada el 25/06/2026. No consta nueva convocatoria."
+    },
+    "url": "https://boe.es/boe/dias/2026/01/08/pdfs/BOE-B-2026-295.pdf",
+    "fuentes": [
+      {
+        "url": "https://boe.es/boe/dias/2026/01/08/pdfs/BOE-B-2026-295.pdf",
+        "titulo": "BOE-B-2026-295: convocatoria 2026 de actuación integral para la descarbonización de la industria manufacturera",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios, bases Orden ITU/1521/2025, 329.741.822,5 €, plazo 02/02-13/02/2026, ejecución hasta 60 meses"
+      },
+      {
+        "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/industria-turismo/Paginas/2026/250626-adjudicacion-perte-descarbonizacion-.aspx",
+        "titulo": "La Moncloa: Industria adjudica 518 M€ a 17 proyectos de la línea 1 (25/06/2026)",
+        "consultado": "2026-12-19",
+        "dato": "518 M€ para 17 proyectos (cemento, aluminio, papel, química); PERTE de 3.170 M€ públicos"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvenciones del PERTE de Descarbonización Industrial para proyectos tractores que descarbonizan de forma integral una instalación manufacturera en funcionamiento: electrificación, eficiencia energética, sustitución de combustibles, captura de carbono y cambios de proceso. Pueden solicitarlas sociedades mercantiles y agrupaciones sin personalidad jurídica con actividad industrial, y las inversiones pueden ejecutarse durante un máximo de 60 meses. La edición de 2026 adjudicó 518 millones a 17 proyectos de cemento, aluminio, papel y química, entre ellos cementeras cuya cadena incluye fabricantes de prefabricado. Es una línea de gran escala, más propia de clientes o socios industriales grandes que de CUEVA como solicitante.",
+    "requisitos": [
+      "Sociedad mercantil o agrupación con actividad industrial del anexo IV",
+      "Proyecto integral sobre una única instalación principal en funcionamiento",
+      "Ejecución de inversiones en un máximo de 60 meses"
+    ],
+    "cautelas": "Fondos del PRTR: la continuidad después de 2026 es incierta. Intensidades, importes mínimos y reglas de las líneas 2 a 4 no verificados.",
+    "encajeCueva": "CUEVA podría aportar la medición, verificación y trazabilidad de consumos y emisiones (MRV) a una cementera o prefabricadora beneficiaria, o integrarse en su plan de monitorización."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-mincotur-perte-agroalimentario",
+    "nombre": "PERTE Agroalimentario – Ayudas a proyectos industriales del sector agroalimentario",
+    "organismo": "Ministerio de Industria y Turismo",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      7,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No verificada."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Ejemplos de la segunda convocatoria: de 1,1 M€ a 2,7 M€ por proyecto."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "agroalimentario-ganaderia",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "industria-4.0",
+      "trazabilidad",
+      "eficiencia-energetica",
+      "sostenibilidad"
+    ],
+    "estado": "Cerrada",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Segunda convocatoria cerrada con las adjudicaciones provisionales de 16/12/2025. No consta una tercera convocatoria."
+    },
+    "url": "https://www.mintur.gob.es/es-es/gabineteprensa/notasprensa/2025/documents/20251216%20np%20adjudicaciones%20perte%20agro.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.mintur.gob.es/es-es/gabineteprensa/notasprensa/2025/documents/20251216%20np%20adjudicaciones%20perte%20agro.pdf",
+        "titulo": "MINTUR: 34 nuevas ayudas de la segunda convocatoria del PERTE Agro (16/12/2025)",
+        "consultado": "2026-12-19",
+        "dato": "34 ayudas por casi 25 M€ en resolución provisional, cierre de la segunda convocatoria, tipología de proyectos y ejemplos"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Línea del Ministerio de Industria dentro del PERTE Agroalimentario para financiar proyectos industriales de empresas agroalimentarias: modernización de líneas de producción, digitalización y trazabilidad, eficiencia en la fabricación y fuentes de energía sostenibles. Su objetivo es reforzar la competitividad y resiliencia del sector, con atención especial a las pymes y al arraigo territorial. La segunda convocatoria quedó cerrada con las últimas adjudicaciones provisionales de diciembre de 2025, con proyectos en bodegas, cárnicas, panaderías industriales y destilerías. Se recoge para vigilar una posible nueva edición y como mapa de empresas agroalimentarias que ya invierten en modernización, posibles clientes de trazabilidad.",
+    "requisitos": [
+      "Empresa industrial del sector agroalimentario",
+      "Proyecto conforme a las bases (Orden ITU/885/2024 según resoluciones de concesión)"
+    ],
+    "cautelas": "Intensidades, importes mínimos y fechas no verificados en las bases. La referencia a la Orden ITU/885/2024 procede de resultados de búsqueda. Futuras convocatorias inciertas tras el fin del PRTR.",
+    "encajeCueva": "Las bodegas y cárnicas beneficiarias son clientes potenciales del sistema CUEVA para trazabilidad de lote, barrica o animal; una futura convocatoria podría financiar su implantación."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-mincotur-aei-clusters",
+    "nombre": "Ayudas de apoyo a Agrupaciones Empresariales Innovadoras (clústeres) – convocatoria 2026",
+    "organismo": "Ministerio de Industria y Turismo",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Asociación/clúster",
+      "Pyme",
+      "Gran empresa",
+      "Centro tecnológico"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "AEI inscritas en el Registro (Orden IET/1444/2014) y sus miembros",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No verificada en el extracto; pago anticipado sin garantías."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No verificado por proyecto."
+    },
+    "presupuesto": "9.000.000 €",
+    "sectores": [
+      "transversal",
+      "industria-manufactura",
+      "construccion-industrializada"
+    ],
+    "temas": [
+      "innovacion",
+      "i+d",
+      "industria-4.0",
+      "sostenibilidad"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-05-30",
+      "cierre": "2026-06-26",
+      "texto": "20 días hábiles desde el día siguiente a la publicación en el BOE (29/05/2026), hasta las 18:00 del último día; cierre calculado el 26/06/2026. Convocatoria anual."
+    },
+    "url": "https://www.mintur.gob.es/portalayudas",
+    "fuentes": [
+      {
+        "url": "https://www.boe.es/boe/dias/2026/05/29/pdfs/BOE-B-2026-17584.pdf",
+        "titulo": "BOE-B-2026-17584: convocatoria 2026 de ayudas a AEI (BDNS 908387)",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios, objeto (funcionamiento, estudios de viabilidad, I+D+i), bases Orden ITU/868/2025, 9 M€, plazo de 20 días hábiles, pago anticipado"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria anual del Ministerio de Industria para agrupaciones empresariales innovadoras (clústeres) inscritas en su registro y para sus miembros. Financia tres tipos de actuaciones: apoyo al funcionamiento de la agrupación, estudios de viabilidad técnica y proyectos de investigación, desarrollo e innovación que contribuyan a la autonomía estratégica, la transformación digital y la transición ecológica. El pago se anticipa sin garantías y se justifica con cuenta justificativa. Es relevante para el motor de alianzas porque obliga a trabajar dentro de un clúster registrado y permite proyectos colaborativos entre empresas miembro, por ejemplo de construcción industrializada, hábitat, madera, plásticos o logística portuaria.",
+    "requisitos": [
+      "Ser AEI inscrita en el Registro del ministerio o miembro de una",
+      "Actuación de funcionamiento, estudio de viabilidad o proyecto de I+D+i",
+      "Solicitud en la sede del ministerio dentro de plazo"
+    ],
+    "cautelas": "La convocatoria de 2026 está cerrada; intensidades y límites por línea no verificados en las bases. Fecha de cierre calculada.",
+    "encajeCueva": "Incorporarse a un clúster registrado (construcción industrializada, hábitat, plástico, puertos) permitiría a CUEVA liderar estudios de viabilidad o proyectos colaborativos con fabricantes miembros en la edición 2027."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-miteco-perte-economia-circular",
+    "nombre": "PERTE de Economía Circular – Ayudas a la circularidad en el sector del plástico",
+    "organismo": "Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) – Fundación Biodiversidad",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      6,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No publicada en la nota consultada."
+    },
+    "importe": {
+      "min": 100000,
+      "max": 8700000,
+      "texto": "Ayudas de 100.000 € a 8,7 M€ por proyecto."
+    },
+    "presupuesto": "97,5 M€ iniciales, ampliados por encima de 150 M€; 153 M€ concedidos a 117 proyectos",
+    "sectores": [
+      "economia-circular",
+      "materiales-plasticos",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "economia-circular",
+      "sostenibilidad",
+      "descarbonizacion"
+    ],
+    "estado": "Cerrada",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Convocatoria resuelta (primera resolución en marzo de 2026, segunda el 26/11/2026). No se anuncian nuevas convocatorias."
+    },
+    "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-destina-3-4-millones-adicionales-a-impulsar-la-circula.html",
+    "fuentes": [
+      {
+        "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-destina-3-4-millones-adicionales-a-impulsar-la-circula.html",
+        "titulo": "MITECO: 3,4 millones adicionales para la circularidad del plástico (noviembre de 2026)",
+        "consultado": "2026-12-19",
+        "dato": "PERTE de Economía Circular (C12.I5), 492 M€ totales del PERTE, convocatoria de plásticos de 97,5 a más de 150 M€, 117 proyectos, 153 M€, ayudas de 100.000 € a 8,7 M€"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Régimen de subvenciones del PERTE de Economía Circular (inversión C12.I5 del PRTR) que financió proyectos empresariales para aumentar la circularidad del plástico: reciclado mecánico y químico, ecodiseño, reducción de materia prima virgen, incorporación de material reciclado y mejora de la recogida y clasificación. La convocatoria recibió 201 solicitudes, aprobó 117 y elevó su dotación de 97,5 a más de 150 millones por la alta demanda. El PERTE en su conjunto suma 492 millones de ayuda. La convocatoria está resuelta y no se anuncian nuevas, pero los beneficiarios son un mapa de recicladores y transformadores, potenciales proveedores de granza reciclada para MOOLDE o socios de trazabilidad.",
+    "requisitos": [
+      "Empresa con proyecto de circularidad en el sector del plástico",
+      "Requisitos PRTR (DNSH, plazos de ejecución)"
+    ],
+    "cautelas": "Fondos PRTR: plazos de ejecución limitados (una fuente secundaria cita el 30/10/2027) y sin continuidad confirmada. Intensidades no verificadas.",
+    "encajeCueva": "MOOLDE (encofrado de plástico circular) y los proyectos de residuos pueden aliarse con recicladores beneficiarios y aportarles trazabilidad de material reciclado y pasaporte digital."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-perte-vivienda-l1",
+    "nombre": "PERTE de Vivienda Industrializada – Línea 1: innovación en procesos y organización en la construcción industrializada de vivienda (convocatoria 2027)",
+    "organismo": "Ministerio de Vivienda y Agenda Urbana (MIVAU) – Secretaría de Estado de Vivienda y Agenda Urbana",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "También pueden solicitar entidades con personalidad jurídica propia constituidas por varias entidades, siempre pymes",
+    "trl": [
+      6,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 50,
+      "texto": "Hasta el 50 % (categoría de innovación en procesos y organización del RGEC, según la resolución de convocatoria)."
+    },
+    "importe": {
+      "min": 500000,
+      "max": 5000000,
+      "texto": "Presupuesto financiable mínimo de 500.000 €; ayuda máxima de 5 M€ por entidad beneficiaria y proyecto."
+    },
+    "presupuesto": "42.000.000 €",
+    "sectores": [
+      "construccion-industrializada",
+      "vivienda",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "industria-4.0",
+      "trazabilidad",
+      "innovacion",
+      "iot-rfid",
+      "gemelo-digital",
+      "vivienda-asequible",
+      "logistica"
+    ],
+    "estado": "Abierta",
+    "fechas": {
+      "apertura": "2026-12-17",
+      "cierre": "2027-02-16",
+      "texto": "Dos meses desde el día siguiente a la publicación del extracto en el BOE (16/12/2026). El 16/02/2027 es una fecha calculada; hora de cierre no verificada. Ejecución máxima de 27 meses desde la resolución."
+    },
+    "url": "https://mivau.sede.gob.es/procedimiento/portada?idProc=185880",
+    "fuentes": [
+      {
+        "url": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41244.pdf",
+        "titulo": "BOE-B-2026-41244: extracto convocatoria Línea 1 (BDNS 947369)",
+        "consultado": "2026-12-19",
+        "dato": "Solo pymes y microempresas, finalidad, 42 M€, plazo de dos meses, ejecución 27 meses, criterios (solvencia 20 puntos con mínimo 8, calidad técnica 80 con mínimo 35)"
+      },
+      {
+        "url": "https://www.boe.es/boe/dias/2026/11/10/pdfs/BOE-A-2026-23591.pdf",
+        "titulo": "Orden VAU/1195/2026, de 6 de noviembre: bases reguladoras (BOE 10/11/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Líneas 1, 2 y 3, beneficiarios, límites y mínimos de presupuesto por línea, gastos subvencionables"
+      },
+      {
+        "url": "https://mivau.sede.gob.es/procedimiento/portada?idProc=185880",
+        "titulo": "Sede MIVAU, procedimiento 185880",
+        "consultado": "2026-12-17",
+        "dato": "Plazo de dos meses desde el día siguiente a la publicación de los extractos de 16/12/2026; registro local del proyecto, no reconsultado hoy"
+      },
+      {
+        "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947369",
+        "titulo": "BDNS 947369",
+        "consultado": "2026-12-17",
+        "dato": "Registro de la convocatoria L1 (cotejado localmente el 17/12/2026)"
+      },
+      {
+        "url": "https://mivau.sede.gob.es/dam/jcr:b88935b2-69b3-4932-a8b6-add30a074177",
+        "titulo": "Resolución de 26/11/2026 de convocatoria (texto completo, sede MIVAU)",
+        "consultado": "2026-12-17",
+        "dato": "Condiciones de la Línea 1, incluida la intensidad de hasta el 50 % (pp. 7-13); cotejo local del proyecto, no reconsultado hoy"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Primera convocatoria competitiva de subvenciones del PERTE de Vivienda Industrializada para pymes que ya fabrican componentes industrializados de vivienda en España y quieren transformar sustancialmente sus procesos. Financia proyectos de innovación en procesos y organización con una o varias de estas características: modelos productivos u organizativos nuevos o muy mejorados; automatización, robotización o integración avanzada de procesos; soluciones digitales que transformen la planificación, gestión, trazabilidad, control o coordinación del proceso productivo, logístico o de calidad; y métodos nuevos de logística, ensamblaje o coordinación industrial. Se valora la solvencia (hasta 20 puntos) y la calidad técnica (hasta 80). Es la línea más alineada con CUEVA como proveedor tecnológico de un fabricante solicitante.",
+    "requisitos": [
+      "Pyme o microempresa (grandes empresas excluidas)",
+      "Actividad efectiva en construcción industrializada de vivienda en España antes de la solicitud",
+      "Cambio sustancial en procesos u organización del establecimiento",
+      "Presupuesto financiable de al menos 500.000 €",
+      "No comprometer trabajos antes de la solicitud (efecto incentivador)",
+      "Superar los mínimos de solvencia (8/20) y calidad técnica (35/80)"
+    ],
+    "cautelas": "La fecha de cierre es calculada y está sujeta al calendario del registro y a posibles avisos. La intensidad del 50 % procede de la resolución de convocatoria cotejada localmente, no del extracto. Controlar acumulación con otras ayudas a los mismos costes.",
+    "encajeCueva": "Caso tipo: un prefabricador o fabricante modular pyme solicita la ayuda e implanta el sistema operativo CUEVA (identidad RFID/NFC de componentes, captura de eventos en planta y obra, prueba de instalación, DPP) como solución digital de trazabilidad y coordinación."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-perte-vivienda-l2",
+    "nombre": "PERTE de Vivienda Industrializada – Línea 2: investigación, desarrollo e innovación en la construcción industrializada de vivienda",
+    "organismo": "Ministerio de Vivienda y Agenda Urbana (MIVAU)",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Las bases admiten entidades con personalidad jurídica propia constituidas por varias entidades integrantes",
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Según la categoría de I+D del RGEC vigente; la convocatoria concretará los porcentajes."
+    },
+    "importe": {
+      "min": 250000,
+      "max": 2000000,
+      "texto": "Investigación industrial: presupuesto mínimo de 250.000 € y ayuda máxima de 1 M€ por beneficiario y proyecto. Desarrollo experimental: mínimo de 500.000 € y máximo de 2 M€."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "construccion-industrializada",
+      "vivienda",
+      "industria-manufactura",
+      "tic-software"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "gemelo-digital",
+      "pasaporte-digital-producto",
+      "vivienda-asequible"
+    ],
+    "estado": "Prevista",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Prevista en las bases (art. 9 de la Orden VAU/1195/2026) pero no convocada: los extractos de 16/12/2026 solo cubren las líneas 1 y 3."
+    },
+    "url": "https://www.boe.es/boe/dias/2026/11/10/pdfs/BOE-A-2026-23591.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.boe.es/boe/dias/2026/11/10/pdfs/BOE-A-2026-23591.pdf",
+        "titulo": "Orden VAU/1195/2026, de 6 de noviembre: bases reguladoras (BOE 10/11/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Líneas 1, 2 y 3, beneficiarios, límites y mínimos de presupuesto por línea, gastos subvencionables"
+      },
+      {
+        "url": "https://mivau.sede.gob.es/procedimiento/portada?idProc=185880",
+        "titulo": "Sede MIVAU, procedimiento 185880",
+        "consultado": "2026-12-17",
+        "dato": "Plazo de dos meses desde el día siguiente a la publicación de los extractos de 16/12/2026; registro local del proyecto, no reconsultado hoy"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Línea prevista en las bases del PERTE de Vivienda Industrializada para proyectos de investigación industrial o desarrollo experimental que impulsen la construcción industrializada de vivienda. Cada proyecto debe encuadrarse por completo en una de las dos categorías. Son subvencionables el personal investigador y técnico, el instrumental y material (amortización), la investigación contractual y las patentes adquiridas, los edificios y terrenos durante su uso, la consultoría y unos gastos generales del 15 % sobre el personal. Se excluyen la comercialización y las certificaciones rutinarias. Las intensidades seguirán el reglamento europeo de exención vigente cuando se convoque. Es la línea idónea para desarrollar el sistema operativo y el pasaporte digital aplicados a la vivienda industrializada.",
+    "requisitos": [
+      "Sociedad mercantil (o entidad constituida por varias) con actividad en construcción industrializada de vivienda",
+      "Proyecto íntegramente de investigación industrial o de desarrollo experimental",
+      "Investigación industrial: presupuesto mínimo de 250.000 €",
+      "Desarrollo experimental: presupuesto mínimo de 500.000 €"
+    ],
+    "cautelas": "Sin convocatoria, presupuesto ni fechas. Que la Línea 2 admita grandes empresas se deduce de que las bases solo excluyen a las grandes en la Línea 1; confirmar en la convocatoria.",
+    "encajeCueva": "CUEVA, sola o en una entidad con un fabricante, podría presentar un proyecto de desarrollo experimental de gemelo digital, DPP de vivienda y prueba de instalación cuando se convoque."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-perte-vivienda-l3",
+    "nombre": "PERTE de Vivienda Industrializada – Línea 3: evaluación y validación técnica de productos innovadores de construcción industrializada de vivienda (convocatoria 2027)",
+    "organismo": "Ministerio de Vivienda y Agenda Urbana (MIVAU) – Secretaría de Estado de Vivienda y Agenda Urbana",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "También entidades con personalidad jurídica propia constituidas por varias entidades",
+    "trl": [
+      6,
+      8
+    ],
+    "intensidad": {
+      "min": null,
+      "max": 100,
+      "texto": "Hasta el 100 % del presupuesto financiable, con un máximo de 50.000 € por entidad y proyecto, en régimen de minimis (Reglamento (UE) 2023/2831)."
+    },
+    "importe": {
+      "min": 35000,
+      "max": 50000,
+      "texto": "Presupuesto financiable mínimo de 35.000 €; ayuda máxima de 50.000 € por entidad beneficiaria y proyecto."
+    },
+    "presupuesto": "3.000.000 €",
+    "sectores": [
+      "construccion-industrializada",
+      "vivienda"
+    ],
+    "temas": [
+      "validacion-producto",
+      "innovacion",
+      "vivienda-asequible"
+    ],
+    "estado": "Abierta",
+    "fechas": {
+      "apertura": "2026-12-17",
+      "cierre": "2027-02-16",
+      "texto": "Dos meses desde el día siguiente a la publicación del extracto (16/12/2026); 16/02/2027 es una fecha calculada. Ejecución máxima de 24 meses desde la resolución."
+    },
+    "url": "https://mivau.sede.gob.es/procedimiento/portada?idProc=185880",
+    "fuentes": [
+      {
+        "url": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41245.pdf",
+        "titulo": "BOE-B-2026-41245: extracto convocatoria Línea 3 (BDNS 948002)",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarias, finalidad, 3 M€, plazo de dos meses, ejecución 24 meses, criterios de valoración"
+      },
+      {
+        "url": "https://www.boe.es/boe/dias/2026/11/10/pdfs/BOE-A-2026-23591.pdf",
+        "titulo": "Orden VAU/1195/2026, de 6 de noviembre: bases reguladoras (BOE 10/11/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Líneas 1, 2 y 3, beneficiarios, límites y mínimos de presupuesto por línea, gastos subvencionables"
+      },
+      {
+        "url": "https://mivau.sede.gob.es/procedimiento/portada?idProc=185880",
+        "titulo": "Sede MIVAU, procedimiento 185880",
+        "consultado": "2026-12-17",
+        "dato": "Plazo de dos meses desde el día siguiente a la publicación de los extractos de 16/12/2026; registro local del proyecto, no reconsultado hoy"
+      },
+      {
+        "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948002",
+        "titulo": "BDNS 948002",
+        "consultado": "2026-12-17",
+        "dato": "Registro de la convocatoria L3 (cotejado localmente el 17/12/2026)"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria del PERTE de Vivienda Industrializada que subvenciona la obtención de una evaluación o validación técnica favorable de un producto innovador de construcción industrializada de vivienda, que acredite sus prestaciones y su conformidad con los requisitos técnicos aplicables y facilite su llegada al mercado y su escalabilidad. La evaluación favorable debe ser el resultado final del proyecto: un ensayo aislado o una digitalización genérica no cumplen el objetivo. Cubre hasta el 100 % del presupuesto financiable con un máximo de 50.000 € por entidad y proyecto, bajo minimis. Se valora la solvencia (hasta 20 puntos) y la calidad técnica (hasta 80).",
+    "requisitos": [
+      "Sociedad mercantil constituida en España con actividad en construcción industrializada de vivienda",
+      "Producto residencial innovador con evaluación o validación técnica favorable como resultado final",
+      "Presupuesto financiable de al menos 35.000 €",
+      "Control de minimis de la empresa única en tres años",
+      "Superar los mínimos de solvencia (8/20) y calidad técnica (35/80)"
+    ],
+    "cautelas": "Cierre calculado. Comprobar el margen de minimis disponible y que el evaluador o la vía de validación sean admisibles según la resolución.",
+    "encajeCueva": "EDRO (sistema constructivo desmontable) o un modelo NANCA podrían financiar su evaluación técnica (DIT, DITE u otra vía admisible); CUEVA aportaría el expediente digital y la trazabilidad de los ensayos."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-ico-crecimiento-construccion-industrializada",
+    "nombre": "Línea ICO Crecimiento Construcción Industrializada (España Crece)",
+    "organismo": "Instituto de Crédito Oficial (ICO) con el Ministerio de Vivienda y Agenda Urbana",
+    "instrumento": "Préstamo",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": 80,
+      "texto": "Producto 2: hasta el 80 % de la inversión elegible; para pymes (fondos NGEU) bonificación de tipo de hasta 100 puntos básicos y tramo no reembolsable de hasta el 30 % del préstamo. Aval del MIVAU de hasta el 50 % del principal en operaciones de pymes que cumplan requisitos."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Sin límites por operación publicados."
+    },
+    "presupuesto": "1.160 M€",
+    "sectores": [
+      "construccion-industrializada",
+      "vivienda",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "industria-4.0",
+      "trazabilidad",
+      "capital-crecimiento",
+      "vivienda-asequible"
+    ],
+    "estado": "Prevista",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Aprobada por el Consejo General del ICO (nota de 25/11/2026); no se indican fecha de comercialización ni canal de solicitud."
+    },
+    "url": "https://www.ico.es/es-ES/web/guest/el-ico-aprueba-un-programa-de-1.160-millones-de-euros-para-impulsar-el-desarrollo-de-la-construcci%C3%B3n-industrializada-de-viviendas",
+    "fuentes": [
+      {
+        "url": "https://www.ico.es/es-ES/web/guest/el-ico-aprueba-un-programa-de-1.160-millones-de-euros-para-impulsar-el-desarrollo-de-la-construcci%C3%B3n-industrializada-de-viviendas",
+        "titulo": "ICO: programa de 1.160 M€ para la construcción industrializada de viviendas (25/11/2026)",
+        "consultado": "2026-12-19",
+        "dato": "Tres productos (financiación de producción a 18-24 meses, inversión en capacidad productiva al 80 % a 10-15 años con 3 de carencia, préstamo promotor), ventajas pyme y aval del 50 %"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa del ICO dentro de España Crece para financiar a fabricantes y promotores de construcción industrializada. El producto 1 financia la fabricación, logística, almacenamiento y transporte de componentes vinculados a contratos concretos de vivienda, con desembolsos por hitos verificables desde el acopio hasta la recepción en obra. El producto 2 financia nuevas fábricas, ampliaciones o diversificación, incluida maquinaria, automatización, robotización y sistemas de trazabilidad. El producto 3 es un préstamo promotor que certifica y paga componentes en fábrica antes de su llegada a obra, con pago directo al fabricante contra hitos verificados y un grado mínimo de intercambiabilidad. La verificación por hitos encaja de lleno con la prueba de evento de CUEVA.",
+    "requisitos": [
+      "Fabricante o promotor de construcción industrializada de vivienda",
+      "Producto 1: contratos concretos de vivienda e hitos verificables",
+      "Producto 3: grado mínimo de intercambiabilidad de los elementos modulares",
+      "Aval del MIVAU solo para pymes que cumplan requisitos"
+    ],
+    "cautelas": "Pendiente de comercialización: tipos, comisiones, entidades mediadoras y umbral de intercambiabilidad sin publicar. El MIVAU ha mencionado además una línea de avales ICO para construcción industrializada, distinta y no verificada aquí.",
+    "encajeCueva": "Oportunidad estratégica: los desembolsos contra hitos verificables (acopio, fabricación, recepción en obra) requieren justo la evidencia de eventos físicos y la prueba de instalación que ofrece CUEVA; puede posicionarse como verificador tecnológico de fabricantes y promotores."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-mivau-plan-estatal-vivienda-2026-2030",
+    "nombre": "Plan Estatal de Vivienda 2026-2030 (Real Decreto 326/2026) – programa de construcción industrializada y ayudas a la promoción",
+    "organismo": "Ministerio de Vivienda y Agenda Urbana, con gestión de las comunidades autónomas",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Administración pública",
+      "Pyme",
+      "Gran empresa",
+      "Asociación/clúster"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Incluye colaboración público-privada y cooperativas de vivienda según programa",
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": 80,
+      "texto": "Promoción sobre suelo público: 1.000 €/m² útil (tope 70 % del coste), 1.100 €/m² (75 %) si es industrializada o en zona tensionada y 1.200 €/m² (80 %) si cumple ambas. Suelo privado en alquiler: 750/850/950 €/m² (60/65/70 %). Venta: 600/700/800 €/m² (55/60/65 %). Cooperativas: 750/850/950 €/m² (55/60/65 %). Máximo de 85 m² útiles por vivienda."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Por m² útil y vivienda según programa; en cooperativas, máximo de 85.000 € por vivienda."
+    },
+    "presupuesto": "7.000 M€ (4.200 M€ del Estado, 60 %; 2.800 M€ de las CCAA desde 2027, 40 %)",
+    "sectores": [
+      "vivienda",
+      "construccion-industrializada",
+      "edificacion-rehabilitacion",
+      "ciudad-administracion"
+    ],
+    "temas": [
+      "vivienda-asequible",
+      "innovacion",
+      "sostenibilidad",
+      "eficiencia-energetica"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-04-24",
+      "cierre": null,
+      "texto": "En vigor desde el 24/04/2026 para 2026-2030. Las ayudas las convocan y resuelven las comunidades autónomas mediante convenios con el MIVAU."
+    },
+    "url": "https://www.boe.es/eli/es/rd/2026/04/22/326",
+    "fuentes": [
+      {
+        "url": "https://www.boe.es/eli/es/rd/2026/04/22/326",
+        "titulo": "Real Decreto 326/2026, de 22 de abril (BOE-A-2026-8872)",
+        "consultado": "2026-12-19",
+        "dato": "Programas por ejes, programa 1.d de construcción industrializada, art. 12 (definición, informe del director y BIM), importes por m² de los arts. 28, 38, 55 y 65, financiación de 7.000 M€, gestión autonómica, referencia al PERTE de 1.300 M€"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Marco estatal de ayudas a la vivienda para 2026-2030, con tres ejes: oferta de vivienda social y asequible, rehabilitación y regeneración, y asequibilidad y emancipación. Incluye un programa específico de construcción industrializada y bonifica la promoción de vivienda asequible que use técnicas industrializadas avanzadas. El artículo 12 define la construcción industrializada como el uso de procesos industriales, automatización y tecnología, y exige un informe del arquitecto director que justifique un nivel avanzado de industrialización y el uso de BIM en todo el proceso. Las comunidades autónomas convocan las ayudas mediante convenios. El plan recoge también el PERTE de 1.300 millones, con un 80 % en préstamos ICO y un 20 % en capital.",
+    "requisitos": [
+      "Promotor público, privado o cooperativo según programa",
+      "Para el incremento por industrialización: informe del director que justifique industrialización avanzada",
+      "BIM en todo el proceso",
+      "Viviendas conforme al anexo I y máximo de 85 m² útiles computables"
+    ],
+    "cautelas": "Los importes y plazos efectivos dependen de cada convenio y convocatoria autonómica. No hay un umbral cuantitativo de grado de industrialización en el texto consultado.",
+    "encajeCueva": "El requisito de informe y BIM crea demanda de evidencia digital de industrialización: CUEVA puede generar el expediente trazable (componentes, montaje, prueba de instalación) que respalde el incremento de 100-200 €/m² para promotores que usen EDRO o NANCA."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-idae-innovae",
+    "nombre": "Programa INNOVAE – Proyectos singulares innovadores de ahorro y eficiencia energética (primera convocatoria)",
+    "organismo": "IDAE – Ministerio para la Transición Ecológica y el Reto Demográfico",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Autónomo",
+      "Universidad",
+      "Centro tecnológico",
+      "Administración pública",
+      "Asociación/clúster",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Consorcios y agrupaciones empresariales con personalidad jurídica en las líneas de movilidad y de frío",
+    "trl": [
+      6,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Intensidad máxima según región y tipo de beneficiario (artículo de las bases); industria limitada a 4 M€ por ktep de energía final ahorrada."
+    },
+    "importe": {
+      "min": 100000,
+      "max": 4500000,
+      "texto": "Industria: coste mínimo de 100.000 € y ayuda máxima de 2 M€. Edificios terciarios: coste mínimo de 1 M€ y máximo de 3 M€. Movilidad: 200.000 € y 4,5 M€. Frío: 100.000 € y 2 M€."
+    },
+    "presupuesto": "115.000.000 € (FNEE): 30 M€ industria, 30 M€ edificios terciarios, 30 M€ movilidad y 25 M€ sustitución de generadores de frío",
+    "sectores": [
+      "industria-manufactura",
+      "edificacion-rehabilitacion",
+      "energia",
+      "puertos-logistica"
+    ],
+    "temas": [
+      "eficiencia-energetica",
+      "descarbonizacion",
+      "innovacion",
+      "sostenibilidad"
+    ],
+    "estado": "Cerrada",
+    "fechas": {
+      "apertura": "2026-09-15",
+      "cierre": "2026-11-18",
+      "texto": "Del 15/09/2026 (9:00) al 18/11/2026 (12:00) en sede.idae.gob.es. Es una primera convocatoria; podrían seguir otras."
+    },
+    "url": "https://www.boe.es/boe/dias/2026/07/22/pdfs/BOE-B-2026-24901.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.boe.es/boe/dias/2026/07/22/pdfs/BOE-B-2026-24901.pdf",
+        "titulo": "BOE-B-2026-24901: primera convocatoria INNOVAE (BDNS 920153)",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios por subprograma, bases Orden TED/569/2026, 115 M€ y reparto, plazo 15/09-18/11/2026"
+      },
+      {
+        "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/junio/el-miteco-lanza-115-millones-en-ayudas-para-proyectos-innovadore.html",
+        "titulo": "MITECO lanza 115 millones para proyectos innovadores de ahorro y eficiencia energética (junio de 2026)",
+        "consultado": "2026-12-19",
+        "dato": "Costes mínimos, ayudas máximas, ahorros mínimos y plazos de ejecución por línea; no iniciar antes de la solicitud"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Subvenciones del Fondo Nacional de Eficiencia Energética para proyectos singulares e innovadores que reduzcan el consumo de energía final. Tiene cuatro subprogramas: mejora tecnológica de procesos industriales con un ahorro mínimo del 20 %; renovación profunda de edificios terciarios para convertirlos en edificios de cero emisiones, combinando al menos dos medidas y alcanzando la clase A o B; movilidad sostenible; y sustitución de generadores de frío. La ayuda se paga tras verificar el proyecto y certificar los costes, y el proyecto no puede empezar antes de la solicitud. Puede financiar la eficiencia de una fábrica de componentes industrializados o la monitorización energética de edificios terciarios.",
+    "requisitos": [
+      "Beneficiario elegible según el subprograma (industria: CNAE del anexo de las bases)",
+      "Ahorro mínimo exigido por línea",
+      "No iniciar el proyecto antes de la solicitud",
+      "Ejecución en 18-24 meses según línea"
+    ],
+    "cautelas": "Convocatoria cerrada; la intensidad exacta depende del artículo de las bases no consultado. No consta segunda convocatoria.",
+    "encajeCueva": "Una fábrica socia podría combinar la mejora de procesos con monitorización de consumos por evento productivo de CUEVA, y en edificios terciarios la automatización y gestión forma parte de las medidas."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-miteco-cae",
+    "nombre": "Sistema de Certificados de Ahorro Energético (CAE)",
+    "organismo": "Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO)",
+    "instrumento": "Mixto",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Autónomo",
+      "Administración pública",
+      "Asociación/clúster"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Mecanismo de mercado: el propietario del ahorro vende los kWh ahorrados a sujetos obligados o delegados a un precio pactado en €/kWh."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Precio de mercado por kWh de ahorro certificado; sin importe fijo."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "industria-manufactura",
+      "edificacion-rehabilitacion",
+      "energia",
+      "transversal"
+    ],
+    "temas": [
+      "eficiencia-energetica",
+      "descarbonizacion",
+      "sostenibilidad"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Sistema en funcionamiento desde julio de 2023; cada CAE es válido tres años o hasta el 31/12/2030."
+    },
+    "url": "https://www.miteco.gob.es/en/energia/eficiencia/cae/preguntas-frecuentes.html",
+    "fuentes": [
+      {
+        "url": "https://www.miteco.gob.es/en/energia/eficiencia/cae/preguntas-frecuentes.html",
+        "titulo": "MITECO – Preguntas frecuentes del sistema CAE",
+        "consultado": "2026-12-19",
+        "dato": "Definición (1 CAE = 1 kWh), propietario del ahorro, sujetos obligados y delegados, convenio CAE y cesión, verificador acreditado por ENAC, RD 36/2023 y órdenes TED/815/2023 y TED/845/2023, validez"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Mecanismo regulado por el Real Decreto 36/2023 que permite monetizar los ahorros de energía final de actuaciones de eficiencia. Quien invierte y promueve la actuación (empresa industrial, propietario de edificio u otro) es el propietario del ahorro y puede transmitirlo mediante convenio CAE a sujetos obligados (comercializadoras de electricidad y gas, operadores de combustibles) o a sujetos delegados, a cambio de un precio en €/kWh. Un verificador acreditado por ENAC comprueba el ahorro y la documentación. Existe un catálogo de medidas estandarizadas y se admiten actuaciones singulares. Es un ingreso complementario a subvenciones para inversiones de eficiencia en fábricas y edificios.",
+    "requisitos": [
+      "Actuación de eficiencia energética con ahorro de energía final acreditable",
+      "Verificación por un verificador acreditado por ENAC",
+      "Convenio CAE con un sujeto obligado o delegado (o cesión a un intermediario)",
+      "Documentación de la ficha estandarizada o del método de actuación singular"
+    ],
+    "cautelas": "El precio del kWh no está regulado y fluctúa. Compatibilidad con subvenciones y metodologías por actuación según la normativa y el catálogo vigentes.",
+    "encajeCueva": "La medición trazable de consumos antes y después de una actuación en planta o edificio con CUEVA puede servir de evidencia para el expediente de ahorro y su verificación."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-puertos-40-ideas-comerciales",
+    "nombre": "Fondo Puertos 4.0 – Convocatoria de ideas y proyectos comerciales",
+    "organismo": "Puertos del Estado – Ministerio de Transportes y Movilidad Sostenible",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Startup",
+      "Pyme",
+      "Gran empresa",
+      "Consorcio",
+      "Universidad",
+      "Centro tecnológico"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "Personas físicas o jurídicas, públicas o privadas, españolas o extranjeras, y agrupaciones; las personas físicas no pueden ser beneficiarias en proyectos comerciales",
+    "trl": [
+      3,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No verificada en el extracto (Orden TMA/702/2020)."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No verificado por proyecto."
+    },
+    "presupuesto": "6.750.000 € (750.000 € para ideas, de los que 105.000 € a intraemprendimiento; 6.000.000 € para proyectos comerciales)",
+    "sectores": [
+      "puertos-logistica",
+      "tic-software",
+      "energia"
+    ],
+    "temas": [
+      "innovacion",
+      "logistica",
+      "iot-rfid",
+      "gemelo-digital",
+      "ia-datos",
+      "emprendimiento"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2025-12-31",
+      "cierre": "2026-03-31",
+      "texto": "Convocatoria 2025 (BOE 30/12/2025): ideas, dos meses (cierre calculado 02/03/2026); proyectos comerciales, tres meses (cierre calculado 31/03/2026). Convocatorias aproximadamente anuales."
+    },
+    "url": "https://www.ports40.es",
+    "fuentes": [
+      {
+        "url": "https://boe.es/boe/dias/2025/12/30/pdfs/BOE-B-2025-48112.pdf",
+        "titulo": "BOE-B-2025-48112: convocatoria Puertos 4.0 2025, ideas y proyectos comerciales (BDNS 878152)",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios, objeto, bases TMA/702/2020, 6,75 M€ y reparto, plazos de 2 y 3 meses"
+      },
+      {
+        "url": "https://www.puertos.es/en/comunication/puertos-del-estado-launches-new-call-ideas-and-commercial-projects-under-ports-40-fund-budget-eu67-million",
+        "titulo": "Puertos del Estado: nueva convocatoria de ideas y proyectos comerciales de 6,7 M€",
+        "consultado": "2026-12-19",
+        "dato": "Fecha 30/12/2025 y anuncio de una convocatoria precomercial de 11,25 M€ en 2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Fondo de Puertos del Estado, financiado con el Fondo de Compensación Interportuario, para activar la innovación disruptiva en el ecosistema logístico-portuario: nuevas tecnologías o usos de tecnologías aún no aplicadas al sector, e investigación aplicada con valor para la comunidad portuaria. La modalidad de ideas apoya conceptos tempranos, incluido el intraemprendimiento del personal portuario, y la de proyectos comerciales apoya productos o servicios que salen al mercado o se mejoran con aplicación directa en puertos de interés general o en la cadena logística. Pueden concurrir empresas españolas o extranjeras y agrupaciones. Es la puerta de entrada de CUEVA al sector portuario.",
+    "requisitos": [
+      "Persona física o jurídica con plena capacidad de obrar (en proyectos comerciales, persona jurídica o agrupación)",
+      "Idea o proyecto con aplicación directa al ecosistema logístico-portuario",
+      "Solicitud por la sede de Puertos del Estado o ports40.es"
+    ],
+    "cautelas": "Las fechas de cierre están calculadas. Intensidades y límites por proyecto no verificados. Convocatoria 2026 de ideas y comerciales no confirmada.",
+    "encajeCueva": "Proyecto comercial de identidad persistente y eventos para contenedores, equipos o activos portuarios (RFID/NFC, prueba de entrega, gemelo de terminal) con una autoridad portuaria como piloto."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-puertos-40-precomercial",
+    "nombre": "Fondo Puertos 4.0 – Convocatoria de proyectos precomerciales (anunciada para 2026)",
+    "organismo": "Puertos del Estado – Ministerio de Transportes y Movilidad Sostenible",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Startup",
+      "Pyme",
+      "Gran empresa",
+      "Consorcio"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": null,
+    "trl": [
+      3,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No publicada."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No publicado."
+    },
+    "presupuesto": "11.250.000 € anunciados",
+    "sectores": [
+      "puertos-logistica",
+      "tic-software"
+    ],
+    "temas": [
+      "innovacion",
+      "i+d",
+      "logistica",
+      "iot-rfid",
+      "gemelo-digital"
+    ],
+    "estado": "Prevista",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Anunciada por Puertos del Estado el 30/12/2025 para 2026; no se ha confirmado su publicación ni su plazo."
+    },
+    "url": "https://www.ports40.es",
+    "fuentes": [
+      {
+        "url": "https://www.puertos.es/en/comunication/puertos-del-estado-launches-new-call-ideas-and-commercial-projects-under-ports-40-fund-budget-eu67-million",
+        "titulo": "Puertos del Estado: nueva convocatoria de ideas y proyectos comerciales (30/12/2025)",
+        "consultado": "2026-12-19",
+        "dato": "Anuncio de una convocatoria de proyectos precomerciales en 2026 con 11.250.000 €"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Modalidad del Fondo Puertos 4.0 para proyectos que han superado la fase de prueba de concepto y necesitan desarrollo y validación precomercial antes de llegar al mercado portuario. Puertos del Estado anunció a finales de 2025 una convocatoria de esta modalidad para 2026 con 11,25 millones, la mayor dotación del fondo por modalidad. En ediciones anteriores las solicitudes se presentaban por la sede de Puertos del Estado durante un plazo de varios meses y con el apoyo de autoridades portuarias como entorno de pruebas. Conviene vigilar la publicación en el BOE y en ports40.es, porque es la modalidad que mejor encaja con un desarrollo tecnológico propio de CUEVA para puertos.",
+    "requisitos": [
+      "Proyecto con prueba de concepto superada",
+      "Aplicación al ecosistema logístico-portuario",
+      "Requisitos de la Orden TMA/702/2020 y de la convocatoria"
+    ],
+    "cautelas": "Solo consta el anuncio y la dotación: no se ha verificado publicación, plazo, intensidad ni requisitos de la convocatoria 2026.",
+    "encajeCueva": "Desarrollo precomercial de la capa de eventos físicos de CUEVA para operaciones portuarias (activos, carga de proyecto, módulos en tránsito) validado con una autoridad portuaria."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-aei-colaboracion-publico-privada",
+    "nombre": "Proyectos en Colaboración Público-Privada (AEI)",
+    "organismo": "Agencia Estatal de Investigación – Ministerio de Ciencia, Innovación y Universidades",
+    "instrumento": "Mixto",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Universidad",
+      "Centro tecnológico",
+      "Consorcio"
+    ],
+    "consorcio": "Obligatorio",
+    "consorcioDetalle": "Colaboración entre empresas y agentes públicos de I+D; composición mínima según convocatoria (no verificada)",
+    "trl": [
+      4,
+      7
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No especificada en la página consultada."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No verificado (una ficha universitaria cita un mínimo de 350.000 € en costes directos)."
+    },
+    "presupuesto": "300.000.000 € (convocatoria 2025)",
+    "sectores": [
+      "transversal",
+      "construccion-industrializada",
+      "industria-manufactura",
+      "tic-software"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion",
+      "gemelo-digital",
+      "ia-datos"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-01-09",
+      "cierre": "2026-01-30",
+      "texto": "La convocatoria 2025 se presentó del 09/01 al 30/01/2026 (14:00). No consta todavía la siguiente."
+    },
+    "url": "https://www.ciencia.gob.es/Convocatorias/2025/CPP2025.html",
+    "fuentes": [
+      {
+        "url": "https://www.ciencia.gob.es/Convocatorias/2025/CPP2025.html",
+        "titulo": "AEI – Proyectos en Colaboración Público-Privada 2025",
+        "consultado": "2026-12-19",
+        "dato": "Presupuesto 300 M€, plazo 09/01-30/01/2026, concurrencia competitiva, estado cerrada"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Convocatoria de la Agencia Estatal de Investigación que financia proyectos de desarrollo experimental realizados en colaboración entre empresas y organismos públicos o privados de investigación, con el fin de llevar al mercado resultados de investigación con impacto socioeconómico. Es de concurrencia competitiva y de gran tamaño (300 millones en la edición 2025). Los proyectos suelen durar varios años y combinan socios empresariales con universidades y centros tecnológicos, cada uno con presupuesto propio. Es la convocatoria nacional adecuada para un consorcio de CUEVA, fabricantes y un grupo universitario de construcción, robótica o ingeniería de datos que quiera desarrollar soluciones de industrialización digital.",
+    "requisitos": [
+      "Consorcio público-privado con empresas y organismos de investigación",
+      "Proyecto de desarrollo experimental",
+      "Cada participante con presupuesto asignado"
+    ],
+    "cautelas": "La página no detalla forma de ayuda, intensidades ni composición mínima: se clasifica como Mixto porque en ediciones previas combinaba subvención y préstamo, extremo no verificado. Próxima convocatoria no confirmada.",
+    "encajeCueva": "Consorcio de CUEVA, prefabricadores y una universidad o centro tecnológico (construcción, robótica, IA) para desarrollar el gemelo digital y la prueba de instalación a escala."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-aei-torres-quevedo",
+    "nombre": "Ayudas Torres Quevedo (PTQ) – contratación de doctores en empresas",
+    "organismo": "Agencia Estatal de Investigación – Ministerio de Ciencia, Innovación y Universidades",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup",
+      "Centro tecnológico",
+      "Asociación/clúster"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Cofinanciación de los costes de contratación según tamaño y actividad; porcentajes no verificados."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No especificado en la página consultada."
+    },
+    "presupuesto": "20.100.000 € (convocatoria 2026)",
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "formacion-talento",
+      "i+d"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-10-08",
+      "cierre": "2026-10-29",
+      "texto": "Convocatoria 2026: del 08/10 al 29/10/2026 (14:00). Convocatoria anual."
+    },
+    "url": "https://www.ciencia.gob.es/Convocatorias/2026/PTQ2026.html",
+    "fuentes": [
+      {
+        "url": "https://www.ciencia.gob.es/Convocatorias/2026/PTQ2026.html",
+        "titulo": "AEI – Torres Quevedo 2026",
+        "consultado": "2026-12-19",
+        "dato": "Presupuesto 20,1 M€, plazo 08/10-29/10/2026, beneficiarios (empresas, centros tecnológicos, CAIT, asociaciones empresariales, parques), duración 3 años, estado cerrada"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayudas anuales de la Agencia Estatal de Investigación para que empresas, centros tecnológicos y de apoyo a la innovación, asociaciones empresariales y parques científicos y tecnológicos contraten personal doctor que desarrolle proyectos de I+D durante tres años. Refuerzan la capacidad investigadora interna y facilitan el paso del talento académico a la empresa. La solicitud la presenta la entidad empleadora en una convocatoria competitiva, normalmente en otoño. Es compatible estratégicamente con los proyectos CDTI y con las deducciones fiscales, aunque hay que controlar la doble financiación de los mismos costes. Útil para que CUEVA incorpore doctores en robótica, visión artificial, sistemas embebidos o ciencia de datos.",
+    "requisitos": [
+      "Entidad empleadora elegible (empresa, centro tecnológico, asociación empresarial, parque)",
+      "Contratar a una persona doctora para un proyecto de I+D",
+      "Duración de tres años"
+    ],
+    "cautelas": "Cuantía por contrato, tipo de contrato exigido e intensidades no verificados en la página consultada. Convocatoria 2027 sin fechas.",
+    "encajeCueva": "Contratar doctores para el motor de reglas e IA o para la robótica y la captura de eventos de CUEVA, cofinanciados tres años."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-aei-doctorados-industriales",
+    "nombre": "Doctorados Industriales (DIN) – formación de doctores en empresas",
+    "organismo": "Agencia Estatal de Investigación – Ministerio de Ciencia, Innovación y Universidades",
+    "instrumento": "Subvención",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup",
+      "Centro tecnológico",
+      "Administración pública"
+    ],
+    "consorcio": "Opcional",
+    "consorcioDetalle": "El proyecto puede ejecutarse íntegramente en la entidad o en colaboración con otra entidad pública o privada",
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No especificada en la página consultada."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Cubre costes directos del proyecto y tasas de doctorado; cuantía no verificada."
+    },
+    "presupuesto": "8.000.000 € (convocatoria 2026)",
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "formacion-talento",
+      "i+d"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-09-30",
+      "cierre": "2026-10-26",
+      "texto": "Convocatoria 2026: del 30/09 al 26/10/2026 (14:00). Convocatoria anual."
+    },
+    "url": "https://www.ciencia.gob.es/Convocatorias/2026/DIN2026.html",
+    "fuentes": [
+      {
+        "url": "https://www.ciencia.gob.es/Convocatorias/2026/DIN2026.html",
+        "titulo": "AEI – Doctorados Industriales 2026",
+        "consultado": "2026-12-19",
+        "dato": "Presupuesto 8 M€, plazo 30/09-26/10/2026, beneficiarios, duración 4 años, cobertura de costes directos y matrícula, estado cerrada"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayudas de la Agencia Estatal de Investigación para que empresas y otras entidades del entorno socioeconómico, incluidas entidades privadas sin ánimo de lucro y administraciones públicas, contraten a doctorandos que realicen su tesis en un proyecto de I+D+i orientado a la transferencia de conocimiento. El proyecto puede ejecutarse dentro de la entidad o en colaboración con otra, normalmente una universidad que acoge la tesis. La ayuda dura cuatro años y cubre costes directos de ejecución y tasas de doctorado. Permite construir líneas de investigación a largo plazo, por ejemplo en industrialización digital de la construcción, con una universidad socia.",
+    "requisitos": [
+      "Entidad con capacidad de ejecutar un proyecto de I+D+i de transferencia",
+      "Doctorando matriculado o que se matricule en un programa de doctorado",
+      "Proyecto de cuatro años"
+    ],
+    "cautelas": "Cuantía máxima e intensidad no verificadas en fuente oficial (fuentes secundarias citan 34.400 €/año de coste financiable). Convocatoria 2027 sin fechas.",
+    "encajeCueva": "Tesis industrial sobre identidad persistente de activos y DPP en construcción industrializada, codirigida con una universidad y con datos reales de fábricas socias."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-mciu-fid-cpi",
+    "nombre": "Línea FID – Fomento de la Innovación desde la Demanda para la Compra Pública de Innovación (FEDER)",
+    "organismo": "Ministerio de Ciencia, Innovación y Universidades – Subdirección General de Fomento de la Innovación",
+    "instrumento": "Compra pública innovadora",
+    "beneficiarios": [
+      "Administración pública"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      5,
+      9
+    ],
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Cofinanciación FEDER; al menos el 80 % del presupuesto elegible debe destinarse a licitaciones de compra pública de innovación."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "No verificado por actuación."
+    },
+    "presupuesto": "135.389.044 € (convocatoria 2025)",
+    "sectores": [
+      "ciudad-administracion",
+      "salud",
+      "infraestructuras",
+      "puertos-logistica",
+      "transversal"
+    ],
+    "temas": [
+      "compra-publica-innovadora",
+      "innovacion",
+      "smart-city"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2025-09-15",
+      "cierre": "2025-09-30",
+      "texto": "Convocatoria 2025: solicitudes del 15/09 al 30/09/2025; resolución publicada en noviembre de 2026. No consta la siguiente convocatoria."
+    },
+    "url": "https://www.ciencia.gob.es/Convocatorias/FEDER2021-2027/FID2025.html",
+    "fuentes": [
+      {
+        "url": "https://www.ciencia.gob.es/Convocatorias/FEDER2021-2027/FID2025.html",
+        "titulo": "MICIU – Línea FID 2025",
+        "consultado": "2026-12-19",
+        "dato": "Presupuesto 135.389.044 €, beneficiarios (poderes adjudicadores públicos), plazo 15-30/09/2025, 80 % a licitaciones CPI, resolución"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Ayudas cofinanciadas con FEDER para que organismos públicos que son poderes adjudicadores y prestan un servicio público propio lancen licitaciones de compra pública de innovación: compra precomercial de I+D o compra pública de tecnología innovadora. El dinero lo recibe el comprador público, que después licita, de modo que las empresas participan como licitadoras y no como solicitantes. Al menos el 80 % del presupuesto elegible de cada actuación debe ir a esas licitaciones. Para CUEVA es una palanca de mercado: un ayuntamiento, una autoridad portuaria o una entidad de vivienda pública puede obtener fondos para licitar un sistema de trazabilidad o un gemelo digital que aún no existe en el mercado.",
+    "requisitos": [
+      "Entidad del sector público con condición de poder adjudicador",
+      "Servicio público de su titularidad que motive la necesidad",
+      "Destinar al menos el 80 % del presupuesto elegible a licitaciones CPI"
+    ],
+    "cautelas": "Las empresas no pueden solicitar la ayuda. Tasas de cofinanciación por región no verificadas. Existen también CPI del CDTI y de otros organismos no recogidas aquí.",
+    "encajeCueva": "Promover con municipios, autoridades portuarias o empresas públicas de vivienda una CPI para un sistema de trazabilidad de activos o de vivienda industrializada pública, a la que CUEVA concurriría como licitador."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-aeat-deduccion-idi-art35",
+    "nombre": "Deducción por actividades de I+D e innovación tecnológica (art. 35 LIS) y monetización (art. 39 LIS)",
+    "organismo": "Agencia Estatal de Administración Tributaria – Ministerio de Hacienda",
+    "instrumento": "Incentivo fiscal",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": [
+      2,
+      8
+    ],
+    "intensidad": {
+      "min": 12,
+      "max": 42,
+      "texto": "I+D: 25 % del gasto (42 % sobre el exceso respecto de la media de los dos años anteriores), +17 % adicional por personal investigador cualificado en exclusiva y 8 % de inversiones en inmovilizado afecto. Innovación tecnológica: 12 %, que sube al 15 % en los supuestos del RDL 40/2026. Monetización con descuento del 20 %."
+    },
+    "importe": {
+      "min": null,
+      "max": 5000000,
+      "texto": "Sin límite de deducción en sí; la monetización (aplicación sin límite de cuota o abono) se limita a 3 M€ anuales por grupo, ampliables en 2 M€ para I+D si el gasto supera el 10 % del importe neto de la cifra de negocios."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Se aplica en la declaración del Impuesto sobre Sociedades. Las novedades del RDL 40/2026 (BOE 21/11/2026) rigen con carácter general para periodos iniciados a partir de su entrada en vigor."
+    },
+    "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c16-deducciones-generales-cuota/deducciones-incentivos-estimulos-estimacion-directa/regimen-general-regimenes-especiales-deducciones/regimen-general-deducciones/articulo-35-lis/deduccion-actividades-investigacion-desarrollo.html",
+    "fuentes": [
+      {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c16-deducciones-generales-cuota/deducciones-incentivos-estimulos-estimacion-directa/regimen-general-regimenes-especiales-deducciones/regimen-general-deducciones/articulo-35-lis/deduccion-actividades-investigacion-desarrollo.html",
+        "titulo": "AEAT – Deducción por actividades de I+D (art. 35.1 LIS)",
+        "consultado": "2026-12-19",
+        "dato": "Porcentajes de I+D: 25 %, 42 %, 17 % y 8 %"
+      },
+      {
+        "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24437.pdf",
+        "titulo": "Real Decreto-ley 40/2026, de 20 de noviembre (BOE-A-2026-24437)",
+        "consultado": "2026-12-19",
+        "dato": "Monetización con descuento del 20 % hasta 3 M€ (+2 M€), condiciones (un año, plantilla, 80 % reinvertido en 24 meses, informe motivado o acuerdo previo), IT al 15 % en supuestos tasados, reformulación del art. 35.2 a) y b), regla de AIE"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Principal incentivo fiscal a la I+D+i en España: las sociedades deducen de la cuota del Impuesto sobre Sociedades un porcentaje del gasto en investigación y desarrollo (novedad objetiva) o en innovación tecnológica (novedad para la empresa), sin concurrencia competitiva ni presupuesto cerrado. El Real Decreto-ley 40/2026 reformuló el concepto de innovación tecnológica y su base, elevó al 15 % la deducción de innovación tecnológica en supuestos de inicio o crecimiento del gasto y permitió aplicar o cobrar las deducciones sin límite de cuota con un descuento del 20 %, siempre que se mantenga la plantilla, se reinvierta el 80 % en 24 meses y se cuente con informe motivado o acuerdo previo. Lo excedente puede aplicarse en 18 años.",
+    "requisitos": [
+      "Actividades que encajen en las definiciones del art. 35 LIS",
+      "Base de deducción minorada por las subvenciones imputadas a ingresos",
+      "Para la monetización: un año desde el periodo de generación, mantener la plantilla media, reinvertir el 80 % en I+D+i en 24 meses e informe motivado o acuerdo previo de valoración",
+      "Documentación técnica y contable por proyecto"
+    ],
+    "cautelas": "Confirmar en el texto consolidado de la LIS la redacción definitiva y el régimen transitorio del RDL 40/2026. Compatibilidad con la bonificación de personal investigador condicionada (ver ficha específica).",
+    "encajeCueva": "CUEVA y sus socios pueden deducir el gasto en desarrollo de la plataforma, los dispositivos y los pilotos; con la monetización, una empresa en pérdidas puede cobrar la deducción con un 20 % de descuento."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-mciu-informe-motivado",
+    "nombre": "Informe Motivado Vinculante (IMV) para deducciones de I+D+i y bonificaciones de personal investigador",
+    "organismo": "Ministerio de Ciencia, Innovación y Universidades – Secretaría General de Innovación (y CDTI para proyectos con ayuda CDTI)",
+    "instrumento": "Incentivo fiscal",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "No es una ayuda: aporta seguridad jurídica vinculante ante Hacienda sobre la calificación de las actividades."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Solicitud gratuita; coste del informe técnico de la entidad certificadora acreditada (no regulado)."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Tipo a (ex post, por anualidad): 6 meses y 25 días tras acabar el ejercicio. Tipos b y c (ex ante): sin plazo, salvo proyecto ya iniciado. Tipo d (personal investigador): ligado a la aportación a la TGSS en los 6 meses siguientes al ejercicio."
+    },
+    "url": "https://www.ciencia.gob.es/dam/jcr:eeb0edec-19d7-446e-8e83-2e39a26767eb/FAQs_IMV.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.ciencia.gob.es/dam/jcr:eeb0edec-19d7-446e-8e83-2e39a26767eb/FAQs_IMV.pdf",
+        "titulo": "MICIU – Informes motivados: preguntas frecuentes (versión 2, septiembre de 2026)",
+        "consultado": "2026-12-19",
+        "dato": "Carácter vinculante, cuatro tipos (a, b, c, d), plazos, solicitud por sede con registro SISEN y RUS, coste, obligatoriedad con 10 o más investigadores bonificados, alternativa al requisito d) del art. 39.2 LIS"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Informe emitido por la Secretaría General de Innovación, o por el CDTI para proyectos con su ayuda, que califica las actividades de un proyecto como I+D o innovación tecnológica y vincula a la Administración tributaria. Hay cuatro tipos: a) ex post por anualidad, con actividades y gasto; b) ex ante para consultas a la Dirección General de Tributos; c) ex ante con presupuesto, para acuerdos previos de valoración; y d) ex post sobre el personal investigador bonificable. No es obligatorio salvo para bonificar a diez o más investigadores, pero tras el RDL 40/2026 es una de las vías para monetizar deducciones. Exige un informe técnico previo de una entidad certificadora acreditada.",
+    "requisitos": [
+      "Registro de la empresa en SISEN y del representante en RUS",
+      "Informe técnico de entidad certificadora acreditada",
+      "Memoria técnica y económica según el tipo de IMV",
+      "Solicitud en la sede del ministerio dentro de plazo"
+    ],
+    "cautelas": "La concesión de una ayuda de I+D no equivale a un IMV. Un IMV ex ante solo ampara si la ejecución coincide con lo planificado.",
+    "encajeCueva": "Blindar ante Hacienda las deducciones de los desarrollos de CUEVA y de los pilotos con socios, y habilitar su monetización con el nuevo régimen del art. 39 LIS."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-aeat-patent-box",
+    "nombre": "Reducción de rentas procedentes de determinados activos intangibles – patent box (art. 23 LIS)",
+    "organismo": "Agencia Estatal de Administración Tributaria – Ministerio de Hacienda",
+    "instrumento": "Incentivo fiscal",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": 60,
+      "texto": "Reducción en la base imponible del 60 % de las rentas de cesión o transmisión de intangibles cualificados, multiplicado por un coeficiente que premia el desarrollo propio frente a la subcontratación vinculada o la adquisición."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Proporcional a las rentas obtenidas."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "tic-software"
+    ],
+    "temas": [
+      "i+d",
+      "innovacion"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Se aplica en la declaración del Impuesto sobre Sociedades; régimen vigente desde el 01/07/2016 con transitorios."
+    },
+    "url": "https://www.oepm.es/en/sobre-OEPM/noticias-y-eventos/noticias/noticiap/Patent-Box-nueva-regulacion-en-Ley-del-Impuesto-sobre-Sociedades/",
+    "fuentes": [
+      {
+        "url": "https://www.oepm.es/en/sobre-OEPM/noticias-y-eventos/noticias/noticiap/Patent-Box-nueva-regulacion-en-Ley-del-Impuesto-sobre-Sociedades/",
+        "titulo": "OEPM – Patent box: nueva regulación en la LIS (agosto de 2016)",
+        "consultado": "2026-12-19",
+        "dato": "Reducción del 60 % por coeficiente, activos elegibles en 2016, régimen desde el 01/07/2016 y transitorios"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Incentivo que reduce la base imponible del Impuesto sobre Sociedades por las rentas obtenidas al licenciar o transmitir determinados intangibles fruto de actividades innovadoras, como patentes, modelos de utilidad, diseños y otros activos cualificados. La reducción parte del 60 % de la renta y se multiplica por un coeficiente basado en los gastos de creación, adquisición y subcontratación del activo, de forma que beneficia más a quien desarrolla internamente. Es relevante para un modelo de negocio basado en licenciar tecnología propia a fabricantes y promotores: si la plataforma o sus dispositivos generan intangibles protegidos y se licencian, parte de esas rentas tributaría a un tipo efectivo menor.",
+    "requisitos": [
+      "Intangible cualificado creado por la entidad",
+      "Rentas de cesión de uso o transmisión a terceros no residentes en paraísos fiscales",
+      "Registros contables que permitan identificar ingresos y gastos por activo"
+    ],
+    "cautelas": "La fuente oficial consultada es de 2016. Fuentes secundarias indican que hoy son elegibles los modelos de utilidad y el software avanzado registrado derivado de I+D: confirmar la lista de activos y el coeficiente en el texto consolidado del art. 23 LIS antes de usarlo.",
+    "encajeCueva": "Licenciar el sistema operativo CUEVA, los dispositivos o los moldes MOOLDE protegidos a fabricantes y promotores y aplicar la reducción a esas rentas."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-tgss-bonificacion-personal-investigador",
+    "nombre": "Bonificación en las cotizaciones a la Seguridad Social del personal investigador (RD 475/2014, modificado por el RDL 40/2026)",
+    "organismo": "Tesorería General de la Seguridad Social – Ministerio de Inclusión, Seguridad Social y Migraciones (con IMV del MICIU)",
+    "instrumento": "Bonificación",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup",
+      "Centro tecnológico"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": 40,
+      "max": 50,
+      "texto": "40 % de la aportación empresarial por contingencias comunes hasta cinco años; +5 % por investigadores menores de 30 años y +5 % por mujeres investigadoras, acumulables. Contrato predoctoral: 200 € al mes."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Proporcional a la cotización empresarial del personal bonificado."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "formacion-talento",
+      "i+d"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Se aplica en las liquidaciones mensuales; IMV de tipo d obligatorio con 10 o más trabajadores bonificados."
+    },
+    "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24437.pdf",
+    "fuentes": [
+      {
+        "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24437.pdf",
+        "titulo": "Real Decreto-ley 40/2026, de 20 de noviembre (BOE-A-2026-24437)",
+        "consultado": "2026-12-19",
+        "dato": "Modificación del RD 475/2014: 40 % durante un máximo de 5 años para contratación indefinida dedicada en exclusiva, +5 % menores de 30, +5 % mujeres, 15 % de formación o docencia computable, 200 €/mes predoctorales"
+      },
+      {
+        "url": "https://www.ciencia.gob.es/dam/jcr:eeb0edec-19d7-446e-8e83-2e39a26767eb/FAQs_IMV.pdf",
+        "titulo": "MICIU – Informes motivados: preguntas frecuentes (septiembre de 2026)",
+        "consultado": "2026-12-19",
+        "dato": "Compatibilidad plena con la deducción solo con sello Pyme Innovadora; en otro caso, parcial; IMV obligatorio con 10 o más bonificados"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Incentivo no tributario que reduce las cuotas empresariales a la Seguridad Social por personal investigador dedicado en exclusiva a actividades de I+D e innovación tecnológica. Con la reforma del Real Decreto-ley 40/2026, la contratación indefinida de este personal da derecho a una bonificación del 40 % de la aportación por contingencias comunes durante hasta cinco años, con cinco puntos adicionales por personas investigadoras menores de 30 años y otros cinco por mujeres investigadoras. Hasta un 15 % del tiempo en formación, docencia o divulgación computa como dedicación exclusiva, y los contratos predoctorales bonifican 200 € al mes. Es plenamente compatible con la deducción fiscal solo si la empresa tiene el sello Pyme Innovadora.",
+    "requisitos": [
+      "Personal dedicado en exclusiva a I+D o innovación tecnológica",
+      "Contratación indefinida para la bonificación del 40 % reformada",
+      "IMV de tipo d si hay 10 o más trabajadores bonificados",
+      "Sello Pyme Innovadora para compatibilidad plena con la deducción"
+    ],
+    "cautelas": "Comprobar la entrada en vigor y el régimen transitorio de la modificación del RD 475/2014 y su convalidación parlamentaria. Sin el sello Pyme Innovadora, el personal bonificado no puede computar en la base de la deducción.",
+    "encajeCueva": "Reduce el coste del equipo de ingeniería de CUEVA (software, electrónica, robótica); conviene obtener el sello Pyme Innovadora para combinarla con la deducción."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cersa-sgr-avales",
+    "nombre": "Avales de Sociedades de Garantía Recíproca con reafianzamiento de CERSA",
+    "organismo": "CERSA (Compañía Española de Reafianzamiento) y SGR – Ministerio de Industria y Turismo",
+    "instrumento": "Garantía",
+    "beneficiarios": [
+      "Pyme",
+      "Autónomo",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Porcentajes de reafianzamiento por tipo de operación no verificados."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Según la SGR y la operación."
+    },
+    "presupuesto": "Las SGR aportaron 3.084 M€ a pymes y autónomos en 2025 (+14 %)",
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "capital-crecimiento",
+      "emprendimiento",
+      "innovacion",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Disponible de forma continua a través de las SGR."
+    },
+    "url": "https://www.cersa-sme.es/",
+    "fuentes": [
+      {
+        "url": "https://www.cersa-sme.es/",
+        "titulo": "CERSA – Portada",
+        "consultado": "2026-12-19",
+        "dato": "Misión (facilitar a pymes y autónomos la financiación), avales de SGR para pymes y autónomos, cifra 2025 de 3.084 M€ (+14 %), existencia de programas UE-FEI"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Sistema público de garantías para pymes y autónomos: las Sociedades de Garantía Recíproca avalan préstamos, leasing o anticipos ante bancos y administraciones, y CERSA, sociedad estatal, reafianza parte del riesgo asumido por las SGR, en ocasiones con contragarantías del Fondo Europeo de Inversiones para innovación, emprendimiento o sostenibilidad. El aval facilita obtener financiación bancaria a empresas sin garantías suficientes y puede servir también como aval técnico o de anticipo de subvenciones. La pyme se dirige a la SGR de su comunidad o sector, se hace socia partícipe y paga comisiones de estudio y aval. Útil para fabricantes socios que necesiten avalar préstamos de inversión o anticipos de ayudas PERTE o CDTI.",
+    "requisitos": [
+      "Pyme o autónomo según la definición europea",
+      "Hacerse socio partícipe de la SGR",
+      "Análisis de riesgo de la SGR"
+    ],
+    "cautelas": "Coberturas de reafianzamiento, programas FEI vigentes y costes de aval no verificados en fuente oficial.",
+    "encajeCueva": "Avalar anticipos de ayudas (CDTI, PERTE) o préstamos de inversión de CUEVA o de fabricantes socios a través de la SGR regional."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-ico-empresas-emprendedores",
+    "nombre": "Línea ICO Empresas y Emprendedores",
+    "organismo": "Instituto de Crédito Oficial (ICO), a través de entidades de crédito",
+    "instrumento": "Préstamo",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Autónomo",
+      "Startup",
+      "Administración pública"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": 100,
+      "texto": "Hasta el 100 % de las necesidades de inversión o liquidez; TAE máxima del tipo fijo o variable más un margen de hasta 2,30 % (1 año), 4,00 % (2-4 años) o 4,30 % (5 años o más)."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Importe máximo fijado por la entidad financiera según sus criterios."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal",
+      "edificacion-rehabilitacion"
+    ],
+    "temas": [
+      "capital-crecimiento",
+      "digitalizacion-pyme",
+      "emprendimiento"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Comercialización continua a través de bancos colaboradores; la vigencia concreta de 2026-2027 no se ha confirmado."
+    },
+    "url": "https://www.ico.es/documents/20124/39709/Ficha%2Blarga%2B%2BICO%2BEmpresas%2By%2Bemprendedores.pdf/3121c305-e262-cfb5-95ee-962a7bf0eb8f",
+    "fuentes": [
+      {
+        "url": "https://www.ico.es/documents/20124/39709/Ficha%2Blarga%2B%2BICO%2BEmpresas%2By%2Bemprendedores.pdf/3121c305-e262-cfb5-95ee-962a7bf0eb8f",
+        "titulo": "ICO – Ficha larga ICO Empresas y Emprendedores",
+        "consultado": "2026-12-19",
+        "dato": "Beneficiarios, conceptos financiables, hasta el 100 %, modalidades (préstamo, leasing, renting, línea de crédito), plazos de 1 a 20 años con carencia, TAE máxima, comisiones"
+      }
+    ],
+    "verificado": false,
+    "descripcion": "Línea de mediación del ICO que se tramita en cualquier banco colaborador y financia necesidades de liquidez e inversión de autónomos, empresas y entidades públicas y privadas que operan en España, así como la rehabilitación de viviendas y edificios por particulares y comunidades de propietarios. Admite préstamo, leasing, renting o línea de crédito, a tipo fijo o variable, con plazos de 1 a 20 años y hasta tres de carencia. El banco decide la concesión, asume el riesgo y fija el importe dentro de la TAE máxima del ICO. Es una financiación genérica, útil para circulante o equipamiento cuando no hay líneas específicas disponibles.",
+    "requisitos": [
+      "Actividad empresarial en España (o rehabilitación residencial para particulares y comunidades)",
+      "Aprobación del riesgo por la entidad de crédito",
+      "Respetar la TAE máxima vigente publicada por el ICO"
+    ],
+    "cautelas": "La ficha consultada no tiene fecha y la vigencia actual de la línea no se confirmó. Las condiciones se actualizan quincenalmente en ico.es.",
+    "encajeCueva": "Circulante para el despliegue de dispositivos y proyectos de CUEVA, o financiación de equipamiento de fabricantes socios cuando no hay líneas específicas."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-ico-axis-next-tech",
+    "nombre": "Fond-ICO Next Tech (AXIS)",
+    "organismo": "ICO / AXIS con la Secretaría de Estado de Digitalización e Inteligencia Artificial",
+    "instrumento": "Capital",
+    "beneficiarios": [
+      "Startup",
+      "Pyme",
+      "Gran empresa"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": 49,
+      "texto": "Inversión pública minoritaria junto a inversores privados mayoritarios; la página indica inversiones de hasta el 49 %."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Tickets no publicados en la página consultada."
+    },
+    "presupuesto": "4.000 M€, con objetivo de movilizar hasta 8.000 M€",
+    "sectores": [
+      "tic-software",
+      "transversal"
+    ],
+    "temas": [
+      "capital-crecimiento",
+      "ia-datos",
+      "emprendimiento"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Fondo en inversión; sin convocatoria. Contacto: info.next-tech@digital.gob.es."
+    },
+    "url": "https://www.ico.es/en/web/axis/fond-ico-next-tech",
+    "fuentes": [
+      {
+        "url": "https://www.ico.es/en/web/axis/fond-ico-next-tech",
+        "titulo": "ICO/AXIS – Fond-ICO Next Tech",
+        "consultado": "2026-12-19",
+        "dato": "Tamaño de 4.000 M€ (8.000 M€ movilizables), inversión en fondos, vehículos corporativos y coinversión directa, criterios (inversión significativa en España, scale-ups, digital e IA, inversores privados mayoritarios), hasta el 49 %"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Fondo de fondos y de coinversión del ICO, gestionado por AXIS junto con la Secretaría de Estado de Digitalización e Inteligencia Artificial dentro del Plan de Recuperación, para impulsar empresas digitales y de inteligencia artificial en fase de crecimiento (scale-ups) y proyectos tecnológicos de alto impacto. Invierte en fondos de capital riesgo, en vehículos corporativos y directamente en empresas junto a inversores privados, que deben ser mayoritarios. Exige una inversión significativa en España. No hay convocatoria: el acceso llega a través de los fondos participados o de una coinversión directa. Encaja con una ronda de crecimiento de una plataforma con IA y datos industriales que ya facture.",
+    "requisitos": [
+      "Empresa en fase de crecimiento en sectores digitales o de IA",
+      "Inversión significativa en España",
+      "Inversores privados mayoritarios en la operación"
+    ],
+    "cautelas": "Tickets y criterios adicionales en PDF no consultados; no está claro a qué se refiere el límite del 49 %.",
+    "encajeCueva": "Ronda de crecimiento de CUEVA liderada por un fondo privado participado por Next Tech o con coinversión directa."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cofides-fonpyme",
+    "nombre": "FONPYME – Fondo para Operaciones de Inversión en el Exterior de la Pyme",
+    "organismo": "COFIDES – Secretaría de Estado de Comercio",
+    "instrumento": "Mixto",
+    "beneficiarios": [
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Capital, cuasicapital, préstamos senior o junior en coinversión, bonos corporativos y project finance."
+    },
+    "importe": {
+      "min": 75000,
+      "max": 5000000,
+      "texto": "De 75.000 € a 5 M€ por operación."
+    },
+    "presupuesto": "90 M€ acumulados en el fondo (31/05/2026)",
+    "sectores": [
+      "transversal",
+      "construccion-industrializada",
+      "industria-manufactura"
+    ],
+    "temas": [
+      "internacionalizacion",
+      "capital-crecimiento"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Análisis continuo de operaciones por COFIDES."
+    },
+    "url": "https://www.cofides.es/en/financing/financial-instruments/fund-sme-foreign-investment-operations-fonpyme",
+    "fuentes": [
+      {
+        "url": "https://www.cofides.es/en/financing/financial-instruments/fund-sme-foreign-investment-operations-fonpyme",
+        "titulo": "COFIDES – FONPYME",
+        "consultado": "2026-12-19",
+        "dato": "Mínimo de 75.000 €, límite de 5 M€, instrumentos, proyectos de pymes en el exterior con interés español, dotación de 90 M€ a 31/05/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Fondo de la Secretaría de Estado de Comercio gestionado por COFIDES que financia proyectos viables de pymes españolas en el exterior: implantación de filiales, plantas productivas o comerciales y adquisiciones fuera de España. Ofrece instrumentos flexibles, desde capital y cuasicapital hasta préstamos senior o subordinados en coinversión, bonos y project finance, en operaciones de 75.000 € a 5 millones. Exige algún interés español en el proyecto, normalmente una pyme matriz española. Útil para implantar en otro país una planta de componentes industrializados o una filial que despliegue el sistema CUEVA con socios locales.",
+    "requisitos": [
+      "Pyme española o proyecto con interés español",
+      "Proyecto viable en el exterior",
+      "Operación de 75.000 € a 5 M€"
+    ],
+    "cautelas": "Plazos, tipos y porcentaje máximo del proyecto no publicados en la página consultada.",
+    "encajeCueva": "Financiar una filial o planta de CUEVA, EDRO o MOOLDE en un mercado exterior (por ejemplo Latinoamérica o Europa) con coinversión de COFIDES."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-cofides-fiex",
+    "nombre": "FIEX – Fondo para Inversiones en el Exterior",
+    "organismo": "COFIDES – Secretaría de Estado de Comercio",
+    "instrumento": "Mixto",
+    "beneficiarios": [
+      "Gran empresa",
+      "Pyme"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Capital, cuasicapital, préstamos senior o junior en coinversión, bonos corporativos y project finance."
+    },
+    "importe": {
+      "min": 250000,
+      "max": 60000000,
+      "texto": "De 250.000 € a 60 M€ por operación."
+    },
+    "presupuesto": "1.228 M€ acumulados en el fondo (31/05/2026)",
+    "sectores": [
+      "transversal",
+      "infraestructuras",
+      "industria-manufactura",
+      "construccion-industrializada"
+    ],
+    "temas": [
+      "internacionalizacion",
+      "capital-crecimiento"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Análisis continuo de operaciones por COFIDES."
+    },
+    "url": "https://www.cofides.es/en/financing/financial-instruments/fund-foreign-investment-fiex",
+    "fuentes": [
+      {
+        "url": "https://www.cofides.es/en/financing/financial-instruments/fund-foreign-investment-fiex",
+        "titulo": "COFIDES – FIEX",
+        "consultado": "2026-12-19",
+        "dato": "Mínimo de 250.000 €, límite de 60 M€, instrumentos, proyectos privados en el exterior con interés español, dotación de 1.228 M€ a 31/05/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Fondo de la Secretaría de Estado de Comercio gestionado por COFIDES para financiar proyectos privados viables en el exterior en los que exista algún interés español, incluidas filiales de empresas españolas fuera de España. Utiliza capital, cuasicapital, préstamos en coinversión, bonos corporativos y project finance, con operaciones de 250.000 € a 60 millones. Es el instrumento de mayor tamaño de COFIDES para empresas y se orienta sobre todo a medianas y grandes compañías con planes de inversión internacional relevantes. Puede servir a un socio industrial grande que lleve al exterior una fábrica de construcción industrializada con el estándar digital de CUEVA.",
+    "requisitos": [
+      "Proyecto privado viable en el exterior",
+      "Interés español (empresa o filial española)",
+      "Operación de 250.000 € a 60 M€"
+    ],
+    "cautelas": "Una nota de 2020 citaba un máximo de 30 M€: el límite vigente de 60 M€ procede de la página actual. Condiciones financieras caso a caso.",
+    "encajeCueva": "Vía para que un gran socio constructor o industrial financie una planta exterior que adopte el sistema operativo CUEVA como estándar."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-icex-next",
+    "nombre": "Programa ICEX Next – Iniciación y consolidación de la exportación (convocatoria 2026)",
+    "organismo": "ICEX España Exportación e Inversiones – Ministerio de Economía, Comercio y Empresa",
+    "instrumento": "Mixto",
+    "beneficiarios": [
+      "Pyme",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": null,
+      "max": null,
+      "texto": "Asesoramiento especializado de consultores más subvención de determinados gastos de crecimiento exterior; porcentajes no verificados."
+    },
+    "importe": {
+      "min": null,
+      "max": null,
+      "texto": "Máximo por empresa no confirmado en el extracto (fuentes secundarias citan 24.000 €)."
+    },
+    "presupuesto": "3.600.000 €, ampliables en hasta 1.800.000 €",
+    "sectores": [
+      "transversal",
+      "construccion-industrializada",
+      "tic-software"
+    ],
+    "temas": [
+      "internacionalizacion",
+      "emprendimiento"
+    ],
+    "estado": "Recurrente",
+    "fechas": {
+      "apertura": "2026-10-11",
+      "cierre": "2026-10-30",
+      "texto": "Convocatoria 2026 con procedimiento único: del día siguiente al extracto (BOE 10/10/2026) al 30/10/2026 a las 14:00. Convocatoria anual."
+    },
+    "url": "https://www.icex.es",
+    "fuentes": [
+      {
+        "url": "https://www.boe.es/boe/dias/2026/10/10/pdfs/BOE-B-2026-33136.pdf",
+        "titulo": "BOE-B-2026-33136: convocatoria Programa ICEX NEXT (BDNS 934425)",
+        "consultado": "2026-12-19",
+        "dato": "Requisitos (pyme, producto y marca propios, no filial extranjera, facturación superior a 300.000 € salvo EBT reciente, responsable internacional, web, no haber participado en PIPE o ICEX Next), objeto, bases, 3,6 M€ + 1,8 M€, plazo hasta el 30/10/2026"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Programa de ICEX para pymes con potencial exportador que quieren iniciar o consolidar su crecimiento internacional. Combina asesoramiento de consultores expertos para diseñar o validar la estrategia exterior con una subvención de determinados gastos de prospección, promoción y crecimiento en terceros mercados, y da acceso después al Club ICEX Next. Exige producto o servicio y marca propios, no ser filial de empresa extranjera, facturar más de 300.000 € (salvo empresas de base tecnológica de reciente creación), tener una persona responsable del proyecto internacional y web propia, y no haber participado antes en programas de iniciación de ICEX. Se convoca una vez al año con un único procedimiento.",
+    "requisitos": [
+      "Pyme española con producto o servicio y marca propios",
+      "No ser filial de empresa extranjera",
+      "Facturación superior a 300.000 € (cero para EBT de reciente creación)",
+      "Persona en plantilla responsable del proyecto internacional y web propia",
+      "No haber participado en PIPE o ICEX Next (con excepciones)"
+    ],
+    "cautelas": "Convocatoria 2026 cerrada. Importe máximo por empresa y porcentajes de gasto subvencionable no verificados en el extracto.",
+    "encajeCueva": "Plan de internacionalización de EDRO, NANCA o del propio sistema CUEVA hacia mercados objetivo en la convocatoria 2027, aprovechando la excepción para EBT de reciente creación."
+  },
+  {
+    "ambito": "Nacional",
+    "territorio": "España",
+    "id": "es-fundae-formacion-bonificada",
+    "nombre": "Formación programada por las empresas – crédito de formación bonificado (Fundae)",
+    "organismo": "Fundae (Fundación Estatal para la Formación en el Empleo) – SEPE",
+    "instrumento": "Bonificación",
+    "beneficiarios": [
+      "Pyme",
+      "Gran empresa",
+      "Startup"
+    ],
+    "consorcio": "No",
+    "consorcioDetalle": null,
+    "trl": null,
+    "intensidad": {
+      "min": 50,
+      "max": 100,
+      "texto": "Crédito = cuota de formación profesional del año anterior × 0,7 % × porcentaje por plantilla: 100 % (1-9 trabajadores), 75 % (10-49), 60 % (50-249), 50 % (250 o más). Las empresas de más de 5 trabajadores cofinancian parte del coste."
+    },
+    "importe": {
+      "min": 420,
+      "max": null,
+      "texto": "Empresas de 1 a 5 trabajadores: 420 €. Empresas de nueva creación o nuevos centros: 65 € por trabajador nuevo."
+    },
+    "presupuesto": null,
+    "sectores": [
+      "transversal"
+    ],
+    "temas": [
+      "formacion-talento",
+      "digitalizacion-pyme"
+    ],
+    "estado": "Permanente",
+    "fechas": {
+      "apertura": null,
+      "cierre": null,
+      "texto": "Crédito anual por ejercicio natural; la formación se comunica en la aplicación de Fundae y se bonifica en los seguros sociales."
+    },
+    "url": "https://www.fundae.es/formacion/financiacion",
+    "fuentes": [
+      {
+        "url": "https://www.fundae.es/formacion/financiacion",
+        "titulo": "Fundae – Financiación",
+        "consultado": "2026-12-19",
+        "dato": "Cálculo del crédito (0,7 % y porcentajes por plantilla), 420 € para 1-5 trabajadores, 65 € por trabajador nuevo, aplicación como bonificación en cuotas, cofinanciación privada a partir de 6 trabajadores, información a la representación legal"
+      }
+    ],
+    "verificado": true,
+    "descripcion": "Sistema de formación para el empleo que permite a cualquier empresa que cotice por formación profesional recuperar, mediante bonificaciones en las cuotas a la Seguridad Social, el coste de la formación que organiza para su plantilla. Cada año la empresa dispone de un crédito calculado sobre lo cotizado el año anterior y ajustado por tamaño. La formación puede impartirla la propia empresa o una entidad externa y debe comunicarse en la aplicación de Fundae antes del inicio, informando a la representación legal de los trabajadores. Es la vía más directa para financiar la formación de operarios de fábrica y obra en el uso de herramientas digitales, wearables y procedimientos de trazabilidad.",
+    "requisitos": [
+      "Empresa con trabajadores que coticen por formación profesional",
+      "Comunicar las acciones formativas en la aplicación de Fundae",
+      "Informar a la representación legal de los trabajadores",
+      "Cofinanciación privada en empresas de más de 5 trabajadores"
+    ],
+    "cautelas": "Los porcentajes dependen de la Ley de Presupuestos de cada año; comprobar el ejercicio 2027 y los módulos económicos máximos.",
+    "encajeCueva": "Formación bonificada de operarios de los socios fabricantes y constructores en el uso de los dispositivos, wearables y flujos de CUEVA durante la implantación."
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-19T14:18:46.096Z",
+  "destino": "index.html (file://)",
+  "navegador": "chrome.exe",
+  "correcto": [
+    "Portada: código incorrecto rechazado y la app no arranca",
+    "Portada: código 133113 concede acceso (huella SHA-256 con sal)",
+    "El código no aparece en el documento",
+    "Datos: 169 programas (UE 40, int. 30, nac. 45, reg. 54; 149 verificados), 1672 entidades, 19 proyectos, 218 capacidades, sin capa de infraestructura personal",
+    "Rankings de referencia: NANCA → PERTE L3, Menorca → Baleares, fabricante → PERTE L1, puertos → Puertos 4.0, ciudad → compra pública innovadora, MOOLDE → PLASTICPeople",
+    "Motor robusto ante consultas vacías, largas, con acentos o con código HTML",
+    "Cribado territorial con motivo",
+    "Calculadora normativa idéntica a A02",
+    "Doce salas en tema oscuro y claro sin error",
+    "Búsqueda libre: la ontología detecta economía circular",
+    "Comparador de programas",
+    "Seguimiento: alta desde el buscador y tablero kanban",
+    "Dossier imprimible de proyecto",
+    "Constructor de consorcio",
+    "Buscador global abre la ficha",
+    "Reentrenamiento en el navegador",
+    "Recorrido de estrés: radar 70, ayudas 25, proyectos 42, partners 28, seguimiento 5, capacidades 23, mercado 47, red 2, laboratorio 2, calculadora 51, metodo 0 controles accionados sin errores",
+    "Vista móvil 390 px sin desbordamiento horizontal de página",
+    "Cero peticiones de red",
+    "Cero errores de página o de consola"
+  ],
+  "estres": {
+    "radar": 70,
+    "ayudas": 25,
+    "proyectos": 42,
+    "partners": 28,
+    "seguimiento": 5,
+    "capacidades": 23,
+    "mercado": 47,
+    "red": 2,
+    "laboratorio": 2,
+    "calculadora": 51,
+    "metodo": 0
+  },
+  "errores": [],
+  "peticiones": []
+}
